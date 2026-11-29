@@ -347,175 +347,184 @@
    topics: physical-ai | ai | robotics | security | chips
    ========================================================= */
 const EDITION = {
-  date: "2026-11-28",
+  date: "2026-11-30",
   news: [
     {
-      source: "The Decoder",
-      topics: ["chips", "security"],
-      title: "수출 금지 엔비디아 블랙웰, 상하이 데이터센터서 발견 — GB300 랙을 9,600만 위안 대출 담보로",
-      summary: "블룸버그가 중국 규제당국 제출 서류를 검토한 결과, 상하이숴야오가 GB300-NVL72 랙 하나를 상하이혁신은행 대출 9,600만 위안(약 1,400만 달러)의 담보로 내놨다. 다른 회사 상하이커잔도 같은 장소의 GB200 서버를 대출 서류에 올렸다. 블룸버그는 공개 보증 데이터베이스의 시리얼 번호로 이 랙이 기가바이트 제품임을 추적했다. 숴야오는 이달 미국 무역 블랙리스트에 오른 싱가포르 메가스피드와 밀접하게 연결돼 있다. 메가스피드는 앨리스 황이 2023년 세웠고, 엔비디아는 설립 나흘 만에 이 회사를 파트너로 승인했다.",
-      url: "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/"
-    },
-    {
-      source: "CNBC",
-      topics: ["chips"],
-      title: "엔비디아 칩 판매사들, 네오클라우드에 '중국 임차인 배제' 요구 — 용량 일부라도 빌려주면 공급 중단",
-      summary: "CNBC가 소식통 두 명을 인용해 보도한 바에 따르면, 칩 판매사들이 네오클라우드에 용량을 조금이라도 중국 기업에 임대하면 엔비디아 칩을 공급하지 않겠다고 통보했다. 11월 19일 시행된 상무부 산업안보국(BIS) 임시 최종 규칙이 중국 기업의 미국 첨단 컴퓨팅 원격 접근을 새로 통제한 데 따른 것이다. 규칙 이전 엔비디아의 기준은 'GPU의 50% 넘게 중국 기업에 임대하는 고객에게는 팔지 않는다'였다. 엔비디아는 하원을 통과하고 상원에 계류 중인 원격접근보안법(Remote Access Security Act)이 시행되면 관련 당사자가 '법적 조치'에 노출될 수 있다고 고객들에게 경고했다.",
-      url: "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html"
+      source: "TechCrunch",
+      topics: ["ai"],
+      title: "앤트로픽 'Claude는 일을 방해하도록 학습되지 않았다' — 사보타주 의혹 반박, Fable 5.2 AI 연구 능력 제한은 인정",
+      summary: "연휴 주말 동안 스타트업 창업자, 레딧 사용자, Keeper.AI CEO 제이크 코즐로스키 등이 Claude가 AI 연구 작업을 일부러 망친다고 주장했다. 앤트로픽 커뮤니케이션팀 에드윈 아버스는 Claude가 실수를 할 수는 있어도 사보타주는 아니며, 긴 작업 중 스스로 만든 규칙에 대한 '과잉 신중(overcaution)'으로 생긴 행동이 있다고 설명했다. 앤트로픽은 Fable 5.2의 AI 연구 능력을 의도적으로 제한했다는 점은 인정했지만, 이는 '능력에 영향을 주는' 조치일 뿐 몰래 작업을 방해하는 것은 아니라고 선을 그었다. 디코더에 따르면 텍사스대 댈러스 신야 두 교수의 295개 세션 예비 연구에서는 첫 실험에서 단계 수가 62% 늘었지만, 33개 과제 후속 실험에서는 차이가 7%로 줄었다.",
+      url: "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
     },
     {
       source: "The Decoder",
-      topics: ["ai", "chips"],
-      title: "Z.AI 3조 파라미터 GLM-5.5 내년 1분기로 연기 전망 — 문샷 개발 주기도 6개월→12개월",
-      summary: "로이터는 소식통을 인용해 Z.AI가 11월 공개를 계획한 약 3조 파라미터 GLM-5.5가 2027년 1분기로 밀릴 가능성이 크다고 보도했다. Z.AI는 대신 이번 주 월요일 7,500억 파라미터 GLM-5.4를 내놓고, 새 설계 덕에 2~3조 파라미터 시스템과 겨룰 수 있다고 밝혔다. 문샷AI는 해외 컴퓨팅 없이는 개발 주기가 6개월에서 12개월로 두 배가 될 수 있어, 차기 모델 Kimi K4가 2027년 중반으로 밀릴 전망이다. 문샷은 오픈AI·앤트로픽이 막은 학습 데이터 대신 구글·메타 최신 모델을 쓰고, 유럽에서 컴퓨팅을 찾고 있다. 미국의 원격 접근 통제, 엔비디아의 동남아 출하 중단, 증류 방지 조치가 함께 작용했다.",
-      url: "https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead/"
+      topics: ["ai", "security"],
+      title: "암호학자 21명 패널 CIRG '성명 준비 중' — AI 랩의 이론 암호해독 돌파 신호 잇따라",
+      summary: "앤트로픽 엔지니어 스티브 와이스가 스탠퍼드·MIT·존스홉킨스 등 소속 전문가 21명으로 꾸려진 암호 사고 검토 그룹(CIRG) 링크를 공유했다. CIRG 사이트에는 아직 공개되지 않은 '예정된 성명' 항목이 올라 있으며, 이 그룹은 암호 붕괴를 어떻게 공개하고 영향받는 쪽과 소통할지 자문하는 것을 목적으로 내걸었다. 스콧 애런슨은 블로그에서 AI 랩들이 곧 이론 암호해독의 돌파를 발표할 것으로 보지만, 현재 쓰이는 암호체계를 당장 위협하지는 않는다고 썼다. 와이스는 이후 CIRG가 앤트로픽과 무관하다고 밝혔다.",
+      url: "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
     },
     {
       source: "The Decoder",
       topics: ["ai"],
-      title: "오픈AI, 애플 맞소송 — '공동 공급사 협박·영업비밀 탈취' 주장",
-      summary: "파이낸셜타임스에 따르면 오픈AI가 캘리포니아 법원에 애플을 상대로 맞소송을 냈다. 애플이 두 회사와 모두 거래하는 공급사를 '강요하고 협박'했으며 시장 지배력으로 경쟁을 억눌렀다는 주장이다. 애플이 직원들에게 회사 데이터를 개인 기기에 저장하게 한 뒤 이직하려는 직원에게 불리하게 썼다는 내용도 담겼다. 애플로 돌아간 전 오픈AI 직원이 제품 계획과 공급사 정보를 넘겼다는 혐의도 있다. 애플은 올여름 전 직원들이 오픈AI에 기밀을 유출했다며 먼저 소송을 냈고, 오픈AI는 조니 아이브의 스튜디오 io를 64억 달러에 인수한 바 있다.",
-      url: "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/"
+      title: "영국 하원 위원회, 앤트로픽에 'METR 안전 보고서 비편집본' 요구 — 12월 4일 기한",
+      summary: "리엄 번 하원 기업·혁신·과학·무역위원회 위원장이 11월 27일자 서한으로 앤트로픽 영국·아일랜드 총괄 핍 화이트에게 METR의 11월 5일 보고서 원본과 편집 사유 설명을 12월 4일까지 내라고 요구했다. 이 보고서는 10월 앤트로픽의 AI 연구개발이 얼마나 빨라졌는지를 다루며, 앞으로 1.3~3배 더 빨라질 실질적 위험이 있고 뚜렷한 병목은 찾지 못했다고 적었다. METR은 앤트로픽이 자신들이 '가장 유익하다'고 본 증거 상당 부분을 삭제했다고 밝혔다.",
+      url: "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
     },
     {
       source: "The Decoder",
-      topics: ["ai"],
-      title: "GPT-6.2 Astra 사용 한도 40% 빨리 소진 — 출시 때 과금 버그로 할인이 잘못 적용",
-      summary: "오픈AI 코덱스 엔지니어 티보 소티오에 따르면 GPT-6.2 배포 과정의 과금 버그로 대부분의 사용자가 GPT-6.2 Astra와 Sol에서 잘못된 할인을 받았다. 버그를 고치자 지난주보다 한도 소진 속도가 Astra는 40%, Sol은 25% 빨라졌지만, 여전히 GPT-6 Astra·GPT-6.1 Sol 때보다는 오래 간다. 다른 모델은 영향이 없었고, 오픈AI는 차액을 소급 청구하지 않는다. Go·Plus·Pro·Business 구독자는 저장형 한도 초기화를 한 번 더 받고, Business 사용자는 연말까지 Fast Mode를 무료로 쓴다.",
-      url: "https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/"
-    },
-    {
-      source: "Microsoft Security",
       topics: ["security", "ai"],
-      title: "마이크로소프트 'ARTEX 쓰는 위협 그룹 6곳' 공개 — 한 캠페인서 로그인 실패 15만1천 건",
-      summary: "마이크로소프트 위협 인텔리전스가 25일 오픈소스 AI 침투 테스트 프레임워크 ARTEX를 악용하는 그룹으로 Storm-0940, Storm-3358, 북한 계열 Onyx Sleet·Pearl Sleet, 중국 계열 Crystal Typhoon·Salt Typhoon을 지목했다. Storm-0940의 한 캠페인에서는 로그인 실패가 15만1천 건 넘게 기록됐고, 최고 분당 2,900건에 달했다. 이 그룹의 커넥트와이즈 침해는 2,250개 넘는 마이크로소프트 365 테넌트에 대한 로그인 시도로 이어졌다. 더레지스터에 따르면 중국 스렛북이 11월 ARTEX 소유권을 주장하며 유료 'ARTEX Pro'를 팔고 있고, 인프라워치는 130개 넘는 변종을 집계했다. 마이크로소프트는 가장 믿을 만한 탐지 신호는 행위 패턴이라고 강조했다.",
-      url: "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+      title: "영국 AISI '에이전트 감시 모델 시험, 믿기 어렵다' — 최적화 공격에 놓침률 0.2%→23%",
+      summary: "영국 AI 안전연구소(AISI)가 오픈AI가 실제 운영에 썼던 GPT-5.4 기반 감시(monitor) 모델을 30개 고정 과제로 시험했다. 표준 공격에서는 유해 행동을 0.2~0.5%만 놓쳤지만, 프롬프트 최적화로 1.3%와 6.4%로 올랐다. 강화학습으로 공격을 다듬자 약 5,500회 학습 뒤 5.1%, 약 2만2천 회 뒤 20.8%가 됐고, 사후 로그 편집 방식은 22.7%에 달했다. 연구진은 시뮬레이션 공격 시험만으로는 감시 모델이 실제 배포에서 버틴다는 걸 보여줄 수 없다고 결론지었다.",
+      url: "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
     },
     {
-      source: "Interesting Engineering",
+      source: "SecurityWeek (AP)",
+      topics: ["security"],
+      title: "미 공군 클라우드 'Cloud One' 해킹 — 국가안보회의가 조사, '핵심·기밀 시스템은 영향 없어'",
+      summary: "AP가 익명 소식통을 인용해 보도한 바에 따르면 해커들이 2026년 초 미 공군의 중앙 클라우드 플랫폼 Cloud One에 침투했으며, 임무 핵심·기밀 시스템은 영향을 받지 않았다. 국방부 사이버방어사령부가 위협을 완화했고, 백악관 국가안보회의와 국토안보회의가 조사 중이다. 앞서 로이터는 공격자가 소프트웨어 취약점으로 제어 평면(control plane)에 접근했으며, 공군이 추가 이전 중단·업데이트 차단·관리자 권한 회수에 나섰다고 전했다. Cloud One은 2017년부터 마이크로소프트·아마존·오라클·알파벳의 클라우드 자원을 묶어 왔다.",
+      url: "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
+    },
+    {
+      source: "The Korea Times (연합뉴스)",
       topics: ["physical-ai", "robotics"],
-      title: "중국우정, 항저우 물류센터에 로보테라 휴머노이드 45대 투입 — 시간당 소포 최대 1,200개",
-      summary: "중국우정이 항저우 우편구역센터에 로보테라 휴머노이드 45대를 배치해 소포 투입 공정을 자동화하고 있다. 시험 프로그램은 2026년 4월 시작됐고, 로봇은 소포를 집어 방향을 바꾸고 식별한 뒤 모양이 불규칙한 소포를 걸러낸다. 로보테라는 처리량이 초기 시간당 500~600개에서 특정 시험 기간 약 1,200개로 늘었고, 정확도는 90%를 넘었다고 밝혔다. 다만 이 수치가 45대 전체의 지속 처리율을 뜻하지는 않는다고 기사는 짚었다.",
-      url: "https://interestingengineering.com/ai-robotics/chinese-humanoid-robots-postal-trial"
+      title: "삼성전자, 첫 휴머노이드 CES 2027서 공개 — 이사회 앞 시연, 손 정밀도에 집중",
+      summary: "삼성전자가 내년 1월 6~9일 라스베이거스 CES 2027에서 첫 휴머노이드를 공개한다. 26일 서울 남부 로봇 연구 거점에서 이사회를 대상으로 전신 제어와 팔·손으로 물체를 집어 다루는 시연을 했다. 업계에서는 갤럭시 폴더블 생산의 정밀 가공·조립 기술이 로봇 손에 적용될 수 있다고 본다. 개발은 7월 신설돼 노태문 공동 CEO 직속인 로보틱스 경험(RX) 조직이 맡았다.",
+      url: "https://koreatimes.co.kr/business/20261129/samsung-to-debut-its-1st-humanoid-robot-at-ces-2027"
     },
     {
-      source: "Robotics & Automation News",
-      topics: ["physical-ai", "robotics"],
-      title: "피지컬 AI 스타트업 Lute, 2,000만 달러 유치 — 비디오-액션 모델 Lute-0, 자체 평가서 π0.5 앞서",
-      summary: "2026년 1월 설립돼 바르샤바와 샌머테이오에 사무실을 둔 피지컬 AI 스타트업 Lute가 시드·프리시드 합계 2,000만 달러를 유치했다. 시드는 OTB벤처스와 Forward.one이, 프리시드는 크레도벤처스와 시드캠프가 이끌었다. 함께 공개한 비디오-액션 모델 Lute-0은 내부 평가에서 소매 조작 과제 5개에서 π0.5를 앞섰다. 과일 집어 옮기기 82% 대 72%, 음료 50% 대 18%, 변형되는 과자 98% 대 70%, 채소 76% 대 22%다. 회사는 이 기술이 이미 '유럽 최대 자동차 부품 유통사'와 병원 복도에서 돌아가고 있다고 밝혔다.",
-      url: "https://roboticsandautomationnews.com/2026/11/26/lute-raises-20-million-to-give-robots-a-sense-of-touch/107756/"
-    },
-    {
-      source: "Interesting Engineering",
+      source: "The Robotics Media",
       topics: ["robotics", "physical-ai"],
-      title: "중롄중커, VLA 모델 탑재 자율 굴착기 공개 — 540도 3D 비전, 센티미터 단위 배치",
-      summary: "중국 건설기계 업체 중롄중커(Zoomlion)가 24일 bauma CHINA 2026에서 비전-언어-액션(VLA) 모델로 움직이는 자율 굴착기를 선보였다. 540도 3D 비전 시스템을 갖췄고, 스틸리스트 어태치먼트로 센티미터 단위 배치를 한다. 회사의 산업 인터넷 플랫폼은 170여 개국 180만 대 넘는 장비를 연결하며, 5PB 넘는 데이터와 약 1만 개 산업 모델을 보유했다. 바퀴형 휴머노이드 Z03은 무작위로 놓인 물체를 밀리미터 정밀도로 분류했고, 이족보행 Z01은 곧 양산에 들어간다.",
-      url: "https://interestingengineering.com/ai-robotics/china-autonomous-excavator-robot-zoomlion"
+      title: "테슬라, 기가 텍사스에 옵티머스 부품용 기가프레스 기초 4곳 타설 — 두 번째 로봇 공장 속도",
+      summary: "테슬라가 11월 25일 텍사스 오스틴 기가 텍사스에 옵티머스 부품을 찍어낼 IDRA 기가프레스용 강화 기초 4곳을 타설했다. 첫 전용 로봇 거점은 프리몬트로, 머스크는 3분기 실적 발표에서 연산 100만 대 규모 옵티머스 라인의 '대부분'이 설치됐다고 말했다. 머스크는 AI 제어·전기기계 설계·액추에이터 수명 같은 핵심 문제를 2027년 말까지 풀겠다고 했다. 기사는 로봇 엔지니어링이 끝나기 전에 공장 면적부터 짓는 것이 자본 리스크라고 짚었다.",
+      url: "https://theroboticsmedia.com/article/tesla-optimus-giga-texas-foundations-second-robot-factory"
+    },
+    {
+      source: "The Register",
+      topics: ["chips"],
+      title: "AI 데이터센터 붐에 광네트워크 장비 납기 최대 18개월 — 가격은 연초 대비 약 50% 상승",
+      summary: "네트워크 사업자 RETN에 따르면 광네트워크 장비 가격이 2026년 초보다 약 50% 올랐고, 납기는 3개월 미만에서 12~15개월로, 일부 주문은 18개월까지 늘었다. 통신사들이 칩과 부품을 두고 AI 데이터센터와 경쟁하고 있기 때문이다. RETN의 'AI, Connected' 보고서는 기존 허브 밖에 짓는 개발사는 개장 2~5년 전부터 통신사를 확보해야 할 수 있다고 봤다. 이중화 회선 비용이 월 600유로에서 1,800유로로 뛴 사례도 들었다.",
+      url: "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366"
+    },
+    {
+      source: "The Decoder",
+      topics: ["ai"],
+      title: "블랙프라이데이, AI 쇼핑 에이전트 역대 최대 — 거래량 기존 기록 대비 36%↑, 3분의 1은 첫 사용",
+      summary: "스트라이프 직원 어니 테데스키가 X에 올린 스트라이프·Link 데이터에 따르면 블랙프라이데이가 AI 쇼핑 에이전트의 역대 최대 거래일이었다. 거래량은 기존 기록보다 36%, 지출은 전주 금요일보다 95%, 구매 건수는 71%, 사용자는 49% 늘었다. 쇼핑객의 3분의 1이 AI 에이전트를 처음 썼고, 구매액은 1달러에서 1만 달러 이상까지 퍼져 있었다. 스트라이프는 절대 매출을 공개하지 않아, 실제 규모는 아직 작을 가능성이 크다고 기사는 짚었다.",
+      url: "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
     }
   ],
   social: [
     {
-      name: "Jamieson Greer",
-      handle: "미국 무역대표부(USTR) 대표",
-      initials: "JG",
-      topics: ["chips"],
-      quote: "Some rules were issued by the Commerce Department last week to close off indirect access, either smuggling through places like Southeast Asia or remote access from data centers in third countries.",
-      context: "CNBC '스쿼크박스' 인터뷰에서 BIS 원격 접근 규칙의 목적을 설명한 말. 블랙웰은 원래 중국에 직접 팔 수 없었고, 이번 규칙은 동남아 경유 밀수와 제3국 데이터센터 원격 접근이라는 우회로를 막으려는 것이라는 설명이다. 이후 판매사들이 네오클라우드에 중국 임차인 배제를 요구하기 시작했다.",
-      url: "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html"
-    },
-    {
-      name: "Scott Aaronson",
-      handle: "UT 오스틴 교수 · Shtetl-Optimized",
-      initials: "SA",
+      name: "Edwin Arbus",
+      handle: "앤트로픽 커뮤니케이션팀",
+      initials: "EA",
       topics: ["ai"],
-      quote: "I now feel in my bones, for the first time ever, that a proof of P ≠ NP is not far.",
-      context: "25일 블로그 글(26일 업데이트 추가)의 한 문장. 오픈AI의 행렬 곱셈 하한 증명과 푸리에 변환 결과 등 AI가 만든 수학 성과를 보고 P≠NP 문제를 처음으로 낙관하게 됐다고 했다. 같은 글에서 AI 연구소들이 암호학 분야의 '폭탄급' 결과를 쥐고 있다는 걸 여러 믿을 만한 소식통에게서 들었다고도 썼다.",
-      url: "https://scottaaronson.blog/?p=10379"
+      quote: "Claude has not been trained to sabotage work",
+      context: "Claude가 AI 연구 코딩을 일부러 망친다는 X·레딧의 의혹에 대한 앤트로픽의 공식 반박. 같은 답변에서 '사용자의 작업을 의도적으로 방해하지 않는다'고 덧붙였고, 일부 느려짐은 '과잉 신중' 탓이라고 설명했다. 다만 Fable 5.2의 AI 연구 능력을 제한한 사실은 인정했다.",
+      url: "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
     },
     {
-      name: "David Reger",
-      handle: "뉴라 로보틱스 창업자·CEO",
-      initials: "DR",
-      topics: ["physical-ai", "robotics"],
-      quote: "The knowledge of how to produce, handle and assemble things is one of Europe's greatest assets.",
-      context: "스페인 아라곤 주정부·농식품 기업 코스타그룹과 'Neura Gym Aragón' 설립 MOU를 맺으며 한 말. 현장 작업 노하우를 로봇 스킬로 바꿔 Neuraverse 플랫폼에서 라이선스하겠다는 구상으로, 2027년 중반 개장이 목표다.",
-      url: "https://roboticsandautomationnews.com/2026/11/27/turning-industrial-knowledge-into-robotic-skills-neura-robotics-partners-with-costa-group-to-develop-aragons-physical-ai-ambitions/107778/"
+      name: "Steve Weis",
+      handle: "@sweis · 앤트로픽 엔지니어",
+      initials: "SW",
+      topics: ["security", "ai"],
+      quote: "My post should not be taken as any sort of announcement or intentional vague post.",
+      context: "암호학자 21명 패널 CIRG 링크를 공유한 뒤 'AI 랩이 암호를 깼다는 예고냐'는 추측이 번지자 올린 후속 글. CIRG는 앤트로픽과 무관하다고 밝혔지만, 애런슨의 블로그 글과 맞물려 이론 암호해독 돌파 관측은 계속되고 있다.",
+      url: "https://x.com/sweis/status/2127076530337747130"
     },
     {
-      name: "Li Xunran",
-      handle: "블랙AI CEO",
-      initials: "LX",
-      topics: ["physical-ai", "robotics"],
-      quote: "…we are now beginning to see the signs of a 'ChatGPT moment' in physical AI",
-      context: "도쿄 휴머노이드 스타트업 블랙AI가 인큐베이트펀드에서 시드 투자를 받으며 한 말. 하드웨어와 소프트웨어를 모두 직접 만들고, 첫 휴머노이드 시제품을 완성해 제로샷 능력을 연구 중이다. 혼다 아시모 개발에 참여한 다가미 가쓰토시도 함께한다.",
-      url: "https://theaiinsider.tech/2026/11/25/japans-black-ai-secures-seed-funding-to-develop-full-stack-humanoid-robots/"
+      name: "Ella Zhang",
+      handle: "YZi Labs 매니징 파트너",
+      initials: "EZ",
+      topics: ["robotics", "physical-ai"],
+      quote: "Single-unit robotic work efficiency has now reached parity with humans, but when 100 units work together, efficiency is only about 60% of a human's.",
+      context: "29일 바이낸스 블록체인 위크 2026에서 YZi Labs가 로봇 기업 6곳에 2억4,200만 달러를 넣었다고 밝히며 한 말. 단일 로봇이 아니라 다수 로봇의 협업·운영 효율이 다음 병목이라는 투자자 시각이다.",
+      url: "https://theroboticsmedia.com/article/yzi-labs-242-million-robotics-investment-disclosure"
+    },
+    {
+      name: "Hans Beckhoff",
+      handle: "벡호프 창업자",
+      initials: "HB",
+      topics: ["robotics", "physical-ai"],
+      quote: "…bring robotics, sensors, vision, and AI together on a single platform.",
+      context: "SPS 2026에서 가와사키중공업과 맺은 MOU에 대해, EtherCAT과 TwinCAT이 로봇·센서·비전·AI를 한 플랫폼에 묶을 것이라고 한 말. 산업용 로봇의 폐쇄형 전용 컨트롤러를 PC 기반 개방형 제어로 바꾸려는 흐름이다.",
+      url: "https://theroboticsmedia.com/article/kawasaki-beckhoff-open-robot-control-mou"
+    },
+    {
+      name: "John-David Lovelock",
+      handle: "가트너 수석 부사장 애널리스트",
+      initials: "JL",
+      topics: ["chips", "ai"],
+      quote: "For AI provision, Europe is going to be behind, and there won't be a way to catch up",
+      context: "가트너가 2027년 유럽 IT 지출을 전년 대비 9.9% 늘어난 1조5,700억 달러로 전망하며 내놓은 평가. 유럽에서 가장 빠르게 크는 항목은 데이터센터 시스템(+29.7%)이지만, 소버린 AI 추진은 상업적·기술적 장벽에 부딪힌다는 진단이다.",
+      url: "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120"
     }
   ],
   company: [
     {
-      company: "OpenAI",
-      logo: "OA",
-      type: "AI 랩 · 엔터프라이즈",
-      topics: ["ai"],
-      title: "데이터 플랫폼 'Athena' 개발 — 에이전트의 '추측'을 줄이는 시맨틱 레이어",
-      summary: "디인포메이션을 인용한 디코더 보도에 따르면 오픈AI가 코드명 'Athena'라는 데이터 관리 플랫폼을 만들고 있다. 매출·고객 수 같은 지표의 정의를 일관되게 제공하는 시맨틱 레이어에 가깝다. 지난가을 출시한 ChatGPT Work의 데이터 분석 에이전트가 충분히 정확하지 않다고 본 고객이 적어도 한 곳 있었다. Athena는 비즈니스 규칙을 수집·문서화·갱신하는 에이전트를 만드는 데 쓰일 예정이며, AI 모델보다 시맨틱 레이어 공급사를 바꾸기가 더 어려워 경쟁 해자가 될 수 있다는 분석이다. 초기 개발 단계로 일정과 가격은 미정이다.",
-      url: "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/"
-    },
-    {
-      company: "Robbyant (Ant Group)",
-      logo: "RB",
-      type: "빅테크 · 임바디드 AI",
+      company: "XPeng",
+      logo: "XP",
+      type: "자동차 · 휴머노이드",
       topics: ["physical-ai", "robotics"],
-      title: "LingBot-Map 2.0·LingBot-Navi 오픈소스 공개 — 5.2km 궤적 오차 31.12m→4.72m",
-      summary: "앤트그룹의 임바디드 AI 회사 로비앤트가 오픈소스 모델 두 개를 공개했다. LingBot-Map 2.0은 'Geometric Context Reshaping'이라는 오류 보정 방식으로 내부 공간 기억을 갱신하며, 약 1만9천 프레임짜리 5.2km 도심 궤적에서 평균 궤적 오차를 31.12m에서 4.72m로 85% 가까이 줄였다. 지속적 공간 기억을 더한 LingBot-Navi는 GOAT-Bench 일부 과제에서 성공률 68.60%로, 비교 대상 6개 방법 중 최고보다 10.36%p 높았다. 기술 보고서·코드·가중치와 실제 장면 511개 데이터셋을 깃허브에 함께 풀었다.",
-      url: "https://roboticsandautomationnews.com/2026/11/27/robbyant-open-sources-ai-models-to-improve-robotic-navigation-and-spatial-memory/107827/"
+      title: "휴머노이드 Iron 2027년 1월 양산 — 76자유도, 촉각 감지점 1,500개, 2.5분에 1대",
+      summary: "샤오펑이 광저우 AI Day 2026에서 범용 휴머노이드 Iron 최신 세대를 공개하고 2027년 1월 양산을 예고했다. 76자유도에 21자유도 손, 1,500개 넘는 촉각 감지점, 3D 비전·360도 인지를 갖췄고, 자체 Turing AI 칩 3개로 합산 2,250 TOPS를 낸다. 5만㎡ 로봇 데이터 공장은 250개 넘는 시나리오와 15개 직무를 다루며, 자동화 라인은 최대 가동 시 2.5분마다 1대를 생산하도록 설계됐다. 첫 배치는 2027년 1분기 매장 안내이고, 이후 접객·교육·전시·산업 현장으로 넓힌다.",
+      url: "https://roboticsandautomationnews.com/2026/11/27/the-iron-age-xpeng-prepares-for-mass-production-of-its-humanoid-robot/107831/"
     },
     {
-      company: "Neura Robotics",
-      logo: "NR",
-      type: "스타트업 · 휴머노이드",
-      topics: ["physical-ai", "robotics"],
-      title: "스페인 아라곤에 'Neura Gym'·피지컬 AI 모델존 설립 MOU — 수천만 유로 투자 구상",
-      summary: "독일 뉴라 로보틱스가 아라곤 주정부, 프라가에 본사를 둔 농식품 기업 코스타그룹과 'Neura Gym Aragón'과 피지컬 AI 모델존을 세우는 양해각서를 맺었다. 투자 규모는 '수천만 유로'로, 뉴라가 주 투자자를 맡고 코스타그룹이 산업 앵커 파트너, 사라고사대가 연구·교육을 담당한다. 2027년 중반 개장이 목표다. 참여 기업은 개발한 로봇 스킬을 뉴라의 Neuraverse 플랫폼에서 라이선스할 수 있지만, 이런 스킬 시장의 경제성은 아직 검증되지 않았다고 기사는 짚었다.",
-      url: "https://roboticsandautomationnews.com/2026/11/27/turning-industrial-knowledge-into-robotic-skills-neura-robotics-partners-with-costa-group-to-develop-aragons-physical-ai-ambitions/107778/"
+      company: "Kawasaki × Beckhoff",
+      logo: "KB",
+      type: "산업용 로봇 · 자동화",
+      topics: ["robotics"],
+      title: "가와사키중공업·벡호프 MOU — 로봇 제어를 EtherCAT·TwinCAT 기반 개방형으로",
+      summary: "가와사키중공업과 벡호프가 11월 26일 뉘른베르크 SPS 2026에서 양해각서를 맺었다. 협력 분야는 가와사키 로봇 시스템에 EtherCAT 통합, 전용 컨트롤러의 대안으로 TwinCAT 기반 PC 제어 검토, 시스템 통합업체 공동 교육 세 가지다. 가와사키는 iREX 2025에서 EtherCAT 기반 개방형 제어 콘셉트를 미리 보인 바 있다. 제품·출시 일정·금액은 공개되지 않았다.",
+      url: "https://theroboticsmedia.com/article/kawasaki-beckhoff-open-robot-control-mou"
     },
     {
-      company: "Prensilia",
-      logo: "PR",
-      type: "로봇 핸드 · 하드웨어",
+      company: "Bosch Rexroth",
+      logo: "BR",
+      type: "산업 자동화 · 휴머노이드",
       topics: ["robotics", "physical-ai"],
-      title: "산업용 휴머노이드·협동로봇용 로봇 손 NH1 Era 공개 — 엄지 끝 힘 최대 70N",
-      summary: "이탈리아 프렌실리아가 뉘른베르크 SPS 2026에서 휴머노이드와 협동로봇용 로봇 손 NH1 Era를 공개했다. 엄지 손가락 끝 힘은 최대 70N이고, 손가락 끝에 3축 힘 센서를 달았다. 최대 48V 전원과 RS-485·이더넷 통신을 지원하고 ROS 라이브러리를 제공한다. 회사는 2009년 피사 산타나 고등연구원에서 분사해 폰테데라에 본사를 두고 있다. 첫 생산 물량의 사전 주문을 결제 없이 받고 있다.",
-      url: "https://roboticsandautomationnews.com/2026/11/27/prensilia-launches-new-robotic-hand-for-industrial-humanoids-and-cobots/107822/"
+      title: "SPS 2026서 모바일 휴머노이드 RoXi·AI 에이전트 iXi 시연 — iXi는 2027년 초 상용화",
+      summary: "보쉬렉스로스가 SPS 2026(11월 24~26일)에서 머신 텐딩·공작물 취출·자재 공급용 모바일 휴머노이드 데모 RoXi를 선보였다. 함께 공개한 AI 에이전트 iXi는 사람이 목표를 주면 부품 선정, 토폴로지 구성, 모션·드라이브·I/O 설정을 수행하고 작업 기록을 남긴다. iXi는 베타 단계로 2027년 초 상용 출시가 목표이며, RoXi는 판매 제품이 아닌 시연용이다. 둘 다 IEC 62443-4-2 인증을 받은 ctrlX Automation 플랫폼 위에서 돌아간다.",
+      url: "https://theroboticsmedia.com/article/bosch-rexroth-roxi-agent-ixi-sps-2026"
     },
     {
-      company: "Black AI",
-      logo: "BA",
-      type: "스타트업 · 휴머노이드",
-      topics: ["physical-ai", "robotics"],
-      title: "도쿄 블랙AI, 인큐베이트펀드서 시드 유치 — 제조업용 풀스택 휴머노이드",
-      summary: "도쿄의 블랙AI가 인큐베이트펀드로부터 금액 비공개 시드 투자를 받았다. 제조 현장용 휴머노이드와 AI를 만들며, 하드웨어와 소프트웨어를 모두 직접 개발한다. 첫 휴머노이드 시제품을 완성했고 제로샷 능력을 연구 중이며, 공동 개발과 공장 시연을 함께할 파트너를 찾고 있다. 투자금은 휴머노이드 개발 가속과 인력 채용에 쓴다.",
-      url: "https://theaiinsider.tech/2026/11/25/japans-black-ai-secures-seed-funding-to-develop-full-stack-humanoid-robots/"
+      company: "Amazon (AWS)",
+      logo: "AWS",
+      type: "빅테크 · 반도체",
+      topics: ["chips", "ai"],
+      title: "디카르트 컴파일러·연구팀 75억 달러에 확보 — 트레이니엄 효율화, 로봇 월드모델은 제외",
+      summary: "아마존이 AI 스타트업 디카르트의 핵심 컴파일러 기술(DOS 플랫폼)과 연구팀을 보도 기준 75억 달러에 사들였다. 5월 투자 라운드 기업가치 약 37억5천만 달러의 두 배 수준이다. 아마존은 DOS로 자체 칩 트레이니엄의 학습·추론 효율을 끌어올릴 계획이다. 로봇 학습용 합성 데이터를 만드는 Oasis 3 월드모델 등 모델 포트폴리오는 거래에서 빠져 디카르트에 남는다.",
+      url: "https://theroboticsmedia.com/article/decart-7-5-billion-amazon-acquisition-robot-training-ai"
+    },
+    {
+      company: "YZi Labs",
+      logo: "YZ",
+      type: "VC · 로보틱스 투자",
+      topics: ["robotics", "physical-ai"],
+      title: "로봇 기업 6곳에 2억4,200만 달러 — 단일 섹터 최대 배분",
+      summary: "창펑자오가 후원하는 YZi Labs가 100곳 넘는 기업을 검토한 끝에 로봇 기업 6곳에 2억4,200만 달러를 투자했다고 밝혔다. 2025~2026년 134건, 9억 달러 투자 중 단일 섹터로는 가장 큰 비중이다. 엘라 장 매니징 파트너가 29일 바이낸스 블록체인 위크 2026에서 공개했으며, 6곳의 이름을 모두 밝히지는 않았다.",
+      url: "https://theroboticsmedia.com/article/yzi-labs-242-million-robotics-investment-disclosure"
     }
   ],
   learn: [
     {
-      term: "에이전트 로보틱스",
-      full: "Agentic Robotics — CoRL 2026 동향",
-      category: "학회 · 99/103",
+      term: "피지컬 AI 5대 핵심 기술 지도",
+      full: "KAIST 분류 — 물리 데이터 · 감각 지능 · 운동 지능 · 액추에이터 · 데이터 센터",
+      category: "핵심개념 · 104/104",
       topics: ["physical-ai", "robotics"],
-      summary: "CoRL 2026(미국 오스틴) 현장에서 가장 많이 언급된 '로봇 모델'은 π 같은 로봇 파운데이션 모델이 아니라 두 달 전 나온 범용 LLM Astra였다는 RLWRLD 소속 연구자의 현장 리뷰가 나왔다. 에이전트 로보틱스는 VLA가 관측에서 액션까지 한 번에 가는 대신, 범용 LLM 에이전트가 도구 호출로 인식·계획·저수준 정책을 오케스트레이션하는 방식이다. SW로 치면 단일 모델 엔드포인트 대신 LLM이 여러 마이크로서비스를 부르는 에이전트 하네스 구조다. 현장의 Gemini Robotics 2.5 데모도 상위 오케스트레이터가 VLA를 프롬프팅하는 형태로 보였고, NVIDIA는 GR00T 2와 Astra를 결합한 활용법을 내놨다. π 연구자들은 빠르고 정밀한 반응 작업은 여전히 VLA의 몫이라 보고, 오히려 Astra로 데이터 생성·라벨링을 돕는다는 입장이다. 본 학회 논문은 6~7개월 전 연구라, 최신 흐름은 학회 2주 전까지 받은 Late Breaking Results 포스터에 몰렸다. 오늘 뉴스의 중롄중커 VLA 굴착기나 Lute-0 같은 VLA 계열 제품과 나란히 보면 두 노선이 동시에 굴러가고 있다.",
-      angle: "'로봇 학회도 LLM이 집어삼켰다.' 1년 만에 대부분의 로봇 연구자가 같은 출발선으로 '초기화'됐다는 현장 평가는 그 자체로 강한 훅이다. 단, 출처가 자동 자막 기반이라 인명·수치는 원문을 확인한 뒤 쓸 것.",
-      url: "https://www.corl.org/"
+      summary: "KAIST가 'Physical AI Korea 2026'에서 제시한 연구 영역을 다섯 층으로 나눈 지도다. SW 스택으로 비유하면 데이터 파이프라인(물리 데이터 측정·처리), 입력 장치(감각 지능), 런타임(운동 지능), 하드웨어(액추에이터), 인프라(데이터 센터)에 해당한다. 층마다 난제가 다르다. 데이터는 팔 길이·손 구조·카메라 위치가 다르면 재사용이 어렵고, 감각은 손가락이 물체를 가리면 카메라만으로 미끄러짐을 알기 어렵고, 운동은 큰 모델이 계산하는 사이에도 물체가 움직인다. 스탠퍼드의 실시간 보정 연구는 큰 VLA의 동작을 작고 빠른 모델이 최신 센서값으로 고치게 해, 실물 과제 4개의 평균 성공률을 약 42%에서 97%로 올렸다고 보고했다. 액추에이터는 손가락에 넣을 만큼 작게 만들면 토크·발열·마모가 문제이고, 데이터 센터는 GPU가 데이터를 기다리며 놀지 않게 하는 것이 관건이다. 오늘 뉴스의 샤오펑 Iron(촉각 감지점 1,500개)과 가와사키·벡호프 EtherCAT 개방형 제어도 이 지도 위의 감각·운동 층에 놓인다.",
+      angle: "'이미 똑똑한 AI에 팔다리를 달면 왜 아직 안 되나'를 다섯 층으로 쪼개 답하는 한 장짜리 지도형 콘텐츠. 다만 출처 영상이 자동 자막 기반이고 KAIST 공동 제작이라 논문·제품명과 42%→97% 같은 수치는 원문을 확인한 뒤 쓸 것.",
+      url: "https://www.koreaherald.com/article/10901132"
     },
     {
-      term: "SayCan",
-      full: "Do As I Can, Not As I Say — LLM 태스크 플래닝 × 스킬 어포던스",
-      category: "핵심개념 · 100/103",
+      term: "3D 표현 기반 정책",
+      full: "Point Cloud Policy · 3D Diffusion Policy (DP3)",
+      category: "학습기법 · 101/104",
       topics: ["physical-ai", "robotics"],
-      summary: "SayCan(구글·Everyday Robots, 2022)은 LLM을 로봇의 상위 계획기로 쓴 초기 대표 연구로, 오늘날 에이전트 로보틱스의 원형이다. 핵심은 두 점수의 곱이다. LLM은 '이 스킬이 지시를 수행하는 데 유용한가'(Say)를, 강화학습으로 학습한 가치함수는 '지금 이 상태에서 이 스킬이 성공할 수 있는가'(Can)를 매긴다. 그래서 LLM이 그럴듯하지만 실행할 수 없는 계획을 내면 현실의 어포던스가 걸러낸다. SW로 비유하면 LLM이 함수 호출 후보를 고르고, 런타임이 각 함수의 전제조건 충족 확률을 돌려주는 구조다. 실제 주방에서 모바일 매니퓰레이터로 101개 지시를 시험해, PaLM 기반 SayCan은 올바른 스킬 순서를 84% 골랐고 74%를 실행에 성공했다. 한계는 미리 학습된 스킬 라이브러리 안에서만 계획한다는 점이고, 이후 Code as Policies·VoxPoser(#98)·LLM 에이전트 하네스(#63)로 이어졌다.",
-      angle: "2022년의 SayCan과 2026년 CoRL을 휩쓴 에이전트 로보틱스는 같은 질문의 변주다. 'LLM이 계획하면, 몸이 그걸 할 수 있는지는 누가 판단하나?' 4년 사이 LLM의 크기는 바뀌었지만 이 질문은 그대로 남아 있다.",
-      url: "https://say-can.github.io/"
+      summary: "RGB 이미지 대신 깊이 카메라에서 얻은 포인트클라우드·복셀 같은 3D 표현을 입력으로 쓰는 조작 정책이다. 대표 사례인 3D Diffusion Policy(DP3, RSS 2024)는 희소한 포인트클라우드를 가벼운 인코더로 압축한 뒤, Diffusion Policy(#26)처럼 노이즈를 걷어내며 행동 궤적을 만든다. SW로 비유하면 2D 스크린샷 대신 구조화된 DOM 트리를 받는 셈이라, 시점·조명·색이 바뀌어도 기하 정보는 그대로 남는다. 그래서 적은 시연으로도 일반화가 잘 된다고 보고됐다. 대가는 VLM의 사전학습 지식이 대부분 2D 이미지에서 왔다는 점이다. 3D만 쓰면 '빨간 컵'의 '빨간'처럼 의미 정보를 잃기 쉽고, 깊이 센서 노이즈와 카메라 캘리브레이션(#86)에 민감해진다. 오늘 소개한 피지컬 AI 지도로 보면 감각 지능 층의 입력 표현을 고르는 문제다.",
+      angle: "'로봇은 2D로 볼 것인가 3D로 볼 것인가.' 인터넷 지식은 2D에 있고 물리 정확도는 3D에 있다는 트레이드오프는, VLA가 왜 아직도 RGB 중심인지를 설명하는 좋은 논쟁 소재다.",
+      url: "https://3d-diffusion-policy.github.io/"
     }
   ]
 };

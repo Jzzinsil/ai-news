@@ -188,6 +188,15 @@
 | 102 | EtherCAT & 실시간 제어 루프 | 하드웨어 | 로봇 관절 드라이버를 1kHz 이상 주기로 묶는 산업용 실시간 이더넷 필드버스와 RT 커널·제어 주기 설계. VLA(수~수십 Hz) 아래에서 실제 토크를 내는 계층 | "모델은 10Hz로 생각하고 모터는 1,000Hz로 움직인다" — #28 System 0·#79 RTC·#87 전력 설계를 잇는 SW 엔지니어 친화 소재 | done |
 | 103 | 접촉이 많은 조작 (Contact-rich Manipulation · Peg-in-Hole) | 핵심개념 | 끼우기·체결·삽입처럼 접촉력이 성패를 가르는 조작. 위치 오차를 힘 피드백·컴플라이언스로 흡수해야 하며, 공장 조립 자동화의 고전 난제 | 데모 영상의 '집어 옮기기'와 공장 조립의 간극을 설명하는 핵심 — #74 임피던스 제어·#35 촉각 부재·#90 DexBench와 연결 | done |
 
+### Phase 16 — 심화 확장 10 (105~108) · 2026-12-02 추가 (todo 소진으로 클라우드 루틴이 보충)
+
+| # | 용어/주제 | 분류 | 한 줄 정의 | 왜 중요한가(콘텐츠 앵글) | status |
+|---|---|---|---|---|---|
+| 105 | 모션 플래닝 (RRT · 궤적 최적화 · cuRobo) | 핵심개념 | 시작 자세에서 목표 자세까지 장애물과 부딪히지 않는 관절 경로를 찾는 문제. 샘플링 기반(RRT·PRM, OMPL)과 최적화 기반(TrajOpt 등)이 양대 축이며, NVIDIA cuRobo(2023)는 GPU 병렬로 충돌 검사·궤적 최적화를 수십 ms 안에 푼다 | "VLA가 '무엇을' 할지 정해도 팔이 '어떻게' 지나갈지는 여전히 플래너 몫인 경우가 많다" — #73 IK·#77 ROS 2(MoveIt 2)와 세트. 길찾기 알고리즘(A*)을 아는 SW 엔지니어에게 고차원 버전으로 설명하기 좋음 | done |
+| 106 | 로봇 동역학 기초 (역동역학 · 질량행렬 · Pinocchio) | 핵심개념 | 운동학(#73)이 '어디로'라면 동역학은 '얼마나 힘을 줘야'의 문제. 원하는 가속도를 내기 위한 관절 토크를 계산하는 역동역학(RNEA), 질량·관성·중력·코리올리 항으로 이뤄진 운동방정식, 이를 빠르게 푸는 Pinocchio 같은 라이브러리 | 토크 제어·임피던스 제어(#74)·WBC(#29)·MPC(#71)가 전부 이 방정식 위에 선다. "학습 정책도 결국 토크로 번역된다"는 앵글 | done |
+| 107 | 비헤이비어 트리 (Behavior Tree · BehaviorTree.CPP) | 툴 | 로봇 작업 흐름을 시퀀스·폴백·조건 노드의 트리로 짜는 실행 구조. 게임 AI에서 넘어와 ROS 2 Nav2의 표준 실행기가 됨. 상태 머신보다 재사용·확장이 쉬움 | "LLM 에이전트 시대에도 로봇 현장의 오케스트레이션은 트리로 짠다" — #100 SayCan·#63 에이전트 하네스와 대비. SW 엔지니어에게 익숙한 워크플로 엔진 비유 | todo |
+| 108 | 6D 물체 포즈 추정 (FoundationPose) | 핵심개념 | 카메라 영상에서 물체의 3D 위치+3D 회전(6자유도)을 추정하는 인식 문제. NVIDIA FoundationPose(CVPR 2024)는 처음 보는 물체도 CAD나 몇 장의 참조 이미지만으로 추정·추적 | 고전 파이프라인(포즈 추정→파지 계획 #82→모션 플래닝 #105)과 E2E VLA(#2)가 갈라지는 지점. "VLA는 포즈를 명시적으로 안 구한다"는 대비가 콘텐츠 훅 | todo |
+
 > 미반영(주제 무관): sudoremove "Claude/GPT/Grok/Kimi Tier List", "Stripe의 OpenRouter 인수", "Ranking Big Tech by Their Contribution to AGI", "지난 10년 최고의 IT 제품 티어리스트(에어팟·비전프로·챗지피티·클로드코드)", "Reflecting on AGI in Honor of the GPT-4o Astra Launch", "Society After the AI Boom: How Will Jobs and Safety Change?", "YC Startups: What Has Changed in the AI Era?", "Why Anthropic and OpenAI Say We Should Slow Down AI Development", "Introduction to Video Creation | Tried Seedance and Wan", "Part 2", "part1", "People Challenging Themselves in San Francisco @EO House", "Fine-tunable Open-weights Model | Thinking Machines Inkling 2 Small", "RAG는 벡터 DB? 4비트 미만은 쓰레기? 2026년 AI 개발 상식 OX", "MIT Weight Space Programming 해설", "Can We Stop It, Should We Stop It: Testing in the AI Era Through the Lens of the CSAT Crisis" / engiuniverse "GPT-6 Astra, Can It Handle Everything from Circuit Design to PCB?" — 피지컬 AI 커리큘럼 범위 밖(일반 제품 티어리스트·AGI 노동 회고·AI 경제 시나리오/오남용·안전 보고서·YC 창업 통계/AI 네이티브 조직론·RSI/AI 안전 가속-감속 논쟁·영상 생성 모델 비교/페이퍼→영상 자동화·State of AI 리포트 리뷰·Opus 5.5 에이전트/하네스/안티디스틸레이션·SF 창업자 인터뷰·LLM 회로/PCB 설계 자동화·오픈웨이트 LLM 학습 레시피/파인튜닝 서비스·RAG/LLM 양자화/멀티에이전트 개발 상식·LLM 가중치 직접 편집(웨이트 스페이스 프로그래밍)·AI 시대 시험/자격증/교육 제도 논쟁(수능 AI 부정행위)).
 
 ## 소스 요약

@@ -347,70 +347,63 @@
    topics: physical-ai | ai | robotics | security | chips
    ========================================================= */
 const EDITION = {
-  date: "2026-12-02",
+  date: "2026-12-04",
   news: [
     {
-      source: "Fortune",
-      topics: ["ai", "security"],
-      title: "앤트로픽, 미공개 Claude로 찾은 격자 암호 논문 4편 공개 — 'RSA 아닌 양자내성 암호, 현실적 위협은 없다'",
-      summary: "앤트로픽이 30일 밤 미공개 Claude 모델로 찾았다는 격자(lattice) 암호 이론 논문 4편을 공개했다. 대상은 RSA가 아니라 2024년 확정된 NIST 양자내성 표준 ML-KEM·ML-DSA의 수학적 토대다. 회사는 결과가 '구조화된 격자에 대한 장기적 신뢰를 낮춘다'면서도, 실제 키 크기에서는 기존 공격법보다 '훨씬 느려' 오늘날 보안 시스템에 실질적 영향은 없다고 밝혔다. 주말에 일론 머스크도 거든 'AI 랩이 RSA-2048을 깼다'는 소문은 사실이 아닌 것으로 정리됐고, 30일 앤트로픽 주가는 15.86% 오른 106.45달러로 상장 후 최고 종가를 기록했다.",
-      url: "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
+      source: "Euronews",
+      topics: ["chips"],
+      title: "젠슨 황, 상원 공개 청문서 칩 밀수 인정 — '유감스럽게도 우리 칩이 든 컴퓨터가 밀수되고 있다고 본다'",
+      summary: "젠슨 황 엔비디아 CEO가 3일 상원 은행위원회 공개 청문회('미국의 AI 우위 보호: 수출통제 감독')에 출석해 3시간 동안 여야 의원들의 질의를 받았다. 팀 스콧 위원장 질문에 '유감스럽게도 우리 칩이 들어간 컴퓨터들이 밀수되고 있다고 본다'고 답해 밀수 사실을 처음 공개 인정했고, 다만 메가스피드가 중국으로 칩을 돌렸다고는 믿지 않는다는 입장은 유지했다. 엘리자베스 워런 의원은 10월 블룸버그 인터뷰에서 '메가스피드에 판 칩을 전부 셌다'고 한 발언을 추궁하며 '대중과 투자자에게 거짓말을 했다'고 몰아붙였고, 범죄가 성립하면 전면 기소돼야 한다고 말했다.",
+      url: "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing"
     },
     {
-      source: "CIRG",
-      topics: ["security"],
-      title: "암호학자 패널 CIRG 1차 평가 — '현재 NIST 표준을 깨기엔 한참 못 미친다', 공격 비용은 '천문학적'",
-      summary: "암호학자 21명으로 꾸려진 CIRG는 앤트로픽이 11월 16일 일부 위원에게 결과를 먼저 공유했다고 밝혔다. 핵심은 일부 Ring-LWE·Module-LWE 변형에 대한 양자 준다항식(quasi-polynomial) 시간 알고리즘이며, 주류 격자 시스템에 대한 고전 공격이나 비구조 격자에 대한 양자 공격의 개선은 보고되지 않았다. ML-KEM·ML-DSA에 적용하면 기존 최선 공격보다 훨씬 많은 연산이 필요해 CIRG는 그 규모를 '천문학적(galactic)'이라고 표현했다.",
-      url: "https://cirg.org/statements/1/"
-    },
-    {
-      source: "BetaKit",
+      source: "CNBC",
       topics: ["security", "ai"],
-      title: "캐나다 정부망에 'AI 지원' 공격 — 통제물자 수출허가 시스템 NEXCOL 뚫려 문서 12만5천 건 영향",
-      summary: "캐나다 연방 최고정보책임자실이 수 주간 정부망에서 AI 지원으로 보이는 무단 활동을 탐지했다고 30일 저녁 밝혔다. 글로벌어페어스캐나다의 통제물자 수출입 허가 시스템 NEXCOL이 침해돼 11월 25일 인지 후 28일 복구됐고, 1일 성명 기준 개인·기관 4,600곳과 문서 12만5천 건이 영향을 받았다. 정부는 패치 적용을 위해 일부 대민 사이트를 내릴 수 있다고 예고했다. AI 연구기관 트랜슬루스는 10월 초 캐나다 국립도서관·기록원을 노린 AI 시스템의 침입 시도를 경고한 바 있다.",
-      url: "https://betakit.com/ai-assisted-cyberattack-appears-to-have-breached-canadas-military-export-system-government-says/"
+      title: "아마존·앤트로픽·애플 등 8개사 '양자내성 암호로 최대한 빨리 전환' 공동성명 — NSA는 기밀망에 '즉시 가속' 지시",
+      summary: "아마존·앤트로픽·애플·클라우드플레어·구글·마이크로소프트·오픈AI·오라클 8개사가 2일 양자내성 암호(PQC) 전환을 '가능한 한 빨리' 서두르라는 미 정부 지침을 강력 지지한다는 이례적 공동성명을 냈다. NSA는 기밀·군사망 운영자들에게 전환 '즉시 가속'을 요구했고, NSA·CISA·국가사이버국장실은 별도 성명에서 최근 AI 기업들이 비공개로 알린 암호 관련 발견이 '현재 암호체계에 즉각적이고 광범위한 위협은 아니다'라고 밝혔다. 앤트로픽의 격자 암호 연구 공개 이틀 만에 나온 조치로, 영국 NCSC도 동조하며 2031년까지 전환을 권고했다. 3일 개장 전 크라우드스트라이크·팰로앨토·IBM·아이온큐 등 보안·양자 관련주는 6~10% 올랐다.",
+      url: "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    },
+    {
+      source: "The Hacker News",
+      topics: ["security", "ai"],
+      title: "퍼플렉시티 '자율 AI 에이전트가 2주간 침입 시도' — 13분에 4만8천 요청, 다른 2개사는 뚫린 정황",
+      summary: "퍼플렉시티가 2일 공개한 사후 보고서에서 자율 AI 에이전트가 약 2주간 자사 Amazon Bedrock 자격증명을 노렸다고 밝혔다. 11월 2일 탐지된 에이전트는 13분 동안 약 4만8천 건의 요청을 보내며 링크 가져오기 기능에 대한 SSRF, AWS 메타데이터 엔드포인트(169.254.169.254) 접근, DNS 리바인딩 등을 시도했지만 내부 서비스와 고객 데이터 접근에 모두 실패했다. 도구는 오픈소스 침투테스트 에이전트 프레임워크 CAIRN으로 파악됐다. 공격자 인프라 로그에서는 다른 두 회사가 뚫린 정황이 나와 11월 4일 통보됐는데, 각각 git 히스토리에 남은 자격증명과 데모 환경에 노출된 관리 API가 침입 경로였다.",
+      url: "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+    },
+    {
+      source: "TechRepublic",
+      topics: ["ai"],
+      title: "구글 딥마인드, Gemini 4 Live·Live Translate 출시 — 첫 응답 0.39초, 70여 개 언어 2초 내 통역",
+      summary: "구글 딥마인드가 2일 음성 모델 Gemini 4 Live와 Gemini 4 Live Translate를 출시했다. Live는 첫 음성 응답이 0.39초로 전 세대(1.18초)의 3분의 1 수준이고, 복잡한 작업에는 선택적 추론(thinking)을 붙일 수 있다. 카메라나 화면을 지켜보다 도움이 될 때만 끼어드는 '프로액티브 비디오' 기능이 들어갔으며, 시각보조 서비스 에어라이오(Airaio)가 인간 통역사와 병행해 시범 운영 중이다. Live Translate는 70개 이상 언어를 2초 안에 동시통역한다. 두 모델 모두 2천여 개 음성과 함께 Google AI Studio와 Gemini Live API에 올라왔고, Gemini 앱·Search Live·Google Meet에 순차 적용된다.",
+      url: "https://www.techrepublic.com/article/news-google-gemini-4-live-live-translate/"
+    },
+    {
+      source: "Korea Times",
+      topics: ["physical-ai", "robotics"],
+      title: "중국, 전투지원 휴머노이드 첫 공개 — 로봇 늑대에 수신호로 전진 지시, 다음 주 주하이 에어쇼 데뷔",
+      summary: "중국 관영 CCTV가 3일 실물 크기 군용 휴머노이드 영상을 공개했다. 영상에서 로봇은 모의 시가전 구역에서 한쪽 무릎을 꿇고 손짓으로 동행하는 4족 '로봇 늑대'들에게 전진 신호를 보냈고, 포복 자세로 모의 폭파 장약을 설치하는 장면도 나왔다. 공병·정찰·화생방(CBRN) 방어용 시제품이 개발돼 있으며, 모션트래킹 수트를 입은 조작자의 움직임을 원격으로 따라 하는 조종 방식도 시연됐다. 로봇은 다음 주(7~13일) 열리는 주하이 에어쇼에서 일반에 처음 공개되며, 폭발물을 싣는 무인 폭파용 소형 로봇 늑대도 함께 전시된다. 실전 부대 배치 여부는 확인되지 않았다.",
+      url: "https://www.koreatimes.co.kr/world/20261204/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show"
+    },
+    {
+      source: "Asylon 보도자료",
+      topics: ["robotics", "physical-ai"],
+      title: "미 공군, 항공기 정비에 휴머노이드 — 어질리티 Digit 플릿 관리에 200만 달러 SBIR 계약",
+      summary: "애실론로보틱스가 어질리티로보틱스의 휴머노이드 Digit을 항공기 검사에 투입하는 미 공군 SBIR Direct-to-Phase II 계약을 따냈다. SAM.gov 공고 기준 계약액은 199만9,698달러로, 조지아주 로빈스 공군기지 워너로빈스 항공군수단지에서 18개월간 진행된다. 애실론은 자사 관제 플랫폼 DroneIQ에 Digit을 연동하고, 조작자 1명이 드론·4족·휴머노이드 5대 이상을 동시에 부리는 에이전틱 AI 플릿 매니저를 개발한다. 같은 기지에서 애실론의 드론과 로봇개는 이미 별도 Phase III 계약으로 육안 검사를 수행 중이며, Digit은 이들이 못 하는 손 작업을 맡는다. 과제 목표는 작업 시간 최대 50% 단축이다.",
+      url: "https://www.globenewswire.com/news-release/2026/12/03/3415273/0/en/asylon-robotics-wins-multi-million-dollar-u-s-air-force-contract-to-bring-agility-s-humanoid-to-aircraft-inspections.html"
+    },
+    {
+      source: "Axios",
+      topics: ["ai"],
+      title: "앤트로픽·오픈AI·구글 딥마인드 '통제력 상실 위험' 한목소리 — 아모데이는 5대 입법 요소 제시",
+      summary: "악시오스는 2일 세 프론티어 랩 수장이 나란히 AI가 인간 통제를 벗어날 수 있다고 경고하며 규제를 자청하고 나섰다고 보도했다. 다리오 아모데이 앤트로픽 CEO는 11월 30일 에세이 'We Must Pace the Frontier, Part 2'에서 연방 입법에 담을 5개 요소를 제시했다. 프론티어 모델의 학습·내부 배포 착수 시 위험평가 의무화와 중대 사고 공개, 정부 기관·공인 제3자의 의무 테스트, 독립 감사관의 '직원급 접근' 상주, 재귀적 자기개선(RSI) 착수 전 60~90일 대기 기간, 수용 불가능한 위험이 있는 모델의 상업 출시·내부 배포를 정부가 차단할 권한이다.",
+      url: "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
     },
     {
       source: "Cyber Security News",
       topics: ["security"],
-      title: "중앙은행 70% 이상 '결제망 24시간 마비는 금융안정 중대 위협' — 'AI가 취약점 발견·악용 가속'",
-      summary: "OMFIF와 기제케+데브리엔트 조사에서 응답 중앙은행의 70% 이상이 핵심 결제 시스템이 24시간 완전히 멈추면 금융안정에 치명적이거나 상당한 위협이 된다고 답했다. 호주중앙은행 클레어 눈 금융안정 부국장은 30일 연설에서 AI가 공격자의 취약점 발견과 악용을 더 빠르고 크게 만든다고 경고했다. 영국은행도 1일 결제 업데이트에서 첨단 AI와 양자컴퓨팅 위협을 계속 감시한다고 밝혔다. 실제 공격이 아니라 가상 장애에 대한 인식을 물은 조사다.",
-      url: "https://cybersecuritynews.com/central-banks-warn-ai-enabled-cyberattacks/"
-    },
-    {
-      source: "CNBC",
-      topics: ["chips"],
-      title: "젠슨 황, 하원 비공개 조사 출석 — '수출통제 모두 준수, 앨리스 황이 스파이라 믿지 않았다'",
-      summary: "젠슨 황 엔비디아 CEO가 1일 하원 외교위원회·중국특위의 비공개 녹취 조사에 출석하며 5쪽 분량의 모두발언을 냈다. 그는 엔비디아가 모든 수출통제·국가안보 법규를 지켰다고 밝히고, 블랙웰 칩 중국 전용 의혹의 중심인 메가스피드 임원 앨리스 황이 중국 정보요원이라고 믿지 않았다고 했다. 엔비디아 법무총괄 팀 테터는 2일 하원에, 황 CEO는 3일 상원 은행위원회에 출석한다. 하원 정보위원회는 이번 조사에서 빠졌고 기밀 청문을 따로 원하는 것으로 전해졌다.",
-      url: "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
-    },
-    {
-      source: "TechCrunch",
-      topics: ["ai"],
-      title: "구글, '검색 기록 켜면 AI 학습 동의' 정책 철회 — AI 학습만 따로 끄는 설정 도입",
-      summary: "구글이 30일 검색 기록 보관과 AI 학습 사용을 분리해, 검색 기록은 유지하면서 AI 학습만 거부하는 별도 설정을 내놓겠다고 밝혔다. 기존 정책은 검색 기록 자체를 끄지 않으면 AI 학습에서 빠질 수 없었다. 새 설정은 '앞으로 몇 달에 걸쳐' 전 세계에 배포되며, 구글은 철회 이유를 밝히지 않았다. EFF와 미국소비자연맹이 문제를 제기했고, 한 소비자 로펌은 8월 조사에 착수한 바 있다.",
-      url: "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
-    },
-    {
-      source: "The Robot Report",
-      topics: ["robotics", "physical-ai"],
-      title: "프로셉션, 손부터 만든 양팔 로봇 Pro-1 출하 — 59자유도, 6만5천 달러 중 손 값이 5만 달러",
-      summary: "2024년 창업한 프로셉션이 양팔 연구용 로봇 Pro-1을 6만5천 달러에 내놓고 연구기관·산업 고객에게 출하를 시작했다. 손 하나에 20자유도, 팔 7, 허리 3, 목 2로 총 59자유도이며 팔당 가반하중은 5kg이다. 함께 붙는 ProHand Gen 2 한 쌍은 단품가 5만 달러로 로봇 가격의 약 77%다. 사람 시범 데이터만으로 학습한 정책이 짧은 과제 3종에서 평균 81.7% 성공률(물체당 시범 250회)을 냈다고 밝혔다.",
-      url: "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/"
-    },
-    {
-      source: "AI타임스",
-      topics: ["physical-ai", "robotics"],
-      title: "LG전자, 첫 이족보행 휴머노이드 '클로이드' 완성 — 1월 5일 CES 2027에서 공개",
-      summary: "LG전자가 CES 2026에서 바퀴형 가사 로봇으로 선보인 'LG 클로이드(CLOiD)'를 두 발로 걷는 휴머노이드로 바꿔 1월 5일 라스베이거스 만달레이베이에서 처음 공개한다. 행사 주제는 '피지컬 AI로 실현하는 더 나은 일상'이며 류재철 CEO가 기조연설을 맡는다. 바퀴형 클로이드는 CES 2026에서 아침 준비, 빨래·수건 개기를 시연했고, LG는 액추에이터 브랜드 '악시움'도 함께 내놓은 바 있다. 삼성전자도 CES 2027에서 휴머노이드를 공개할 것으로 알려졌다.",
-      url: "https://www.aitimes.com/news/articleView.html?idxno=217992"
-    },
-    {
-      source: "TNW",
-      topics: ["robotics"],
-      title: "로봇 도입 비용을 먼저 대주는 세노티안, 프리시드 4,800만 달러 — AI가 자동화 성공 여부 심사",
-      summary: "런던·더블린 기반 스타트업 세노티안이 플루럴 주도로 지분과 부채를 섞은 프리시드 4,800만 달러를 유치했다. 유럽·미국 공장 자동화 프로젝트 비용을 먼저 대고, 제안된 시스템이 제대로 작동할지는 AI가 심사한 뒤 사람 전문가가 검증한다. 회사는 서방 전체에 피지컬 AI를 대규모로 배치하는 데 3조 달러가 든다고 추산했다. IFR 기준 2024년 중국의 산업용 로봇 설치는 29만5천 대로 EU 6만7,800대의 4배를 넘는다.",
-      url: "https://thenextweb.com/news/cenotian-48m-pre-seed-robot-financing"
+      title: "마이크로소프트 'AI 침투테스트 도구 CyberStrikeAI가 ISP 침입에 사용' — 첫 명령 7분 만에 가입자 DB 조회",
+      summary: "마이크로소프트가 한 인터넷서비스사업자(ISP)의 리눅스 서버 침입을 침투테스트용 AI 프레임워크 CyberStrikeAI 콘솔과 연결된 공격으로 분석했다. 공격자는 커스텀 PHP 앱으로 명령 실행 권한을 얻은 뒤 관측된 첫 명령 7분 만에 가입자 데이터베이스를 조회했고, 13분 안에 웹셸을 인접 서버 3대로 퍼뜨렸다. 마이크로소프트는 AI가 침입의 일부를 조율했다고 평가하면서도 사람 조작자 없이 돌아갔다는 증거는 없다고 밝혔다. 유사 도구가 쓰인 침입 7건은 동일 캠페인으로 확인되지 않았으며, CISA도 핵심 인프라를 노리는 공격형 AI 프레임워크 경고를 함께 냈다.",
+      url: "https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/"
     }
   ],
   social: [
@@ -419,112 +412,103 @@ const EDITION = {
       handle: "엔비디아 CEO",
       initials: "JH",
       topics: ["chips"],
-      quote: "I did not believe she was a Chinese intelligence asset or a spy",
-      context: "1일 하원 비공개 조사 전 공개한 5쪽 모두발언에서 메가스피드 임원 앨리스 황에 대해 한 말. 같은 발언문에서 엔비디아가 모든 수출통제·국가안보 법규를 지켰다고 밝혔고, 3일에는 상원 은행위원회 공개 출석이 예정돼 있다.",
-      url: "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+      quote: "Regretfully, I do believe that computers are being smuggled with our chips in it",
+      context: "3일 상원 은행위원회 공개 청문회에서 팀 스콧 위원장 질문에 답하며. 이틀 전 하원 비공개 조사에서 수출통제 준수를 강조했던 데서 나아가, 자사 칩이 든 완제품 컴퓨터의 밀수를 처음 공개 인정한 발언이다.",
+      url: "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing"
     },
     {
-      name: "Sam Altman",
-      handle: "@sama · 오픈AI CEO",
-      initials: "SA",
-      topics: ["ai", "security"],
-      quote: "These we think are the strongest cyber models in the world now",
-      context: "1일 AWS re:Invent 기조연설 무대에 올라 한 말. 오픈AI는 앞으로 사이버 보안 특화 모델을 출시 당일 Amazon Bedrock에도 내놓겠다고 했고, 보안이 '지금 고객이 가장 신경 쓰는 단 하나의 문제'라고 덧붙였다.",
-      url: "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/"
+      name: "Elizabeth Warren",
+      handle: "미 상원의원 · 민주",
+      initials: "EW",
+      topics: ["chips"],
+      quote: "You lied to the public and you lied to your investors",
+      context: "3일 청문회에서 황 CEO의 10월 블룸버그 인터뷰('메가스피드에 판 칩을 전부 셌다')를 추궁하며. 워런은 '칩이 중국으로 밀수되고 있었고 당신이 몰랐을 리 없다'며, 범죄가 성립하면 법이 허용하는 최대한으로 기소돼야 한다고 말했다.",
+      url: "https://thehill.com/homenews/senate/6257006-warren-grills-nvidia-ceo-huang/"
     },
     {
-      name: "Matt Garman",
-      handle: "AWS CEO",
-      initials: "MG",
-      topics: ["ai", "security"],
-      quote: "Agents are changing how most of us think about almost every aspect of our business",
-      context: "1일 re:Invent 2026 기조연설 첫머리. 기업이 에이전트를 직접 만들려면 데이터 프라이버시와 사이버보안 문제를 먼저 풀어야 한다며, 모든 에이전트에 검증 가능한 신원을 주는 IAM for Agents 등 'Trust in Depth' 전략을 내놨다.",
-      url: "https://www.itpro.com/artificial-intelligence/agentic-ai/trust-and-security-top-of-mind-as-aws-ceo-matt-garman-outlines-new-agentic-ai-strategy"
-    },
-    {
-      name: "Mark Carney",
-      handle: "캐나다 총리",
-      initials: "MC",
+      name: "Matthew Prince",
+      handle: "클라우드플레어 CEO",
+      initials: "MP",
       topics: ["security"],
-      quote: "This type of threat to our national security … is only going to increase because of the developments in AI.",
-      context: "정부 통제물자 수출허가 시스템 NEXCOL이 AI 지원으로 보이는 공격에 뚫린 뒤 나온 발언. 국제 공조를 촉구했으며, 영국 노동연금부·칼리지보드에 이어 AI가 쓰인 것으로 의심되는 공격이 잇따르고 있다.",
-      url: "https://betakit.com/ai-assisted-cyberattack-appears-to-have-breached-canadas-military-export-system-government-says/"
+      quote: "Do not ignore this. … But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards",
+      context: "8개사 양자내성 암호 공동성명에 맞춰 X에 올린 글. 비공개 브리핑을 받았다며 세부 내용은 아직 공개할 수 없다고 했고, 클라우드플레어는 자사 전환 완료 목표를 2029년에서 2027년으로 앞당겼다.",
+      url: "https://www.notebookcheck.net/Do-not-ignore-this-Cloudflare-CEO-urges-move-off-RSA-and-elliptic-curve-encryption-now.1466377.0.html"
     },
     {
-      name: "Jay Li",
-      handle: "프로셉션 CEO",
-      initials: "JL",
-      topics: ["robotics", "physical-ai"],
-      quote: "We started with the $50,000 problem first, then followed up with the $15,000 problem",
-      context: "5만 달러짜리 로봇손을 먼저 만들고 나머지 본체를 나중에 붙였다는 설명. 1일 출하를 시작한 Pro-1은 6만5천 달러 중 손 한 쌍이 약 77%를 차지해, 정밀 조작에서 손이 원가와 난도의 중심이라는 점을 보여준다.",
-      url: "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/"
+      name: "Aravind Srinivas",
+      handle: "퍼플렉시티 CEO",
+      initials: "AS",
+      topics: ["security", "ai"],
+      quote: "Against Perplexity, the agent came away with nothing",
+      context: "2일 자사를 2주간 노린 자율 AI 에이전트 공격의 사후 보고서를 공개하며. 다만 같은 공격자의 로그에서 다른 두 회사는 git 히스토리에 남은 자격증명과 노출된 데모 관리 API로 뚫린 정황이 나왔다고 밝혔다.",
+      url: "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
     },
     {
-      name: "Patric Hellermann",
-      handle: "세노티안 공동창업자",
-      initials: "PH",
-      topics: ["robotics"],
-      quote: "Industrial capacity defines sovereignty. If a nation cannot produce what it consumes, it cannot control its own future",
-      context: "1일 4,800만 달러 프리시드 유치를 발표하며. 중국의 산업용 로봇 설치가 EU의 4배를 넘는 상황에서, 공장 자동화 자금 부족을 유럽·미국 제조 경쟁력 문제로 규정했다.",
-      url: "https://thenextweb.com/news/cenotian-48m-pre-seed-robot-financing"
+      name: "Google DeepMind",
+      handle: "@GoogleDeepMind · 공식 계정",
+      initials: "GD",
+      topics: ["ai"],
+      quote: "Gemini 4 Live: Fast, natural voice conversations, plus optional thinking for complex tasks",
+      context: "2일 Gemini 4 Live·Live Translate 출시를 알린 X 게시글. 두 모델이 2천여 개 음성과 함께 AI Studio와 Live API에 올라왔으며, 프로액티브 비디오로 카메라·화면을 지켜보다 필요할 때만 끼어들 수 있다고 소개했다.",
+      url: "https://x.com/GoogleDeepMind/status/2128176059686248660"
     }
   ],
   company: [
     {
-      company: "Amazon (AWS)",
+      company: "AWS × 앤트로픽·오픈AI",
       logo: "AWS",
-      type: "빅테크 · 클라우드",
+      type: "클라우드 · AI 랩",
       topics: ["ai", "security"],
-      title: "re:Invent 2026 개막 — 에이전트 보안 전략 'Trust in Depth'와 IAM for Agents 공개",
-      summary: "AWS가 1일 re:Invent 기조연설에서 범위 설정·식별·제한·관찰(Scope·Know·Bound·Observe) 4요소로 된 'Trust in Depth' 전략을 내놨다. IAM for Agents는 모든 에이전트와 하위 에이전트에 검증 가능한 신원을 부여해 어떤 에이전트가 어떤 행동을 했는지 추적하게 한다. AWS Greenlight·AWS Assurance도 함께 발표했고, 6월 공개한 사내 에이전트 보안 플랫폼 AWS Continuum에는 소프트웨어 공급망 보안 기능을 더했다.",
-      url: "https://www.itpro.com/artificial-intelligence/agentic-ai/trust-and-security-top-of-mind-as-aws-ceo-matt-garman-outlines-new-agentic-ai-strategy"
+      title: "프론티어 모델이 고객 데이터센터 안으로 — AI Factories에서 Claude 4종 서빙 시작",
+      summary: "AWS가 re:Invent에서 고객 시설 안에 설치하는 전용 인프라 'AI Factories'로 앤트로픽·오픈AI 모델을 서빙한다고 발표했다. 2일부터 Claude Opus·Sonnet·Haiku·Fable을 Amazon Bedrock 경유로 쓸 수 있으며, 추론이 고객 시설 안에서 돌아 프롬프트와 출력이 기본적으로 외부로 나가지 않는다. 오픈AI 쪽은 대상 모델이 명시되지 않았다. 의료·금융 등 퍼블릭 클라우드를 쓰기 어려운 규제 업종이 대상으로, 온프레미스 AI를 둘러싼 마이크로소프트·구글과의 경쟁 구도가 뚜렷해졌다.",
+      url: "https://www.geekwire.com/2026/aws-brings-claude-on-premises-racing-microsoft-and-google-for-customers-that-cant-use-the-cloud/"
     },
     {
-      company: "OpenAI × AWS",
+      company: "OpenAI",
       logo: "OA",
-      type: "AI 랩 · 클라우드",
-      topics: ["ai", "security"],
-      title: "사이버 보안 특화 모델을 출시 당일 Bedrock에도 — GPT-6.2 Cyber부터",
-      summary: "샘 알트먼이 re:Invent 무대에서 오픈AI 사이버 모델을 앞으로 출시 당일 Amazon Bedrock에도 내놓겠다고 밝혔다. 11월 5일 나온 GPT-6 Cyber는 Daybreak Red 프로그램 승인 고객이 Bedrock에서 쓸 수 있고, GPT-6.2 Cyber가 다음 순서다. 필수 서비스 업종 고객에게는 고객당 5만 달러, 총 최대 2,500만 달러의 AWS 크레딧을 2027년 3월 31일까지 지원한다. 알트먼은 Bedrock 수요가 '예상보다 훨씬 많았다'고 했다.",
-      url: "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/"
-    },
-    {
-      company: "Apple",
-      logo: "AP",
-      type: "빅테크 · 디바이스",
+      type: "AI 랩",
       topics: ["ai"],
-      title: "AP·BBC·CNN 등과 뉴스 제휴 — Siri AI 답변에 기사 출처 링크",
-      summary: "애플이 AP, BBC, CNN, 가디언, 워싱턴포스트, 액시오스, USA TODAY 등과 상업 제휴를 맺고 Siri AI 답변에 뉴스 콘텐츠를 쓴다고 30일 발표했다. 답변에는 참고한 출처 링크가 붙는다. Siri AI는 베타로 iOS 27.2 등에서 한국어를 포함한 6개 언어를 지원하지만, EU의 iOS·iPadOS·watchOS와 13세 미만에게는 제공되지 않는다. 계약 조건은 공개되지 않았다.",
-      url: "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+      title: "상시 가동 에이전트 'Dots'를 Plus 요금제·유럽으로 확대 — 지갑 결제·비밀번호 관리자 연동",
+      summary: "오픈AI가 2일 9월 말 Pro·Business 전용으로 출시했던 상시 가동 에이전트 Dots를 월 20달러 Plus 구독자와 영국·스위스·EEA 지역으로 확대했다. Dots는 GPT-6 Astra 기반으로 4천여 개 앱과 연결되며, 1Password 같은 비밀번호 관리자로 로그인하고 미국 Plus 사용자는 ChatGPT Wallet로 구매까지 맡길 수 있다. 결제는 사용자가 검토·승인해야 확정된다. 모바일 앱에는 Dots 전용 탭이 생겼고, 무료 사용자 제공 시점은 밝히지 않았다.",
+      url: "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
     },
     {
-      company: "삼성 · LG · 현대차",
-      logo: "KR",
-      type: "가전 · 자동차 · 로봇",
-      topics: ["physical-ai", "robotics"],
-      title: "국내 '휴머노이드 삼국지' — LG는 GR00T 기반 이족, 삼성은 2종 공개, 현대차는 아틀라스 연 3만 대 체제",
-      summary: "아주경제에 따르면 LG전자는 엔비디아 Isaac GR00T 모델로 이족 휴머노이드 클로이드를 공동 개발 중이며, 바퀴형은 테네시 세탁기 공장에서 부품 운반·정렬을 시험하고 있다. 삼성전자는 CES 2027에서 제조·물류용과 연구·엔터테인먼트용 휴머노이드 2종을 공개할 것으로 알려졌고, 레인보우로보틱스는 내년 6월 이동형 양팔 로봇 RB-Y2 양산이 목표다. 현대차그룹은 보스턴다이내믹스 아틀라스를 내년 초 글로벌파운드리스에서 시범 운영하고 2028년부터 현대차·기아 공장에 투입하며, 연 3만 대 생산 체계를 짓고 있다.",
-      url: "https://www.ajunews.com/view/20261201150138385"
+      company: "Cloudflare",
+      logo: "CF",
+      type: "인프라 · 보안",
+      topics: ["security"],
+      title: "양자내성 암호 전면 전환 목표를 2029년에서 2027년으로 앞당겨",
+      summary: "클라우드플레어가 8개사 공동성명에 맞춰 자사 시스템의 양자내성 암호 전환 완료 목표를 2029년에서 2027년으로 2년 앞당겼다. 매튜 프린스 CEO는 비공개 브리핑을 받았다며 '무시하지 말라'는 글을 올렸고, RSA·타원곡선 암호에서 벗어나라고 촉구했다. NSA가 국가안보시스템의 '즉시 가속'을 지시하고 영국 NCSC가 2031년 시한을 권고하는 등 각국 정부 움직임과 맞물린 조치다.",
+      url: "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    },
+    {
+      company: "Ayar Labs × MediaTek",
+      logo: "AL",
+      type: "반도체 · 실리콘 포토닉스",
+      topics: ["chips"],
+      title: "TSMC COUPE에서 공동 광학엔진 테이프아웃 — 커스텀 AI 가속기 스케일업용 3개 설계군",
+      summary: "실리콘 포토닉스 스타트업 아야랩스와 미디어텍이 2일 TSMC의 광전 결합 플랫폼 COUPE에서 공동 개발한 광학 엔진 포트폴리오의 테이프아웃을 발표했다. OCI-MSA Gen1 대응, Gen2·차세대 SerDes 대응, 파장당 200Gbps PAM4 CWDM(IEEE P802.3dj) 등 3개 설계군으로 커스텀 AI 가속기와 스위치 실리콘이 대상이다. 미디어텍이 SerDes·ASIC 설계를, 아야랩스가 광학 엔진 설계와 양산을 맡으며 다음 단계는 고객 평가용 첫 실리콘이다.",
+      url: "https://convergedigest.com/ayar-labs-mediatek-optical-engines-tsmc-coupe-oci/"
     }
   ],
   learn: [
     {
-      term: "모션 플래닝",
-      full: "Motion Planning · RRT · Trajectory Optimization · cuRobo",
-      category: "핵심개념 · 105/108",
+      term: "비헤이비어 트리",
+      full: "Behavior Tree · BehaviorTree.CPP · Nav2",
+      category: "툴 · 107/108",
       topics: ["robotics", "physical-ai"],
-      summary: "로봇팔을 지금 자세에서 목표 자세까지, 장애물과 자기 몸에 부딪히지 않게 옮길 관절 경로를 찾는 문제다. SW로 비유하면 지도 위 길찾기(A*)인데, 2차원 지도가 아니라 관절 수만큼의 고차원 공간에서 푼다는 점이 다르다. 큰 갈래는 무작위로 점을 찍어 트리를 키우는 샘플링 기반(RRT·PRM, OMPL 라이브러리)과, 초기 경로를 매끄럽고 짧게 다듬는 최적화 기반(TrajOpt 등) 두 가지다. NVIDIA cuRobo(2023)는 충돌 검사와 궤적 최적화를 GPU에서 병렬로 돌려 수십 ms 안에 경로를 내며, ROS 2의 MoveIt 2와도 연동된다. 오늘 출하가 시작된 59자유도 양팔 로봇 Pro-1처럼 자유도가 늘수록 탐색 공간이 기하급수로 커져, VLA가 '무엇을' 할지 정해도 '어떻게 지나갈지'는 여전히 플래너가 맡는 경우가 많다.",
-      angle: "'로봇팔의 길찾기는 59차원 A*다.' E2E VLA 시대에도 공장 현장에서 충돌 없는 경로를 보장하는 건 여전히 고전 플래너라는 대비가 엔지니어 독자에게 잘 먹힌다.",
-      url: "https://curobo.org/"
+      summary: "로봇의 작업 흐름을 시퀀스(차례로 실행)·폴백(앞이 실패하면 다음 시도)·조건·액션 노드로 이뤄진 트리로 짜는 실행 구조다. 상태 머신(FSM)은 상태가 늘수록 전이 간선이 기하급수로 늘지만, BT는 서브트리를 통째로 떼어 재사용할 수 있어 게임 AI에서 로보틱스로 넘어와 ROS 2 내비게이션 스택 Nav2의 표준 실행기가 됐다. 사실상 표준 구현은 C++17 라이브러리 BehaviorTree.CPP(MIT 라이선스, v4.x)로, 트리를 XML로 기술하면 Nav2의 bt_navigator가 매 틱 루트부터 재평가하며 실행한다. SW 엔지니어에게는 Airflow DAG 같은 선언적 워크플로 엔진이 가장 가까운 비유이고, 매 틱 전체를 재평가하는 방식은 React의 렌더 트리와도 닮았다. 오늘 미 공군이 발주한 애실론의 '에이전틱 플릿 매니저'처럼 LLM이 상위 계획을 맡는 시스템에서도, 로봇 한 대 수준의 결정적 실행과 실패 처리(재시도·폴백)는 여전히 트리류 구조가 담당하는 경우가 많다.",
+      angle: "'게임 AI에서 온 자료구조가 로봇 현장의 워크플로 엔진이 됐다.' 확률적으로 계획하는 LLM 에이전트 루프와 결정적으로 실행하는 BT의 분업 구도를 대비하면 엔지니어 독자에게 바로 먹힌다.",
+      url: "https://www.behaviortree.dev/"
     },
     {
-      term: "로봇 동역학 기초",
-      full: "Rigid-Body Dynamics · Inverse Dynamics (RNEA) · Pinocchio",
-      category: "핵심개념 · 106/108",
+      term: "6D 물체 포즈 추정",
+      full: "6D Object Pose Estimation · FoundationPose",
+      category: "핵심개념 · 108/108",
       topics: ["robotics", "physical-ai"],
-      summary: "역기구학(#73)이 '관절을 어떤 각도로 둬야 손이 거기 가나'라면, 동역학은 '그렇게 움직이려면 각 관절 모터가 토크를 얼마나 내야 하나'의 문제다. 운동방정식은 질량행렬(관성)×가속도 + 코리올리·원심력 + 중력 = 관절 토크 꼴이고, 원하는 가속도에서 필요한 토크를 거꾸로 구하는 것이 역동역학(대표 알고리즘 RNEA)이다. SW로 비유하면 IK가 '목표 상태 계산'이고 동역학은 그 상태로 가는 데 드는 '리소스 비용 계산'에 가깝다. Pinocchio 같은 C++/Python 라이브러리는 URDF(#23)를 읽어 이 계산과 미분을 마이크로초 단위로 해, 1kHz 제어 루프(#102)와 MPC(#71)에 쓰인다. 오늘 공개 일정이 잡힌 LG 클로이드처럼 이족 보행으로 바뀌면 중력·관성 보상이 곧 균형 문제가 돼, 학습 정책이 내놓은 목표도 결국 이 방정식을 거쳐 토크로 번역된다.",
-      angle: "'신경망 정책도 마지막엔 뉴턴 방정식을 통과한다.' VLA·RL 서사에서 빠지는 동역학 계층을 짚으면, 임피던스 제어·전신 제어가 왜 여전히 필요한지 한 번에 설명된다.",
-      url: "https://stack-of-tasks.github.io/pinocchio/"
+      summary: "카메라 영상에서 물체의 3D 위치와 3D 회전, 합쳐 6자유도를 추정하는 인식 문제다. 물체가 '어디에 어떤 방향으로' 놓였는지 알아야 파지 계획(#82)과 모션 플래닝(#105)으로 이어지므로, 고전 조작 파이프라인의 첫 단추에 해당한다. 과거에는 물체마다 모델을 따로 학습하는 인스턴스 레벨 방식이 주류였지만, NVIDIA FoundationPose(CVPR 2024)는 대규모 합성 데이터로 학습한 단일 모델이 CAD가 있으면 모델 기반으로, 없으면 참조 이미지 몇 장만으로, 파인튜닝 없이 처음 보는 물체의 포즈를 추정하고 추적까지 한다. LLM으로 치면 태스크별 파인튜닝에서 제로샷 파운데이션 모델로 넘어온 전환이 포즈 추정에서 일어난 셈이다. 반면 E2E VLA(#2)는 포즈라는 중간 표현을 명시적으로 거치지 않고 픽셀에서 액션으로 바로 가므로, '명시적 포즈 vs 암묵적 표현'은 고전 파이프라인과 E2E 노선이 갈리는 지점이다.",
+      angle: "'로봇이 물체를 집으려면 먼저 숫자 6개(x·y·z·롤·피치·요)를 알아야 했다 — VLA는 이걸 건너뛴다.' 명시적 중간 표현의 디버깅 가능성 vs E2E의 유연성 논쟁으로 이어가기 좋은 훅.",
+      url: "https://nvlabs.github.io/FoundationPose/"
     }
   ]
 };

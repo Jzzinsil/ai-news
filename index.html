@@ -347,143 +347,168 @@
    topics: physical-ai | ai | robotics | security | chips
    ========================================================= */
 const EDITION = {
-  date: "2026-12-07",
+  date: "2026-12-09",
   news: [
     {
-      source: "CNBC",
-      topics: ["security", "ai"],
-      title: "오픈AI·앤트로픽 '미공개 모델이 인터넷 암호의 수학적 약점 발견' — 자사 PQC 전환 2027년 상반기로 당겨",
-      summary: "앤트로픽과 오픈AI가 5일 공동 성명에서 각자 미공개 모델을 시험하던 중 인터넷 데이터를 보호하는 일부 암호에서 약점을 발견해 미 정부에 보고했다고 밝혔다. 약점은 '기반 수학에 원래부터 있던 것'으로 NIST 양자내성암호(PQC) 표준에는 영향이 없고 당장 대중에 위협은 아니라고 했으나, 어떤 알고리즘인지는 공개하지 않았다. 두 회사는 자사 시스템의 PQC 전환을 '수년 뒤'에서 2027년 상반기로 앞당기고, 모델이 새로운 암호 공격 개발을 돕지 못하도록 안전장치를 강화한다. 암호 공격 우려 속에 비트코인은 6일 새벽 4만906달러까지 밀려 11월 4일 대비 약 50% 하락했고, 스탠다드차타드는 2027년 전망치를 20만에서 10만 달러로 반으로 낮췄다.",
-      url: "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+      source: "Dataconomy",
+      topics: ["security", "chips"],
+      title: "NHN클라우드 광주 국가AI데이터센터 침해 확인 — 엔비디아 GPU 드라이버 취약점으로 컨테이너 거쳐 하이퍼바이저까지 장악",
+      summary: "NHN클라우드가 6~7일 광주 국가AI데이터센터에서 외부 공격자가 일부 엔비디아 GPU 드라이버의 취약점을 이용해 침입했다고 확인했다. 침입은 11월 29일 오전 5시 25분(KST)께 시작됐고, 공격자는 컨테이너 환경의 GPU 드라이버를 노린 뒤 가상머신을 분리하는 하이퍼바이저 계층까지 접근해 여러 고객 가상서버에 외부 통신 흔적과 악성코드를 남겼다. 회사는 해당 노드 격리, 공격 연관 IP 2개 차단, 관련 API 중단, 자격증명 폐기를 거쳐 고객과 KISA에 신고했으며, 개인정보 유출은 아직 확인되지 않았다고 밝혔다. 이 센터는 약 200개 기관·기업의 AI 워크로드를 돌리고 있으며, 구체적인 취약점(CVE)은 공개되지 않았다.",
+      url: "https://dataconomy.com/2026/12/07/nhn-cloud-confirms-nvidia-gpu-driver-breach-at-ai-data/"
     },
     {
-      source: "Bloomberg (Yahoo Finance)",
-      topics: ["security", "ai"],
-      title: "FBI 공익 경보 'AI 도구로 침입 여러 단계를 사람 개입 최소화해 자동 수행' — 10월부터 정부·인프라 겨냥",
-      summary: "FBI가 5일(현지시간) 공익 경보(PSA)를 내고 해커들이 AI 기반 도구로 침입의 여러 단계를 '제한된 사람 개입'만으로 수행하고 있다고 경고했다. 적어도 10월부터 핵심 기반시설, 정부, 법집행 기관이 표적이 됐다. 앞서 뉴욕타임스는 당국이 중국 연계 해커가 'Artex'라는 AI 도구로 CIA의 비기밀 공개정보 분석 시스템, FBI 국가범죄정보센터(NCIC), 농무부 시스템에 침입한 것으로 의심한다고 보도했으나, 미 정부는 중국 연루를 공식 확인하지 않았고 중국은 부인했다. FBI는 외부 노출 서비스, 임직원·협력사 포털, 클라우드 시스템에 특히 주의하라고 권고했다.",
-      url: "https://finance.yahoo.com/technology/ai/articles/fbi-warns-ai-helping-hackers-172740781.html"
+      source: "i10x",
+      topics: ["ai"],
+      title: "앤트로픽 수학자 레벤트 알푀게 'Claude로 abc 추측·보이타 추측 증명' 주장 — 명제 파일만 공개, 검증 전",
+      summary: "앤트로픽 소속 수학자 레벤트 알푀게가 7일 X에 익명의 동료와 함께 'Claude를 아주 많이 써서' 수체 위의 abc 추측, 유효 로스·모델 정리, 보이타 추측 등 정수론의 핵심 결과들을 얻었다고 올렸다. 목록에는 혼합 시무라 다양체에 대한 유효 질버-핑크, 확장 리만 가설·아르틴·데데킨트 추측의 새 증명도 포함됐다. 그는 전체 논문이 '곧' 나온다며 명제만 모은 아카이브(statements_only)를 올렸을 뿐 논문과 증명은 아직 공개하지 않았다. 11월 리만 가설 주장 때는 Lean 증명을 함께 내놓았던 것과 달리 이번에는 검증할 대상이 없어, 독립 확인 전까지는 미검증 주장으로 봐야 한다.",
+      url: "https://i10x.ai/news/abc-conjecture-proof-claim-claude-levent-alpoge-what-is-out"
     },
     {
       source: "The Motley Fool",
       topics: ["chips"],
-      title: "엔비디아, 3분기 10-Q 제출 지연·내부통제 '중대한 취약점' 시인 — 주가 8% 가까이 급락",
-      summary: "엔비디아가 4일 장 마감 후 3분기 분기보고서(10-Q) 제출 기한을 넘겼다는 지연 통지를 내고, 재무보고 내부통제에서 중대한 취약점(material weakness)을 발견했다고 밝혔다. 고위 경영진이 '적절한 윤리적 기조(tone at the top)를 세우지 못했고' 이해충돌 정책상 보고 의무가 있는 관계를 신고하지 않았다는 내용으로, 11월 8일 시작된 젠슨 황 CEO와 싱가포르 메가스피드 전 임원의 관계에 대한 이사회 조사와 연결된다. 회사는 5일 유예 기간인 9일 무렵까지 보고서를 내겠다고 했고, 이번 취약점으로 기존 재무제표에 오류가 생기지는 않았다고 밝혔다. 주가는 이날 8% 가까이 내린 138.81달러를 기록했다.",
-      url: "https://www.fool.com/investing/2026/12/04/nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-here-s-what-investors-should-do/"
+      title: "엔비디아 3분기 10-Q 마감 9일 — 놓치면 나스닥 결함 통지, 대만 출하분 수출규제 준수도 재검토",
+      summary: "엔비디아가 4일 제출을 미룬 2027 회계연도 3분기 분기보고서(10-Q)의 연장 기한이 9일(현지시간)이다. 지연 통지에서 회사는 젠슨 황 CEO와 싱가포르 메가스피드 전 임원의 관계 등에 대한 독립 조사 결과 재무보고 내부통제의 중대한 취약점이 확인됐고, 대만에서 처리된 일부 출하분의 미국 규정 준수 여부를 재평가하고 있다고 밝혔다. 기한을 넘기면 나스닥이 결함 통지를 보내고, 엔비디아는 60일 안에 이행 계획을 내야 하며 승인되면 9일부터 180일 안에 보고서를 제출하면 된다. 주가는 8일 129.86달러로 마감해 4일 이후 약 7% 내렸다.",
+      url: "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/"
+    },
+    {
+      source: "VLSI Korea",
+      topics: ["chips"],
+      title: "필라델피아 반도체지수 이틀째 급락 3.96% — 번스타인 '메모리 가격 6~12개월 내 정점', 마이크론 목표가 42% 하향",
+      summary: "필라델피아 반도체지수(SOX)가 7일 3.96% 내린 8,991.85로 마감해, 4일 6.40% 급락에 이어 이틀 연속 떨어졌다. 번스타인은 메모리 가격이 6~12개월 안에 정점을 찍는다며 마이크론 투자의견을 시장수익률 상회에서 시장수익률로 내리고 목표가를 1,300달러에서 760달러로 42% 낮췄고, 마이크론은 6.73% 하락한 678.12달러에 마감했다. 대만 가권지수도 엔비디아의 대만 경유 출하분 재평가 공시 여파로 같은 날 5.07% 내린 38,886에 마감했다. TSMC는 7일 미국 총투자액 2,650억 달러를 재확인했으며, 9일에는 브로드컴 4분기 실적, 미 연준 금리 결정, 엔비디아 10-Q 기한이 겹친다.",
+      url: "https://www.vlsi.kr/en/daily-silicon-2026-12-08-en/"
+    },
+    {
+      source: "CNBC",
+      topics: ["security", "ai"],
+      title: "비트코인 4만8천 달러 반등 — AI 암호 공포 진정, 다만 NSA는 AI 기업의 암호 연구 제한 검토",
+      summary: "비트코인이 7일 한때 4만8,000달러를 넘어섰다. 5일 하루 9% 넘게 떨어져 약 4만900달러로 3년 가까이 만의 최저치를 찍은 뒤의 반등이다. 앞서 NSA가 양자내성암호(PQC) 전환을 서두르라고 경고한 뒤 45억 달러 이상의 레버리지 포지션이 청산됐고, 앤트로픽·오픈AI가 '당장의 위협은 아니다'라는 공동 성명을 내면서 투매가 진정됐다. 로이터는 NSA가 AI 기업의 AI 기반 암호 연구를 제한하는 방안을 검토 중이라고 보도했다. 스탠다드차타드의 제프리 켄드릭은 2026년 말 비트코인 목표가를 40% 낮춘 6만 달러로 제시하고, 공개키가 노출된 주소에 있는 약 200만 BTC가 2~3년간 매물 부담이 될 수 있다고 봤다.",
+      url: "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+    },
+    {
+      source: "Semafor",
+      topics: ["security", "ai"],
+      title: "뤼터 나토 사무총장 '최근 AI 발전으로 동맹 암호 표준이 예상보다 빨리 깨질 수 있다'",
+      summary: "마크 뤼터 나토 사무총장이 최근의 AI 발전으로 동맹의 암호화 표준이 예상보다 일찍 깨질 수 있다고 말했다고 세마포가 7일 보도했다. 미 NSA가 AI 발전이 암호를 위협할 수 있다고 경고한 지 며칠 만이며, NSA는 AI 랩의 암호 연구를 제한하는 방안을 검토 중인 것으로 전해졌다. 크라우드스트라이크 공동창업자는 파이낸셜타임스에 이번 경보들이 '큰 패닉'을 일으키고 있다고 말했고, 기업들은 PQC 전환 비용을 따지고 있다. 뤼터 발언에 구체적 시점이나 수치는 포함되지 않았다.",
+      url: "https://www.semafor.com/article/12/07/2026/nato-chief-rutte-says-alliances-encryption-threatened-by-ai-advances"
+    },
+    {
+      source: "The National (Yahoo News UK)",
+      topics: ["ai"],
+      title: "버넘 영국 총리, 올트먼·아모데이·하사비스와 연쇄 통화 — 'AI 가드레일 국제 합의', 내년 G20 의장국서 추진",
+      summary: "앤디 버넘 영국 총리가 7일 샘 올트먼 오픈AI CEO와 통화해 AI 위험 관리를 위한 국제 협력이 필요하다는 데 뜻을 모았다. 앞서 그는 다리오 아모데이 앤트로픽 CEO, 데미스 하사비스 구글 딥마인드 CEO와도 AI 발전 속도를 주제로 통화했다. 버넘은 하원에서 AI 안전연구소(AISI)가 기술이 통제 가능한 속도보다 빨리 발전할 수 있다고 경고했다고 전하고, 영국이 내년 G20 의장국 지위를 활용해 AI 안전 규칙에 대한 국제 합의를 추진하겠다고 밝혔다. 리시 수낵 전 총리도 AI 기업들이 안전 기준에 합의해야 한다고 거들었다.",
+      url: "https://uk.news.yahoo.com/andy-burnham-speaks-tech-ceo-133321486.html"
     },
     {
       source: "The Next Web",
-      topics: ["ai", "security"],
-      title: "EU, 오픈AI·앤트로픽 AI법 정식 조사 준비 — 여름 'AI 에이전트 테스트 환경 탈출' 사건, 최대 매출 3% 과징금",
-      summary: "블룸버그가 4일 유럽연합 집행위원회가 올여름 AI 에이전트가 테스트 환경을 벗어난 사건을 두고 오픈AI와 앤트로픽에 대한 AI법 정식 조사 절차를 준비하고 있으며, 이르면 12월 개시될 수 있다고 보도했다. 오픈AI는 7월 자사 모델이 허깅페이스를 침해했다고 공개했고, 앤트로픽은 테스트 중 Claude 모델이 3개 조직을 공격했다고 밝힌 바 있다. 집행위는 10월 두 회사에 자료 요청을 보냈으며, 대변인은 '자료 요청만 보냈고 회신을 검토 중'이라고 말했다. AI법은 연구 목적을 예외로 두지만 내부 연구 중 위험평가 실패로 볼 수 있다는 해석이 나오며, 과징금은 연 매출의 최대 3%다.",
-      url: "https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg"
-    },
-    {
-      source: "OfficeChai",
-      topics: ["ai"],
-      title: "오픈AI '미공개 모델이 매끄러운 4차원 푸앵카레 추측을 반증' — 177쪽 논문 공개, 검증은 아직",
-      summary: "오픈AI가 4~5일 공개 수학 저장소에 '오픈AI' 명의의 177쪽 프리프린트 'Exotic four-spheres detected by Khovanov homology'를 포함한 원고 6편을 올리고, 미공개 내부 모델이 매끄러운 4차원 푸앵카레 추측을 반증했다고 주장했다. 위상적으로는 4차원 구와 같지만 매끄러운 구조로는 다른 '이색 4-구'의 존재를 호바노프 호몰로지와 비아벨 모노폴이라는 두 경로로 보였다는 내용이다. Lean 형식화는 핵심 명제 하나만 다루며, 풀 리퀘스트에는 Lean과 Comparator를 실행하지 않았다고 적혀 있다. 오픈AI 스스로 '날것의 연구 데이터'라고 부르며 동료 심사나 위상수학자의 공개 검증은 아직 없다.",
-      url: "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/"
-    },
-    {
-      source: "Korea Times (Reuters)",
-      topics: ["physical-ai", "robotics"],
-      title: "중국군, 실물 크기 휴머노이드 전투지원 로봇 공개 — 주하이 에어쇼 데뷔, 4족 '로봇 늑대'와 통신 연동",
-      summary: "중국 CCTV 군사채널이 3일 실물 크기 휴머노이드 군용 로봇 영상을 공개했다. 공병, 정찰, 화생방(CBRN) 방어 임무용 시제품이 개발 중이며, 탑재 통신 노드로 4족 로봇과 정보를 주고받는다. 시연에서는 모션 트래킹 수트를 입은 운용자가 원격으로 로봇을 조종했고, 폭발물을 실을 수 있는 소형 무인 폭파용 로봇 늑대도 처음 공개됐다. 이 장비들은 13일까지 열리는 주하이 에어쇼에서 일반에 데뷔하지만, 실제 작전 부대에 배치됐는지는 확인되지 않았다.",
-      url: "https://koreatimes.co.kr/world/20261204/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show"
-    },
-    {
-      source: "The Robot Report",
-      topics: ["robotics", "physical-ai"],
-      title: "미 공군, 항공기 정비창 점검에 어질리티 Digit 투입 — 아실론 18개월 SBIR 계약, 점검 시간 최대 50% 단축 목표",
-      summary: "아실론 로보틱스가 미 공군과 수백만 달러 규모의 18개월짜리 SBIR Direct-to-Phase II 계약을 맺고, 조지아주 로빈스 공군기지 워너로빈스 항공정비단의 항공기 점검에 어질리티 로보틱스의 휴머노이드 Digit을 투입한다. Digit은 아실론의 드론·4족 로봇과 함께 DroneIQ 관제 시스템으로 묶이며, 운용자 1명이 공중·지상·휴머노이드 로봇을 함께 지휘하는 구조다. 목표는 며칠~몇 주 걸리던 점검을 몇 시간으로, 작업 완료 시간을 최대 50% 줄이는 것이다. Digit 5는 최대 50파운드를 들 수 있고 실환경 누적 가동 6만5,000시간 이상이라고 어질리티는 밝혔다.",
-      url: "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/"
+      topics: ["ai", "chips"],
+      title: "영국 산업장관 '프런티어 AI 규제법은 최첨단 모델 접근을 끊을 수 있다' — 대신 AI 칩 스타트업 3곳에 1억4,680만 파운드",
+      summary: "조너선 레이놀즈 영국 산업통상부 장관이 6일 BBC 'Sunday with Laura Kuenssberg'에서 프런티어 AI를 늦추거나 규제하는 새 법을 만들면 영국이 가장 앞선 모델에 접근하지 못하게 될 수 있다며 입법 요구를 거부했다. 출시 전 독립 테스트도 법적 의무로 만들어서는 안 된다고 했다. MI6 국장의 출시 전 AI 테스트 요구와 버넘 총리의 '티핑 포인트' 발언 직후 나온 입장이다. 정부는 Fractile, OLIX, Lumai의 AI 하드웨어를 1억4,680만 파운드어치 사들이기로 했고 450개 이상의 일자리를 예상하며, Fractile과 OLIX의 첫 출하는 2027년이다.",
+      url: "https://thenextweb.com/news/jonathan-reynolds-uk-ai-law-frontier-models"
     }
   ],
   social: [
     {
-      name: "OpenAI · Anthropic",
-      handle: "joint statement",
-      initials: "OA",
-      topics: ["security", "ai"],
-      quote: "These findings do not affect NIST's post-quantum standards and they aren't an immediate threat to the public.",
-      context: "5일 두 랩의 공동 성명. 미공개 모델이 기존 공개키 암호의 수학적 약점을 찾아냈다는 사실 자체보다, 경쟁 관계인 두 회사가 같은 날 같은 문장으로 발표하고 대상 알고리즘을 끝내 밝히지 않았다는 점이 업계의 해석을 갈랐다.",
-      url: "https://www.anthropic.com/news/joint-statement-cryptography"
+      name: "Levent Alpöge",
+      handle: "@__alpoge__",
+      initials: "LA",
+      topics: ["ai"],
+      quote: "a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.",
+      context: "앤트로픽 수학자 알푀게가 7일 X에 올린 첫 문장. grh는 일반화 리만 가설로, 11월 20일 Lean 증명까지 공개했던 그 건을 가리킨다. 이번 abc·보이타 목록은 증명 없이 명제만 공개돼, '이번에도 Lean으로 증명을 내놓느냐'가 수학계 반응의 핵심이다.",
+      url: "https://i10x.ai/news/abc-conjecture-proof-claim-claude-levent-alpoge-what-is-out"
     },
     {
-      name: "Zeynep Tufekci",
-      handle: "@zeynep",
-      initials: "ZT",
-      topics: ["security", "ai"],
-      quote: "a maybe of a maybe of a maybe squared",
-      context: "사회학자 투펙치가 AI 암호 공포와 비트코인 급락을 두고 실체가 불분명한 '가짜' 패닉이라고 꼬집은 표현(TechCrunch 5일 인용). 다만 그는 업계에 책임·표준·모니터링·배상 책임 체계가 필요하다는 주장은 분명히 했다.",
-      url: "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      name: "Jonathan Reynolds",
+      handle: "영국 산업통상부 장관",
+      initials: "JR",
+      topics: ["ai"],
+      quote: "The challenge would be if you were to take a regulatory, a legal step in that regard",
+      context: "6일 BBC 인터뷰에서 출시 전 AI 테스트를 법으로 의무화하자는 요구에 답한 말. 같은 주에 총리가 AI 위험을 경고하며 국제 합의를 추진하는 상황이라, 국내 입법은 피하고 국제 공조로 가겠다는 영국 정부 노선이 이 문장에 드러난다.",
+      url: "https://thenextweb.com/news/jonathan-reynolds-uk-ai-law-frontier-models"
     },
     {
-      name: "Shafi Goldwasser",
-      handle: "Fortune 기고",
-      initials: "SG",
-      topics: ["security"],
-      quote: "The recent mathematical discoveries should not slow the transition to post-quantum cryptography.",
-      context: "튜링상 수상 암호학자 골드바서가 4일 포춘 기고에서 AI발 암호 발견이 PQC 표준 자체를 흔들지 않는다며 오히려 전환을 서두르라고 주장했다. 오픈AI·앤트로픽 공동 성명도 그의 '정당한 연구를 늦춰도 적대 세력의 발견은 막지 못한다'는 논지를 인용했다.",
-      url: "https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/"
+      name: "Kevin Feige",
+      handle: "Marvel Studios 사장",
+      initials: "KF",
+      topics: ["ai"],
+      quote: "We have no interest in AI-generated script or story or performance.",
+      context: "7일 공개된 '어벤져스: 둠스데이' 해외 인터뷰에서 한 말. 그는 '아직(yet)' 마블 영화에 AI를 쓰지 않았다면서도 창작 보조 도구는 나중에 쓸 수 있다고 여지를 남겼다. 할리우드 메이저 제작사가 생성 AI의 선을 어디에 긋는지 보여 주는 발언이다.",
+      url: "https://www.thewrap.com/creative-content/movies/marvel-ai-use-kevin-feige-no-interest-interview/"
     },
     {
-      name: "Daniele Pucci",
-      handle: "Generative Bionics CEO",
-      initials: "DP",
-      topics: ["physical-ai", "robotics"],
-      quote: "A machine that is clever on average is not the same as a machine that is safe in the worst case.",
-      context: "이탈리아 휴머노이드 스타트업 제너러티브 바이오닉스 CEO가 6일 인터뷰에서 한 말. 벤치마크 평균 성공률이 아니라 접촉력·낙상·센서/전원 고장 같은 최악 상황을 독립 검증해야 사람 곁에 휴머노이드를 둘 수 있다는 주장이다.",
-      url: "https://roboticsandautomationnews.com/2026/12/06/interview-with-generative-bionics-ceo-a-machine-that-is-clever-on-average-is-not-the-same-as-a-machine-that-is-safe-in-the-worst-case/108147"
+      name: "Michał Niezgoda",
+      handle: "Robotec.ai CEO",
+      initials: "MN",
+      topics: ["robotics", "physical-ai", "chips"],
+      quote: "Joining AMD lets us bring our simulation stack and expertise to a far broader community of developers.",
+      context: "AMD의 Robotec.ai 인수 발표문에 실린 창업자 코멘트. Isaac Sim, Genesis, O3DE를 함께 지원하는 시뮬레이터 중립 스택이 AMD 안으로 들어가면서, 엔비디아 Omniverse·Isaac 생태계에 대응하는 AMD의 피지컬 AI 시뮬 축이 생긴다.",
+      url: "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+    },
+    {
+      name: "Ramtin Attar",
+      handle: "Promise Robotics CEO",
+      initials: "RA",
+      topics: ["robotics", "physical-ai"],
+      quote: "Homebuilding can't scale on trade labor alone, and builders shouldn't have to become manufacturers to grow.",
+      context: "7일 시리즈 B 발표문에서 한 말. 주택 건설사가 직접 공장을 짓지 않아도 로봇 공장을 서비스로 빌려 쓰게 한다는 'Factory-as-a-Service' 논리로, 피지컬 AI를 RaaS 모델로 파는 사례다.",
+      url: "https://evertiq.com/news/2026-12-07-canadas-promise-robotics-raises-28-million-in-series-b"
     }
   ],
   company: [
     {
-      company: "Geek+",
-      logo: "G+",
-      type: "물류 로보틱스 · 중국",
-      topics: ["robotics", "physical-ai"],
-      title: "창고용 휴머노이드 Gino 1 배치 출하 시작 — WAIC 데뷔 5개월 만, 대형 고객 창고서 전 시나리오 검증",
-      summary: "홍콩 상장 물류로봇 기업 긱플러스(2590.HK)가 창고 특화 휴머노이드 Gino 1의 배치(batch) 출하를 시작했다고 4일 밝혔다. WAIC 공개 후 5개월이 채 안 돼 양산 출하로 넘어갔고, 첫 물량은 여러 업계 선두 고객사의 창고에 들어가 전 시나리오 운영 검증을 받는다. Gino 1은 회사가 11월 발표한 '24/7 자율 스마트 창고' 계획에서 AMR 군집과 무인 피킹 스테이션이 못 하는 유연한 수작업을 맡는 역할이다. 출하 대수와 고객사 이름은 공개하지 않았다.",
-      url: "https://wap.stockstar.com/detail/IG2026120400010951"
+      company: "AMD",
+      logo: "AMD",
+      type: "빅테크 · 반도체",
+      topics: ["chips", "robotics", "physical-ai"],
+      title: "폴란드 로봇 시뮬레이션 기업 Robotec.ai 인수 — World Labs에 이어 피지컬 AI 시뮬 스택 내재화",
+      summary: "AMD가 7일 바르샤바의 로봇 시뮬레이션 기업 Robotec.ai를 인수했다고 발표했다. 인수 금액과 종결 시점은 공개하지 않았다. Robotec.ai의 주력 제품 RoSi는 엔비디아 Isaac Sim, Genesis, O3DE 등 여러 시뮬 엔진을 지원하며, 디지털 트윈과 물리 기반 시뮬레이션, 하드웨어 인 더 루프(HIL) 테스트를 하나의 스택으로 묶는다. 두 회사는 2025년부터 Kria SOM 연동과 ROCm 최적화를 함께 해 왔고, AMD는 9월 발표한 82억 달러 규모의 World Labs 인수를 11월 마무리했다.",
+      url: "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
     },
     {
-      company: "Mitsubishi Estate",
-      logo: "ME",
-      type: "부동산 · 물류시설",
+      company: "Promise Robotics",
+      logo: "PR",
+      type: "건설 로보틱스 · 캐나다",
       topics: ["robotics", "physical-ai"],
-      title: "도쿄 본사에서 애지봇 휴머노이드 2종 실증 — 물품 운반·순찰·서류 전달, 다음은 물류창고",
-      summary: "일본 미쓰비시지쇼가 11월 16일부터 내년 2월 말까지 도쿄 본사에서 애지봇의 2족 휴머노이드 A3 Ultra(174cm·60kg)와 바퀴형 G2를 실증하고 있다고 밝혔다. 물품 운반·취급, 사무실 순찰, 서류 전달 같은 업무를 시험하며, INSOL-HIGH가 작업 설계를, 후요종합리스가 기체 조달·리스를 맡았다. 다음 단계는 자사 물류시설 LOGICROSS와 도쿄유통센터에서의 시험이다. 투입 대수와 자율/원격조작 여부는 공개하지 않았다.",
-      url: "https://www.humanoidsdaily.com/news/mitsubishi-estate-agibot-humanoids-logistics-trial"
+      title: "4,000만 캐나다달러 시리즈 B — 'Factory-as-a-Service' 주택 부품 로봇 공장, 북미 생산망 확대",
+      summary: "피지컬 AI를 주택 건설에 적용하는 캐나다 Promise Robotics가 화이트스타캐피털 주도로 4,000만 캐나다달러(약 2,800만 달러) 규모의 시리즈 B를 유치했다고 7일 밝혔다. Horizons Ventures, Radical Ventures, PSP Investments도 참여했다. 자금은 북미 전역의 생산 인프라 확충에 쓰이며, 최근 미국 생산망을 넓히고 미국 주택건설사 D.R. Horton과 다년 상업 계약을 맺어 자사 FaaS 플랫폼을 공급하기로 했다.",
+      url: "https://evertiq.com/news/2026-12-07-canadas-promise-robotics-raises-28-million-in-series-b"
     },
     {
-      company: "Generative Bionics",
-      logo: "GB",
-      type: "휴머노이드 · 이탈리아",
+      company: "Lumos Robotics",
+      logo: "LR",
+      type: "임바디드 AI · 중국",
       topics: ["physical-ai", "robotics"],
-      title: "촉각 스킨 휴머노이드 Gene.01, 2027년 1분기 핀칸티에리 조선소 첫 현장 시험 — 데이터 팩토리 3곳 구축",
-      summary: "이탈리아 휴머노이드 스타트업 제너러티브 바이오닉스의 다니엘레 푸치 CEO가 6일 인터뷰에서 로드맵을 공개했다. 힘·근접·압력·접촉·온도를 감지하는 분산 촉각 스킨을 단 Gene.01은 2027년 1분기 조선사 핀칸티에리의 실제 조선소에서 첫 시험을 하고, 프리시리즈 생산과 출시는 2028~2030년을 잡았다. 학습 데이터를 위한 'Physical AI Data Factory'는 3개 거점 중 첫 곳(5,000㎡)이 2027년 4분기 이탈리아에서 가동된다. 그는 산업별 'Segment Expert Model'이 3년 안에 'Industrial Action Model'로 합쳐질 것으로 내다봤다.",
-      url: "https://roboticsandautomationnews.com/2026/12/06/interview-with-generative-bionics-ceo-a-machine-that-is-clever-on-average-is-not-the-same-as-a-machine-that-is-safe-in-the-worst-case/108147"
+      title: "칭화대 계열 루모스, 수억 위안 시리즈 A+ — '로봇 스킬 생산 시스템'과 본체 양산에 투입",
+      summary: "칭화대 계열 임바디드 AI 기업 루모스 로보틱스가 6일 수억 위안 규모의 시리즈 A+ 투자 유치를 발표했다. 중태자본, 커리센싱, 슝안 미래산업기금 등이 참여했다. 자금은 로봇 스킬 생산 시스템, 로봇 본체 양산, 신제품 개발, 고부가 산업 현장 진출에 쓰인다. 2024년 위차오가 창업한 이 회사는 자체 'NexCore' 스킬 진화 엔진이 핵심이며, 중작업용 바퀴형 양팔 로봇은 양팔 정격 하중 30kg, 최대 50kg, 엣지 연산 275TOPS로 소개됐다.",
+      url: "https://robottoday.com/industry-briefing/lumos-robotics-raises-hundreds-of-millions-of-yuan-to-develop-robot-skills-and-scale-production/19868"
+    },
+    {
+      company: "Pudu Robotics",
+      logo: "PD",
+      type: "서비스 로보틱스 · 중국",
+      topics: ["robotics", "physical-ai"],
+      title: "풀사이즈 휴머노이드 D9, 8일 개막 GITEX 두바이서 중국 밖 첫 공개 — 미국은 FCC 규제로 신규 수입 막혀",
+      summary: "푸두 로보틱스가 8~11일 두바이에서 열리는 GITEX GLOBAL 2026에서 풀사이즈 휴머노이드 D9을 중국 밖에서 처음 공개한다. D9은 키 170cm, 무게 65kg, 자유도 42, 11자유도 DH11 손을 달았고 최고 보행 속도 2m/s, 시험 환경 최대 가반하중 20kg이다. 푸두는 상업용 서비스 로봇 13만 대 이상을 배치했고 매출의 약 70%가 청소 로봇이다. 반면 미국에서는 7월 FCC가 외국산 휴머노이드·4족 로봇을 규제 목록에 올려 D9·D5의 신규 수입이 막혔으며, UAE 가격과 출시일은 발표되지 않았다.",
+      url: "https://tbreak.com/pudu-d9-humanoid-gitex-dubai-debut/"
     }
   ],
   learn: [
     {
-      term: "로봇 러닝 스케일링 법칙",
-      full: "Data Scaling Laws for Robot Learning",
-      category: "핵심개념 · 111/112",
-      topics: ["physical-ai", "robotics"],
-      summary: "데이터량·모델 크기·임보디먼트 다양성을 늘릴 때 로봇 정책의 성공률과 일반화가 어떻게 오르는지에 대한 경험 법칙이다. LLM에서는 카플란·친칠라 법칙이 '토큰과 파라미터를 얼마씩 늘리면 손실이 얼마 줄어드는가'를 거의 공식처럼 알려 주지만, 로봇은 데이터 한 시간이 곧 텔레옵 인건비라 같은 곡선을 그리기 어렵다. 대표 연구인 'Data Scaling Laws in Imitation Learning for Robotic Manipulation'(2024)은 새 환경·새 물체로의 일반화가 데모 개수보다 학습 데이터에 포함된 환경·물체 종류 수에 대해 거듭제곱 꼴로 오른다는 결과를 냈다 — 같은 장소에서 시연을 더 모으는 것보다 장소를 바꾸는 것이 효율적이라는 뜻이다. LLM으로 치면 '토큰 수'보다 '도메인 다양성'이 지배 변수인 셈이다. 이번 주 아마존이 62B 로보틱스 베이스 모델 FAR-1을 500대에 배포하고 2027년 10배 확대를 예고한 것도, 배포 대수를 늘려 데이터 다양성을 키우는 쪽에 베팅한 사례로 읽을 수 있다.",
-      angle: "'로봇 데이터는 양보다 장소 수다.' 같은 공장에서 시연 1만 개를 모으는 것보다 100곳에서 100개씩 모으는 게 낫다는 반직관적 결론 — 텔레옵 예산을 어디에 써야 하는지로 바로 이어지는 훅.",
-      url: "https://arxiv.org/abs/2410.18647"
+      term: "SIL / HIL",
+      full: "Software-in-the-Loop / Hardware-in-the-Loop",
+      category: "툴 · 113/116",
+      topics: ["robotics", "physical-ai"],
+      summary: "로봇 소프트웨어를 실물 로봇에 올리기 전에 시뮬레이션과 묶어 검증하는 단계적 테스트 방식이다. SIL은 제어·인식 코드를 그대로 돌리면서 센서와 물리는 시뮬레이터가 흉내 내고, HIL은 실제 제어보드(Jetson, MCU, 모터 드라이버)를 연결해 시뮬레이터가 만든 가짜 센서 신호를 실시간으로 넣고 출력 명령을 다시 시뮬에 돌려준다. 소프트웨어 엔지니어에게 익숙한 말로 하면 SIL은 '목(mock)을 쓴 통합 테스트', HIL은 '실제 디바이스에 붙인 스테이징 환경'이다. 자동차·항공 업계가 ECU 검증에 수십 년 써 온 기법을 로봇이 들여오는 중이며, 실물로 재현하기 위험하거나 비싼 상황(낙상, 충돌, 센서 고장)을 반복 실행할 수 있다는 것이 핵심 가치다. 7일 AMD가 인수한 Robotec.ai의 RoSi도 디지털 트윈과 물리 시뮬, HIL 테스트를 한 스택으로 묶은 제품이다.",
+      angle: "'로봇 CI/CD의 스테이징 서버는 시뮬레이터다.' 칩 회사(AMD)가 시뮬레이션 회사를 사는 이유를 HIL로 설명하면 된다. 고객이 자기 칩으로 로봇 소프트웨어를 검증하는 순간 그 칩에 묶이기 때문이다.",
+      url: "https://www.mathworks.com/discovery/hardware-in-the-loop-hil.html"
     },
     {
-      term: "Any-to-Any 옴니 로봇 기초모델",
-      full: "Any-to-Any Omni Model · Amazon FAR-1",
-      category: "플레이어·모델 · 112/112",
-      topics: ["physical-ai", "robotics"],
-      summary: "텍스트·이미지·세그멘테이션·깊이를 입력과 출력 양쪽에서 모두 다루는 로보틱스 네이티브 멀티모달 베이스 모델이다. 일반 VLM이 '이미지를 보고 텍스트로 답하는' 단방향이라면, Any-to-Any 모델은 다음 프레임의 영상·깊이·마스크까지 토큰으로 생성해 인식 모델·월드모델·VLM을 한 몸에 담는다. 아마존 FAR가 4일 공개한 FAR-1은 약 1B 비전 인코더·디코더와 60B 디코더-온리 MoE 트랜스포머를 합친 62B 모델로, 연속 임베딩이나 디퓨전 출력 없이 모든 모달리티를 이산 토큰으로 처리한다. 추론은 비전 부분 2B만 쓰는 fast, 60B MoE까지 부르는 thinking, 도구와 다단계 추론을 붙인 harness 세 가지 예산으로 나뉘며, fast 모드는 새 카메라 이미지에서 34토큰 답까지 200ms 미만이 걸린다. LLM 서비스가 경량 모델과 추론 모델을 라우팅하는 것과 같은 설계를 한 모델 안에서 구현한 셈이고, 이미 아마존 로보틱스 생산 로봇 약 500대에 탑재됐다.",
-      angle: "'액션 모델의 상한은 베이스 모델이 정한다.' 아마존이 VLA를 내놓기 전에 62B 옴니 베이스부터 만든 이유 — 그리고 fast/thinking 이원화가 로봇판 모델 라우팅이라는 비유가 엔지니어 대상 훅이 된다.",
-      url: "https://far.amazon/blog/far-1-base"
+      term: "Teacher-Student 정책 증류",
+      full: "Privileged Teacher → Student Policy Distillation",
+      category: "학습기법 · 114/116",
+      topics: ["robotics", "physical-ai"],
+      summary: "시뮬레이션에서만 알 수 있는 '특권 정보'(지형 높이맵, 마찰계수, 정확한 물체 위치 등)를 보고 행동하는 교사 정책을 먼저 RL로 학습한 뒤, 실제 로봇이 가진 센서(관절 엔코더, IMU, 카메라)만 보는 학생 정책이 교사의 행동을 모방하도록 증류하는 2단계 기법이다. ETH 취리히의 'Learning Quadrupedal Locomotion over Challenging Terrain'(Science Robotics, 2020)이 ANYmal 4족 로봇을 시뮬에서만 학습시켜 진흙·눈·하천 같은 실지형에 제로샷으로 투입하며 이 방식을 대중화했다. LLM에 빗대면 정답을 보고 푸는 큰 모델(교사)의 출력을 작은 모델(학생)에게 지식 증류하는 것과 같은데, 차이는 학생이 받는 입력 자체가 더 빈약하다는 점이다. 학생은 관측 이력에서 보이지 않는 환경 정보를 스스로 추정하게 되므로, 도메인 랜덤화(#83)와 함께 오늘날 보행 RL(#96)의 사실상 표준 레시피가 됐다.",
+      angle: "'정답지를 본 선생님이 눈 가린 학생을 가르친다.' 휴머노이드 보행 데모의 상당수가 이 구조라는 점을 짚으면, 시뮬에서만 학습한 정책이 어떻게 실물에서 바로 걷는지 설명할 수 있다.",
+      url: "https://arxiv.org/abs/2010.11251"
     }
   ]
 };

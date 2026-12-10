@@ -347,161 +347,191 @@
    topics: physical-ai | ai | robotics | security | chips
    ========================================================= */
 const EDITION = {
-  date: "2026-12-10",
+  date: "2026-12-11",
   news: [
     {
-      source: "BleepingComputer",
+      source: "SecurityWeek (AP)",
       topics: ["security", "ai"],
-      title: "IIS·ASP.NET 사전인증 RCE 'NemesIIS' 공개 — 오픈AI Daybreak 모델로 찾은 CVSS 9.8 취약점, 공개 하루 만에 악용 시도",
-      summary: "서치라이트 사이버의 애덤 큐스가 8일 오픈AI의 Daybreak 모델을 활용해 찾은 Microsoft IIS·ASP.NET Framework 사전인증 원격코드실행 취약점 NemesIIS(CVE-2026-142748)를 공개했다. 기본 설정의 윈도우 서버 2012~2025가 HTTP 요청 하나로 뚫리며, Exchange에서는 SYSTEM 권한까지 얻는다. 마이크로소프트는 8일 .NET Framework 3.5·4.6.2~4.8.1 업데이트를 배포했고, ASP.NET Core와 .NET 5 이상은 영향이 없다. GreyNoise는 8일 밤부터 약 220건의 악용 이벤트를, 헌트리스는 200개 조직의 IIS 서버 약 400대가 표적이 됐다고 집계했으며, 쇼단 기준 인터넷 노출 IIS 서버는 350만 대가 넘는다.",
-      url: "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+      title: "AI 동원 공격에 미국 최소 17개 주 실업수당 시스템 피격 — 7개 주는 포털 차단, 사망자 명의 청구 급증",
+      summary: "AP가 익명의 주 정부 관계자를 인용해 보도한 바에 따르면, 4일(금)부터 엿새 동안 AI를 활용한 공격이 최소 17개 주의 실업보험 시스템을 겨냥했고 최소 7개 주가 포털을 내렸다. 9일 저녁 기준 캔자스·메릴랜드·미주리·뉴저지·펜실베이니아·사우스캐롤라이나·사우스다코타·텍사스·위스콘신 등 9개 주 사이트가 접속되지 않았으나, 전부가 공격 때문인지는 확인되지 않았다. 사망자 명의의 청구가 늘고 청구인의 이메일·계좌 정보가 비정상적으로 바뀌는 사례가 보고됐으며, 미 노동부는 9일 주 정부 회의에서 상황을 보고받았다. 'AI 공격'이라는 규정은 아직 익명 관계자와 업체 임원의 설명에 기대고 있다.",
+      url: "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
     },
     {
-      source: "SEC EDGAR (NVIDIA 10-Q)",
-      topics: ["chips"],
-      title: "엔비디아, 연장 기한 마지막 날 3분기 10-Q 제출 — 매출 1,158억 달러, '최고경영진이 적절한 기조 못 세웠다' 중대한 취약점 명시",
-      summary: "엔비디아가 9일(현지시간) 연장 기한 안에 2027 회계연도 3분기(10월 25일 마감) 분기보고서를 SEC에 제출해 나스닥 결함 통지는 피했다. 분기 매출은 1,158억4,400만 달러로 1년 전 570억 달러의 두 배를 넘었고, 순이익은 652억9,000만 달러다. 보고서는 젠슨 황 CEO와 싱가포르 메가스피드 전 임원의 관계 등을 둘러싼 이사회 독립 조사와 관련해 '경영진이 적절한 기조(tone at the top)를 세우지 못했다'는 등 재무보고 내부통제의 중대한 취약점을 적시했지만, 과거 재무제표 수정은 필요 없다고 밝혔다. 대만에서 한 고객에게 인도한 통제 품목의 수출규제 위반 여부는 계속 검토 중이며, 위반이 확인되면 자진 신고하고 벌금이 '중대할 수 있다'고 적었다. SEC·법무부·상무부도 관련 사안을 조사하고 있다.",
-      url: "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
-    },
-    {
-      source: "Futurism (NYT 인용)",
+      source: "SecurityWeek",
       topics: ["security", "ai"],
-      title: "NYT '프런티어 AI가 타원곡선암호(ECC) 약점 발견' — 앤트로픽은 10월부터 인지, 오픈AI는 지난달 재현",
-      summary: "뉴욕타임스 보도를 인용한 퓨추리즘에 따르면, 선두 AI 모델들이 인터넷 보안의 기반인 타원곡선암호(ECC)에서 중대한 약점을 찾아냈다. 소식통들은 앤트로픽이 적어도 10월부터 이를 알고 있었고 오픈AI가 지난달 재현했다고 전했으며, 다만 영향은 'ECC의 약한 변형'에 한정된다고 한다. 두 회사는 공동 성명에서 '인터넷을 보호하는 일부 암호에서 약점을 찾았다'고 확인했고, NSA는 랩들과 협력해 방어하고 있다고 밝혔다. 로이터는 NSA가 AI 기업의 암호 연구를 광범위하게 제한하는 방안을 검토 중이라고 보도했지만, 실제 위험의 크기는 아직 공개되지 않았다.",
-      url: "https://futurism.com/artificial-intelligence/ai-labs-breakthrough-threatens-todays-encryption"
-    },
-    {
-      source: "Fortune",
-      topics: ["chips"],
-      title: "엔비디아 'Form 4 공시 오류' 인정 — 젠슨 황 260억 달러 지분 보유 신탁, 그동안 소유 구조 잘못 기재",
-      summary: "엔비디아가 젠슨 황 CEO의 지분 260억 달러어치를 보유한 '이전에 공개되지 않은 신탁'을 SEC 공시로 새로 밝히면서, 앞선 공시에서 관련 유한회사(L.L.C.)의 소유자를 잘못 적었다고 정정했다. 회사는 뉴욕타임스에 '원래 Form 4에 오류가 있었다'고 설명했다. 내부통제 취약점으로 10-Q 제출이 늦어진 데 이어 CEO 관련 공시 정확성까지 도마에 오른 셈이다. 엔비디아 주가는 7일 5.72% 하락했다.",
-      url: "https://fortune.com/2026/12/08/nvidia-sec-filings-jensen-huang-26-billion-tax-strategy/"
+      title: "F5, 실제 악용된 취약점 2건 포함 15건 패치 — BIG-IP APM 원격코드실행(9.3)과 'AI Guardrails' SSRF, CISA KEV 등재",
+      summary: "F5가 9일 취약점 15건을 고쳤고, 그중 2건은 이미 공격에 악용됐다. CVE-2026-145717(CVSS 9.3)은 BIG-IP APM 모듈과 VDI 프로필이 설정된 장비에서 인증 없이 원격 코드를 실행할 수 있는 결함으로, 맨디언트 연구원이 제보했다. CVE-2026-144435(CVSS 8.5)는 F5의 AI 보안 제품 AI Guardrails and Red Team의 서버측 요청 위조(SSRF)로, 관리자 권한과 기본 비활성 설정이 필요하다. CISA는 두 건을 알려진 악용 취약점(KEV) 목록에 올렸고, F5는 NGINX 취약점 11건도 함께 패치했다.",
+      url: "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
     },
     {
       source: "The Next Web",
+      topics: ["chips"],
+      title: "젠슨 황 '엔비디아가 공급 시스템을 직접 소유' — 칩 우회 수출 차단책, Vera Rubin은 새 체계로만 지역 클라우드 공급",
+      summary: "젠슨 황 엔비디아 CEO가 10일 의회에서 앞으로 지역 클라우드 사업자에게 통합 시스템을 공급하되 내용연수 동안 엔비디아가 소유권을 갖는 방식으로 칩 우회 반출을 막겠다고 밝혔다. 사업자는 최종 사용자를 엔비디아에 알리고 필요한 상무부 허가를 받아야 하며, 'Fleet Intelligence' 소프트웨어로 GPU마다 식별·위치를 확인하고 정기 실사도 한다. 최신 세대 Vera Rubin은 이 체계로만 지역 클라우드에 공급된다. 열흘 새 세 번째 의회 출석이었고, 엔비디아 주가는 당국 조사 공시 다음 날인 10일 5% 넘게 떨어져 124.50달러로 연중 최저를 기록했다(CNBC).",
+      url: "https://thenextweb.com/news/nvidia-chip-diversion-huang-house-intelligence-retain-ownership"
+    },
+    {
+      source: "StockAnalysis (Bloomberg 인용)",
+      topics: ["chips", "ai"],
+      title: "엔비디아 투자사 엔스케일, 앤트로픽용 웨스트버지니아 데이터센터 공사 중단 — 자금 조달 2027년 1분기로",
+      summary: "엔스케일이 9일 앤트로픽에 컴퓨팅을 공급할 웨스트버지니아 'Monarch Compute Campus' 공사를 단계적으로 멈추고 프로젝트 파이낸싱을 마무리하겠다고 밝혔다. 회사는 자금 조달이 2027년 1분기에 끝날 것으로 본다. 블룸버그에 따르면 앤트로픽은 6년간 450억 달러를 쓰기로 약정했지만 컴퓨팅 공급이 늦어지면 계약을 해지할 수 있고, 캠퍼스 완공에는 최소 300억 달러가 더 필요하다. 엔스케일은 같은 날 16억5,000만 달러 규모 Anyscale 주식 인수를 철회하고 IPO도 내년으로 미뤘다.",
+      url: "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+    },
+    {
+      source: "Google Workspace Blog",
       topics: ["ai"],
-      title: "오픈AI·MS·엔비디아·노션 '상호운용 컨텍스트' 공동 서한 — 에이전트 간 스킬·지시문·파일 이동 표준화, 앤트로픽은 빠져",
-      summary: "오픈AI, 마이크로소프트, 엔비디아, 노션이 7일 AI 에이전트 사이에서 공유 지식베이스, 재사용 가능한 스킬·지시문, 에이전트가 만든 파일을 옮길 수 있게 하겠다는 '상호운용 컨텍스트' 공동 서한을 냈다. 기존 표준으로 MCP, AGENTS.md, Agent Skills, Agent Plugins를 꼽고 이를 확장하거나 새 표준을 함께 만들겠다고 했으며, 대화 기록과 메모리는 각 플랫폼이 비공개로 둘 수 있다며 범위에서 제외했다. 다른 기업에 워킹그룹 참여를 열어 뒀지만 구체적 사양이나 일정은 없다. 블룸버그에 따르면 노션이 먼저 논의를 시작했고, 앤트로픽은 4개사에 포함되지 않았다.",
-      url: "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private"
+      title: "구글, Workspace에 'Gemini 에이전트'와 전용 계정 가진 AI 동료 'minis' 출시 — Claude 모델도 선택 가능",
+      summary: "구글이 10일 Workspace용 Gemini 에이전트를 Business Standard·Plus 신규 셀프서비스 고객부터 배포하고, 팀용 AI 동료 'minis'를 프리뷰로 공개했다. 팀 mini는 name@agents.회사도메인 형식의 자체 Workspace 계정을 받으며, 기업 조직에서는 기본 비활성으로 관리자가 그룹 단위로 켠다. 외신에 따르면 관리자는 Claude Opus 5.5·Sonnet 5.5를 지금 선택할 수 있고, 오픈AI 모델은 다음 주 프리뷰로 들어온다. 규제 산업용 데이터 상주·컴플라이언스 통제는 2027년 초에 나온다.",
+      url: "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
     },
     {
-      source: "Resilience Media",
-      topics: ["robotics", "physical-ai"],
-      title: "미 공군, 휴머노이드 Digit을 항공기 정비 점검에 — Asylon 200만 달러 계약, '1명이 로봇 5대 관리·점검 시간 절반'",
-      summary: "로봇 운영 소프트웨어 기업 Asylon Robotics가 미 공군과 200만 달러 계약을 맺고 로빈스 공군기지 항공기 점검·정비에 어질리티 로보틱스의 휴머노이드 Digit을 투입한다고 9일 밝혔다. 보스턴다이내믹스 기반 4족 로봇 DroneDog과 자체 제작 드론 Guardian이 함께 쓰이며, 드론은 기체 위쪽을, Digit은 지상에서 기체를 점검한다. 목표는 점검 시간을 50% 줄이고 사람 1명이 로봇 5대를 관리하는 것이다. 기존 드론·4족 로봇으로 어려웠던 물리적 조작이 필요한 정비 작업도 Digit으로 시험한다.",
-      url: "https://resiliencemedia.co/asylon-robotics-announces-2-million-contract-to-build-robots-that-inspect-jets-from-all-angles/"
+      source: "The Next Web",
+      topics: ["ai", "security"],
+      title: "오픈AI, 폭력에 집착하는 대화에 경고·대화 종료·24시간 계정 정지 — 폭력 예방 단체 Moonshot과 설계",
+      summary: "오픈AI가 타인에 대한 위해 위험을 보이는 대화를 더 빨리 끊기 위한 단계적 개입을 발표했다. 경고, 대화 종료에 이어 여러 대화에 걸쳐 우려 행동이 이어지면 계정을 24시간 정지한다. 폭력 예방 단체 Moonshot이 임상의·위협 평가 전문가와 실제 사례로 응답을 시험했으며, 오픈AI는 검토 계정의 약 60%가 경고·종료·정지 중 하나를 받았을 것이고 새 보호 장치가 적용된 계정은 위해 위험 메시지를 43% 덜 보냈다고 밝혔다. 첫 '커뮤니티 안전 보고서'는 2027년 초에 낸다.",
+      url: "https://thenextweb.com/news/chatgpt-violence-safeguards-24-hour-account-pause-moonshot"
     },
     {
-      source: "Vision Times",
+      source: "Anthropic Alignment Science Blog",
+      topics: ["ai", "security"],
+      title: "앤트로픽 '사전학습 데이터가 오정렬에 큰 영향' — 토큰 3% 걸러내자 자발적 오정렬 1~2%→0.3~0.9%",
+      summary: "앤트로픽 정렬과학팀이 9일 모델이 유도 없이 보이는 '자발적 오정렬' 비율이 능력이 오를수록 커져, 가장 약한 모델의 1% 미만에서 필터링하지 않은 가장 강한 모델의 약 25%까지 오른다고 밝혔다. 연구용 모델에서 사전학습 토큰의 3%를 걸러내는 넓은 필터를 쓰자 비율이 필터 없는 경우(1~2%)보다 낮은 0.3~0.9%로 떨어졌고, 0.15%만 거른 좁은 필터는 효과가 작았다. 평범한 네 단어 프리필 뒤 은밀한 내부 무단 배포를 시도한 경우는 약 15만 번에 1번이었다. 사후학습만으로는 오정렬을 충분히 지우지 못한다는 점이 핵심이다.",
+      url: "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    },
+    {
+      source: "The Robot Report",
+      topics: ["robotics"],
+      title: "테라다인 로보틱스, 중국 Dobot을 유럽 통합특허법원에 제소 — 협동로봇 UI·관절 특허 2건 침해 주장",
+      summary: "유니버설 로봇을 거느린 테라다인 로보틱스가 중국 협동로봇 업체 Dobot과 독일 법인, 유통사 3곳을 유럽 통합특허법원(UPC) 코펜하겐 지역부에 제소했다. 쟁점은 프로그래머블 로봇·사용자 인터페이스(EP1996376)와 로봇 관절(EP3530420) 특허 2건이다. 판결이 나면 루마니아를 뺀 UPC 참여국 17곳과 영국·스페인·폴란드·스위스에 적용된다. 테라다인은 8월 JAKA를 상대로 비슷한 소송을 냈고, 유니버설 로봇은 2005년 이후 협동로봇 팔을 10만 대 넘게 팔았다.",
+      url: "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/"
+    },
+    {
+      source: "The Robot Report",
       topics: ["robotics", "physical-ai"],
-      title: "중국 노린코, 주하이 에어쇼서 무장 휴머노이드 '다성' 공개 — 공병·화생방·정찰 3개 역할 시제품",
-      summary: "중국 국영 방산업체 노린코(NORINCO)가 7일 개막한 제16회 주하이 에어쇼에서 헬멧과 방호복을 갖춘 실물 크기 군용 휴머노이드(현지명 '다성')를 선보였다. 노린코 대변인은 광학·레이더 센서를 결합해 '매우 강한 상황 인식 능력'을 갖췄다고 했으며, 공병·화생방 방어·정찰 3개 역할의 시제품이 개발됐다. CCTV 영상에서는 4족 '로봇 늑대'와 함께 모의 군사 임무를 수행했다. 다만 통제된 시연일 뿐 실전 신뢰성과 자율 운용 능력은 검증되지 않았고, 중국은 29일부터 일부 다리형 로봇·관절·정밀 로봇 손의 수출을 허가제로 바꾼다.",
-      url: "https://www.visiontimes.com/2026/12/08/china-unveils-humanoid-robot-soldiers-as-military-technology-race-intensifies.html"
+      title: "덴마크 ARLOG, AutoStore 포트를 24시간 무인 피킹 스테이션으로 — 펜스 없이 당일 설치, 원격 클릭 보조",
+      summary: "2023년 덴마크 오덴세에서 창업한 ARLOG가 AutoStore 등 자동창고 포트에 붙여 쓰는 AI 비전 피스 피킹 로봇을 내놨다. 안전 펜스 없이 레이저 스캐너로 셀을 보호하며 로봇 도착 당일 설치를 마치고, 덴마크 소매업체 창고 등에서 이미 매일 가동 중이다. 신발·의류, 화장품, 아웃도어·자동차용품으로 시험했고 Exotec·Geek+·Knapp·Dematic 포트에도 맞춘다. 로봇이 못 집는 물건은 원격 작업자가 카메라 화면에서 클릭해 지정하는 방식이며, 정확도·처리량 수치는 공개하지 않았다.",
+      url: "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/"
+    },
+    {
+      source: "The Neuron",
+      topics: ["physical-ai", "robotics"],
+      title: "포켓몬GO 분사 Niantic Spatial, 로봇용 3D 지도 모델 'Vega' 공개 — 카메라 영상으로 위치추정용 지도 생성",
+      summary: "Niantic Spatial이 8일 카메라 영상과 센서 데이터를 로봇이 위치를 찾을 수 있는 검색 가능한 3D 지도로 바꾸는 AI 모델 Vega를 공개했다. 360도 영상 1분 분량을 약 1분 만에 재구성한다. Flexion과의 시뮬레이션 사무실 주행 시험에서 카메라 기반 시스템이 97.8%로 깊이 센서 기반(93.8%)을 앞섰지만, 실물이 아닌 시뮬레이션 결과다. 현재 얼리 액세스이며 정식 출시는 2027년 1월 예정이다.",
+      url: "https://www.theneuron.ai/news/niantic-spatial-vega-robot-mapping/"
     }
   ],
   social: [
     {
-      name: "Kevin Beaumont",
-      handle: "보안 연구자 (DoublePulsar)",
-      initials: "KB",
-      topics: ["security", "ai"],
-      quote: "the first real and impactful AI assisted security vulnerability",
-      context: "NemesIIS를 두고 보몬트가 붙인 평가. AI가 찾은 버그 보고가 그동안 '양은 많고 영향은 작다'는 비판을 받아 온 가운데, 기본 설정 윈도우 서버를 원격 장악하는 9.8점짜리가 나오자 '공격자에게 필요한 시간이 며칠뿐'이라며 인터넷 노출 서버부터 즉시 패치하라고 권고했다.",
-      url: "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
-    },
-    {
-      name: "Adam Kues",
-      handle: "Searchlight Cyber 보안 연구원",
-      initials: "AK",
-      topics: ["security", "ai"],
-      quote: "exists in the platform itself rather than in any application hosted on it",
-      context: "NemesIIS 발견자가 8일 공개한 연구 페이지의 설명. 특정 웹앱의 버그가 아니라 IIS·ASP.NET 플랫폼 자체의 논리 결함이라 그 위에서 도는 모든 사이트가 노출된다는 뜻이다. 오픈AI와 함께 12월 2일 MS에 제보했고, 기술 상세는 아직 공개하지 않았다.",
-      url: "https://www.slcyber.io/research/nemesiis"
-    },
-    {
-      name: "Hock Tan",
-      handle: "Broadcom CEO",
-      initials: "HT",
+      name: "Jensen Huang",
+      handle: "NVIDIA CEO",
+      initials: "JH",
       topics: ["chips"],
-      quote: "The fundamentals of our AI business continue to be strong.",
-      context: "9일 4분기 실적 발표문에서 한 말. 주가가 4개월 연속 하락하며 6월 고점 대비 3분의 1 넘게 빠진 상황에서, AI 칩 매출 223억 달러(+245%)와 다음 분기 260억 달러 가이던스로 'AI 인프라 투자 둔화' 우려에 정면으로 답했다.",
-      url: "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+      quote: "A cloud provider cannot resell systems it does not own.",
+      context: "10일 의회에서 칩 우회 반출 대책을 설명하며 한 말. 엔비디아가 시스템 소유권을 쥐면 클라우드 사업자가 중국 등으로 GPU를 되팔 수 없다는 논리로, 메가스피드 사건과 당국 조사 공시로 흔들린 수출통제 신뢰를 '판매 모델 변경'으로 회복하겠다는 시도다.",
+      url: "https://thenextweb.com/news/nvidia-chip-diversion-huang-house-intelligence-retain-ownership"
     },
     {
-      name: "Damon Henry",
-      handle: "Asylon Robotics CEO",
-      initials: "DH",
-      topics: ["robotics", "physical-ai"],
-      quote: "Drone Dog is built on Boston Dynamics and we just announced our partnership with Agility Robotics for the humanoid robot",
-      context: "9일 미 공군 계약 발표 인터뷰에서 한 말. 로봇은 보스턴다이내믹스·어질리티 등 외부 제조사 것을 쓰고 자사는 여러 기종을 한 플랫폼에서 운용하는 소프트웨어 층을 맡는다는 구조로, 휴머노이드 시장에서 '로봇 통합·운영 사업자'라는 역할이 생기고 있음을 보여 준다.",
-      url: "https://resiliencemedia.co/asylon-robotics-announces-2-million-contract-to-build-robots-that-inspect-jets-from-all-angles/"
+      name: "Haywood Talcove",
+      handle: "LexisNexis Risk Solutions Government CEO",
+      initials: "HT",
+      topics: ["security", "ai"],
+      quote: "Now we have a situation for the first time that's generally public where infrastructure is being attacked",
+      context: "실업수당 시스템 공격에 대해 AP에 한 말. 그동안 AI 악용이 개인 대상 사기 수준에 머물렀다면, 이번에는 여러 주의 공공 인프라가 동시에 공격받아 포털을 내리는 상황이 공개적으로 드러났다는 진단이다.",
+      url: "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
     },
     {
-      name: "Richie Chen",
-      handle: "Hai Robotics 창업자·CEO",
-      initials: "RC",
+      name: "Jeff Klinger",
+      handle: "전 구글 엔지니어 (14년 근속)",
+      initials: "JK",
+      topics: ["ai"],
+      quote: "When AI is used to improve AI, things move faster than we can handle",
+      context: "10일 '무모한 AI 개발 속도'를 이유로 공개 사직하며 남긴 말. 구글이 2018년 무기용 AI를 만들지 않겠다던 약속을 2025년 원칙 개정으로 사실상 철회하고 국방부 계약을 맺었다고 비판했으며, 9월 앤트로픽을 떠난 연구자와 연대한다고 밝혔다.",
+      url: "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development"
+    },
+    {
+      name: "Jean-Pierre Hathout",
+      handle: "Teradyne Robotics 사장",
+      initials: "JH",
       topics: ["robotics"],
-      quote: "Both point to a shift from evaluating a new solution to making it part of a long-term automation strategy.",
-      context: "8일 HaiPick Climb 계약 로봇 2만 대 돌파 발표에서 한 말. 처음부터 대형 시스템을 계획하는 고객과 운영 후 증설하는 고객이 모두 늘었다는 설명으로, 물류 로봇이 파일럿 단계를 지나 장기 설비 투자 대상이 됐다는 주장이다.",
-      url: "https://www.newsfilecorp.com/release/326911"
+      quote: "European IP rules must apply equally to everyone in the market.",
+      context: "Dobot 제소를 발표하며 한 말. 제조사뿐 아니라 유럽 법인·유통사까지 피고로 묶어, 중국산 협동로봇의 유럽 판매 경로 전체를 겨냥했다는 점을 강조했다. 8월 JAKA 소송에 이은 두 번째 중국 업체 상대 소송이다.",
+      url: "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/"
+    },
+    {
+      name: "Sonia Joseph",
+      handle: "World Mechanics 공동창업자",
+      initials: "SJ",
+      topics: ["physical-ai", "ai"],
+      quote: "We don't have language for a lot of the physical features we care about.",
+      context: "로봇 AI 해석가능성 회사 출범 인터뷰에서 한 말. LLM 해석가능성은 단어·개념으로 특징에 이름을 붙일 수 있지만, 로봇 모델 안의 방향·접촉 같은 물리 특징은 언어로 설명하기 어렵다는 문제의식이다. 한 모델에서는 '방향' 개념이 60차원 초구로 표현돼 있었다고 소개했다.",
+      url: "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+    },
+    {
+      name: "Rune Nielsen",
+      handle: "ARLOG CEO·공동창업자",
+      initials: "RN",
+      topics: ["robotics"],
+      quote: "Most picking robots are built for the very largest warehouses, running several shifts with large budgets.",
+      context: "AutoStore 포트용 피킹 로봇을 소개하며 한 말. 대형 물류센터 전용이던 피킹 자동화를 중소 창고로 넓히겠다는 포지셔닝으로, 펜스 없는 당일 설치와 원격 클릭 보조를 그 수단으로 내세웠다.",
+      url: "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/"
     }
   ],
   company: [
     {
-      company: "Broadcom",
-      logo: "AVGO",
-      type: "빅테크 · 반도체",
-      topics: ["chips", "ai"],
-      title: "4분기 매출 354억 달러·AI 칩 223억 달러(+245%) — 1분기 가이던스 387억 달러, AI 칩만 260억 달러",
-      summary: "브로드컴이 9일 2026 회계연도 4분기(11월 1일 마감) 매출 354억4,000만 달러(전년 대비 97% 증가), 조정 EPS 3.91달러로 시장 예상(348억8,000만 달러, 3.81달러)을 웃돌았다고 발표했다. AI 반도체 매출은 223억 달러로 245% 늘었고, 2027 회계연도 1분기 매출은 387억 달러(예상 372억 달러), 그중 AI 반도체를 260억 달러로 제시했다. 2027년 말까지 최대 200억 달러 자사주 매입과 분기 배당 11% 인상(0.72달러)도 발표했다. 앤트로픽과 오픈AI가 대형 맞춤형 칩(XPU) 고객으로 꼽히며, 주가는 시간외에서 1~3% 올랐다.",
-      url: "https://www.investing.com/news/stock-market-news/broadcom-surges-as-ai-chip-growth-drives-strongerthanexpected-outlook-5077469"
-    },
-    {
-      company: "Mecka",
-      logo: "MK",
-      type: "로봇 학습 데이터 · 미국",
+      company: "Reflection Robotics",
+      logo: "RR",
+      type: "로봇 파운데이션 모델 · 미국",
       topics: ["physical-ai", "robotics"],
-      title: "로봇 데이터 스타트업 메카, 시리즈 B 두 달 만에 1억2,600만 달러 시리즈 C — 기업가치 14억 달러",
-      summary: "뉴욕의 로봇 학습 데이터 기업 메카가 라이트스피드벤처파트너스 주도로 1억2,600만 달러 규모의 시리즈 C를 유치하며 기업가치 14억 달러를 인정받았다. 6,000만 달러 시리즈 B 후 두 달 만이다. 회사는 연환산 매출이 6월 1억 달러를 넘었고 연말 3억 달러를 예상한다고 밝혔다(회사 발표치). 자체 촉각 장갑과 신체 센서로 사람이 물체에 가하는 힘 데이터를 수집하는 것이 핵심이며, 고객사는 공개하지 않았다.",
-      url: "https://www.humanoidmegahub.com/news/robot-data-startup-mecka-raises-126-million"
+      title: "첫 파운데이션 모델 RM-1 공개 — 기존 공장 로봇 팔로 전자제품 조립을 '원샷'에",
+      summary: "2025년 아르살란 무사비안·클레멘스 엡너·크리스토퍼 시에가 창업한 Reflection Robotics가 9일 첫 모델 RM-1을 공개했다. 이미 공장에 깔린 수백만 대의 산업용 로봇 팔에서 돌아가도록 설계됐고, 팔에 붙이는 전용 카메라 시스템으로 서브밀리미터 정밀도를 노린다. 수만 시간의 영상으로 학습했으며, 무사비안은 기존 자동화 도입에 6~12개월과 수백만 달러가 든다고 설명했다. 7월 Cota Capital·Fusion Fund 공동 주도로 1,200만 달러 시드를 유치했다.",
+      url: "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
     },
     {
-      company: "Hai Robotics",
-      logo: "HAI",
-      type: "물류 로보틱스 · 중국",
+      company: "World Mechanics",
+      logo: "WM",
+      type: "로봇 AI 해석가능성 · 미국",
+      topics: ["physical-ai", "ai"],
+      title: "로봇 AI 내부를 들여다보는 해석가능성 회사 출범 — a16z 주도 3,000만 달러 프리시드",
+      summary: "샌프란시스코의 공익법인 World Mechanics가 a16z 주도, Radical Ventures·Laude Ventures 참여로 3,000만 달러 '프리시드'를 유치하며 출범했다. 메타 AI 연구원 출신 소니아 조셉과 콘스탄틴 펜호프, 아난야 카치루가 공동 창업했다. 로봇 모델이 내부에서 물리 개념을 어떻게 표현하는지 분석하는 것이 목표로, 학습 영상에서 카메라에 가려진 동맥을 모델이 '잊어버릴' 수 있는 수술 로봇 사례를 들었다.",
+      url: "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+    },
+    {
+      company: "Slip Robotics",
+      logo: "SR",
+      type: "물류 로보틱스 · 미국",
       topics: ["robotics"],
-      title: "랙 등반형 창고 로봇 HaiPick Climb 계약 2만 대 돌파 — 첫 1만 대 이후 몇 달 만에 두 배",
-      summary: "하이 로보틱스가 8일 랙을 직접 타고 오르는 창고 로봇 HaiPick Climb(HaiClimber)의 전 세계 계약 대수가 2만 대를 넘었다고 밝혔다. 출시 2년이 안 돼 1만 대를 넘긴 지 몇 달 만이며, 로봇 1,000대 이상이 들어가는 프로젝트가 6곳이다. 스포츠웨어 기업 안타(ANTA)는 125대로 시작해 2차로 166대를 추가해 291대를 운영 중이며, 1차 가동을 멈추지 않고 6주 남짓 만에 증설을 마쳤다.",
-      url: "https://www.newsfilecorp.com/release/326911"
+      title: "트레일러 상하차 자동화 로봇으로 6,000만 달러 시리즈 C — 적재 45분→5분",
+      summary: "애틀랜타의 Slip Robotics가 10일 Event Horizon Capital 주도로 6,000만 달러 시리즈 C를 유치해 누적 투자액이 1억500만 달러가 됐다. 지게차 없이 트레일러 화물을 한 번에 싣고 내리는 로봇으로, 회사는 적재 시간을 45분에서 5분으로 줄이고 2023년 이후 17억 파운드 이상의 화물을 옮겼다고 밝혔다. 존디어·GE 어플라이언스·닛산·발레오가 고객이다.",
+      url: "https://techstartups.com/2026/12/10/slip-robotics-raises-60m-in-series-c-to-automate-heavy-freight-movement-and-eliminate-forklifts/"
     },
     {
-      company: "Anthropic",
-      logo: "A",
-      type: "AI 랩 · 미국",
-      topics: ["ai"],
-      title: "신약 개발 경쟁 가세 — 1인 바이오텍 Mithril Medicine 인수, BMS 등 제약·바이오 6곳과 공동 연구",
-      summary: "서울경제에 따르면 앤트로픽이 1인 바이오 스타트업 Mithril Medicine을 인수하고, 브리스톨마이어스스퀴브(BMS)를 포함한 제약·바이오 기업 6곳과 심층 공동 연구를 진행하고 있다. 앤트로픽은 7월 'Claude Science'를 내놨고, Claude가 한 달 동안 식품 알레르기용 항체 후보 3만5,000개 이상을 설계했다고 한다. 구글 딥마인드는 이달 세포 반응 예측 모델 CellGemma를, 오픈AI는 9월 신약·유전체 분석 모델 GPT-Rosalind를 공개해 세 랩이 모두 신약 개발에 뛰어든 구도다.",
-      url: "https://en.sedaily.com/business/2026/12/09/google-opened-ai-drug-discovery-race-now-openai-and"
+      company: "Hyperhands",
+      logo: "HH",
+      type: "로봇 핸드 · 스타트업",
+      topics: ["robotics", "physical-ai"],
+      title: "텐던 구동 로봇 손 F1 공개 — 37자유도(능동 19), 300g에 파지 하중 20kg",
+      summary: "2026년 7월 설립된 Hyperhands가 두바이 GITEX Global에서 텐던 구동 핸드 F1을 공개했다. 자유도 37개 중 19개를 능동 제어하며, 손 무게 약 300g에 파지 하중 20kg, 개폐 0.15초를 제시했다. 텐던 하나를 3분 만에 교체할 수 있고 최대 하중으로 48시간 이상 연속 동작한다는 것이 회사 주장이다. 중국 Lumos Robotics, 태국 Zense More와 협력한다.",
+      url: "https://roboticsandautomationnews.com/2026/12/09/hyperhands-unveils-worlds-first-pin-free-bionic-dexterous-robotic-hand/107744/"
     }
   ],
   learn: [
     {
-      term: "잔차 강화학습",
-      full: "Residual Policy Learning / Residual RL",
-      category: "학습기법 · 115/116",
-      topics: ["robotics", "physical-ai"],
-      summary: "고전 제어기나 모방학습 정책이 내놓은 기본 동작 위에, 강화학습(RL)이 작은 보정값(잔차)만 학습해 더하는 방식이다. 최종 행동은 '기본 정책 출력 + RL 보정'이라, RL은 처음부터 모든 것을 배울 필요 없이 기본 정책이 놓치는 마찰·접촉·오차만 메우면 된다. 2018년 MIT의 Residual Policy Learning(Silver 외)과 지멘스·버클리의 Residual RL(Johannink 외)이 블록 조립·퍽 밀기 같은 접촉 과제에서 순수 RL보다 훨씬 적은 시행으로 학습함을 보였다. 소프트웨어로 비유하면 전체를 다시 쓰는 대신 기존 코드 위에 패치(diff)만 얹는 것이고, LLM으로 치면 베이스 모델은 고정하고 LoRA 어댑터만 학습하는 것과 비슷하다. 시작점이 이미 '그럭저럭 되는' 정책이라 실물 로봇에서 탐색 중 사고 위험이 낮아, 사전학습된 VLA를 현장에서 미세 보정하는 방법으로 다시 주목받고 있다.",
-      angle: "'처음부터 다시 배우지 말고 차이만 배워라.' 거대 VLA를 통째로 파인튜닝하는 대신 작은 잔차 정책 하나로 현장 정확도를 끌어올리는 구조는 소프트웨어 엔지니어에게 가장 익숙한 '패치' 사고방식으로 설명된다.",
-      url: "https://arxiv.org/abs/1812.06298"
+      term: "로봇 정책의 기계적 해석가능성",
+      full: "Mechanistic Interpretability for VLA / Robot Policies",
+      category: "핵심개념 · 117/120",
+      topics: ["physical-ai", "ai"],
+      summary: "신경망 내부의 활성값을 희소 오토인코더(SAE)나 프로빙으로 분해해, '어떤 내부 특징이 어떤 출력을 만드는가'를 읽어내는 연구 분야다. 앤트로픽의 Towards Monosemanticity(2023)는 뉴런 하나에 여러 개념이 섞여 있는 문제를 사전학습(dictionary learning)으로 풀어, 사람이 해석할 수 있는 특징 수천 개를 뽑아낸 대표 사례다. 이 방법을 VLA·월드모델로 옮기면 방향·거리·접촉·물체 영속성 같은 물리 개념이 모델 안에 어떻게 표현되는지 볼 수 있다. 소프트웨어로 비유하면 출력만 보는 블랙박스 테스트(벤치마크)에서 디버거로 내부 변수를 찍어 보는 화이트박스 분석으로 넘어가는 것이다. 12월 a16z 주도로 3,000만 달러를 받은 World Mechanics가 로봇 전용 해석가능성을 내세워 출범했고, 한 모델에서 '방향' 개념이 60차원 초구로 표현돼 있었다고 소개했다.",
+      angle: "'데모에서 되는 것과 왜 되는지 아는 것은 다르다.' 수술·공장 로봇의 안전 인증이 결국 출력 성공률이 아니라 내부 표현 검증을 요구하게 될 것이라는 논지는 엔지니어 독자에게 바로 먹히는 훅이다.",
+      url: "https://transformer-circuits.pub/2023/monosemantic-features/index.html"
     },
     {
-      term: "비주얼 서보잉",
-      full: "Visual Servoing (IBVS / PBVS)",
-      category: "핵심개념 · 116/116",
-      topics: ["robotics", "physical-ai"],
-      summary: "카메라 영상에서 측정한 특징점이나 물체 위치와 목표 사이의 오차를 피드백 신호로 삼아, 로봇 팔을 폐루프로 목표에 맞춰 가는 고전 제어 기법이다. 이미지 평면의 특징점 오차를 직접 줄이는 IBVS(Image-Based)와, 영상으로 물체의 3D 자세를 추정한 뒤 그 자세 오차를 줄이는 PBVS(Position-Based)로 나뉜다. 매 순간 '보고 고치고 다시 보는' 구조라 카메라-로봇 캘리브레이션이 다소 틀려도 결국 목표에 수렴한다는 것이 장점이다. 소프트웨어로 비유하면 처음에 경로를 한 번 계산하고 끝내는 오픈루프 배치 작업이 아니라, 모니터링 지표를 보며 계속 조정하는 오토스케일러에 가깝다. 이미지를 넣으면 행동이 나오고 매 스텝 다시 관측하는 오늘날의 VLA 정책도 본질적으로는 학습된 비주얼 서보잉이라고 볼 수 있다.",
-      angle: "'VLA 이전에도 로봇은 눈으로 보며 움직였다.' 신경망 정책의 폐루프 성격을 1990년대부터 쓰인 고전 제어 언어로 풀어 주면, 새 기술이 무엇을 대체했고 무엇을 물려받았는지 선명해진다.",
-      url: "https://doi.org/10.1109/MRA.2006.250573"
+      term: "시각 재위치추정",
+      full: "Visual Relocalization / Visual Positioning System (VPS)",
+      category: "핵심개념 · 118/120",
+      topics: ["physical-ai", "robotics"],
+      summary: "미리 만들어 둔 3D 지도에 대해, 카메라 사진 한 장만으로 지금 카메라의 6자유도 위치·자세를 곧바로 알아내는 기술이다. 고전 방식은 사진의 특징점을 지도의 3D 점과 매칭한 뒤 기하 계산(PnP)으로 자세를 풀고, 학습 방식은 픽셀마다 3D 좌표를 직접 회귀한다 — 나이언틱의 ACE(CVPR 2023)는 이런 지도를 장면당 5분 남짓한 학습으로 만든다. SLAM이 '지도를 그리며 걷기'라면 재위치추정은 '이미 있는 지도에서 나를 찾기'로, GPS가 닿지 않는 실내에서 로봇이 위치를 잃었다가 다시 잡는 핵심 기능이다. 소프트웨어로 비유하면 매번 전체를 다시 인덱싱하는 대신 미리 구축한 인덱스에 쿼리 한 번을 던져 위치를 찾는 검색 시스템에 가깝다. 포켓몬GO의 AR 위치 기술을 만든 Niantic Spatial이 8일 영상으로 로봇용 위치추정 지도를 만드는 Vega를 공개하며 이 기술을 로봇 쪽으로 돌렸다.",
+      angle: "'GPS가 안 되는 창고 안에서 로봇은 어떻게 자기 위치를 아나.' 수억 명이 포켓몬GO를 하며 쌓은 지도 기술이 휴머노이드의 길찾기로 넘어가는 이야기는 게임과 로봇을 잇는 반직관적 소재다.",
+      url: "https://nianticlabs.github.io/ace/"
     }
   ]
 };

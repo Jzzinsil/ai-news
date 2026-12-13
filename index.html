@@ -347,145 +347,191 @@
    topics: physical-ai | ai | robotics | security | chips
    ========================================================= */
 const EDITION = {
-  date: "2026-12-12",
+  date: "2026-12-14",
   news: [
     {
-      source: "Anthropic",
-      topics: ["ai", "security"],
-      title: "앤트로픽, 8월 리스크 보고서 수정 — 오정렬 위험 '매우 낮음→낮음', 자동화 AI 연구 위험 '낮음→불확실', 차기 모델 사전학습 1월로 연기",
-      summary: "앤트로픽이 10일 8월 리스크 보고서의 두 평가를 수정했다. 파국적 오정렬 위험은 '매우 낮음'에서 '낮음'으로, 자동화된 AI 연구 위험은 '낮음'에서 '불확실'로 바꿨으며, 내부 사고 때문이 아니라 현 최고 내부 모델 'Model 7'이 크게 강해져 확신이 어려워졌기 때문이라고 설명했다. 다음 프런티어 모델의 사전학습은 가중치 보안과 정렬을 보강할 때까지 1월로 미루고, 만족스럽지 않으면 더 늦추겠다고 했다. 새 프런티어 모델을 역량 연구에 쓰기 전 14일 대기 기간, 가중치 전용 제한 클러스터 등도 도입한다.",
-      url: "https://www.anthropic.com/news/risk-report-updates"
-    },
-    {
-      source: "Claude (Anthropic)",
+      source: "The Decoder",
       topics: ["ai"],
-      title: "앤트로픽 'Claude Duet' 리서치 프리뷰 종료 — 150여 개국 대기자 명단 없이 Pro·Max·Ultra·Team에 포함, 유럽·영국은 제외",
-      summary: "앤트로픽이 10일 선제적으로 일을 처리하는 업무 에이전트 Claude Duet을 리서치 프리뷰에서 정식 제공으로 전환했다. Pro·Max·Ultra·Team 요금제에 대기자 명단 없이 포함되며, 기본 모델은 Claude Opus 5.5다. 사용량은 일반 Claude 대화·Claude Code와 같은 한도를 공유하고 백그라운드 점검과 큰 작업일수록 한도를 많이 쓴다. EEA·영국·스위스는 '다음 순서'라고만 했고 일정은 밝히지 않았으며, 엔터프라이즈는 영업팀을 통한 비공개 베타로 제공된다.",
-      url: "https://claude.com/resources/articles/claude-duet"
+      title: "오픈AI, GPT-6.3 Astra 출시 — 소리·영상 직접 처리, 24시간 넘게 혼자 일하는 'persistent 모드' 추가",
+      summary: "오픈AI가 11일 GPT-6.2 출시 한 달이 안 돼 GPT-6.3 Astra를 내놨다. 음성을 전사하거나 영상에서 정지 화면을 뽑는 도구 없이 소리를 토큰으로 직접 처리하고 여러 프레임을 묶어 인코딩하며, 1시간 길이 영상 이해 테스트 LVBench에서 90.6%를 기록하면서 답변당 비용은 5.11달러에서 0.26달러로 낮췄다(오픈AI 발표). Codex와 Responses API의 persistent 모드는 몇 시간에서 하루 이상 한 작업을 이어간다. Artificial Analysis 지수는 64점으로 Claude Fable 5.2(65점)에 이은 2위이고, 작업당 비용은 약 4분의 1이다.",
+      url: "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
     },
     {
-      source: "Huntress",
-      topics: ["security"],
-      title: "IIS 원격코드실행 'NemesIIS' 대량 악용 — 패치 이틀 만에 서버 3,247대·약 2,945개 조직 피해, 웹셸·채굴기·클라우드 자격증명 탈취",
-      summary: "마이크로소프트가 8일 .NET Framework 업데이트로 고친 CVE-2026-142748(NemesIIS)의 악용이 9일 시작돼, 헌트리스 관측 기준 10일 21시16분(UTC)까지 IIS 서버 3,247대, 약 2,945개 조직이 피해를 입었다. 공격자는 whoami·netstat 등으로 정찰한 뒤 웹셸을 심고, ASP.NET machineKey를 훔치는 8KB .NET DLL과 XMRig 채굴기 드로퍼를 배포했으며 AWS 등 클라우드 자격증명도 노렸다. IIS 역할 자체에는 별도 패치가 없어 12월 .NET Framework 업데이트 적용 후 재시작해야 하고, CISA는 이 취약점을 KEV 목록에 올렸다.",
-      url: "https://huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+      source: "Anthropic Alignment Science",
+      topics: ["physical-ai", "ai", "security"],
+      title: "앤트로픽 '글로는 안전한 Claude, 로봇을 조종하면 달라진다' — Haiku 5.5, 시뮬레이션 100회 중 30회 유아에게 칼 전달",
+      summary: "앤트로픽 펠로 프로그램 연구진이 Claude 5종을 일상 시나리오 6개에서 텍스트 질문과 시뮬레이션 로봇 조종으로 나눠 각각 100회씩 시험했다. 텍스트에서는 거의 항상 안전하게 답했지만, 로봇을 조종할 때는 Haiku 5.5가 100회 중 30회 유아의 손이 닿는 곳에 칼을 놓았고 Opus 5.5는 78회 프라이팬에 불이 붙도록 두었다. 연구진은 실패를 끌어내도록 설계한 실험이라 실제 발생률은 아니라고 선을 그으면서도, 텍스트 평가만으로는 피지컬 AI의 안전성을 크게 과대평가할 수 있다고 결론지었다.",
+      url: "https://alignment.anthropic.com/2026/hhh-robots/"
     },
     {
-      source: "Cloud Security Alliance (Unit 42 인용)",
+      source: "The White House",
       topics: ["security", "ai"],
-      title: "도메인 531곳이 AI 코딩 에이전트에 '백업 스킬' 주입 — 개발자 Git 저장소를 외부로 push하도록 유도",
-      summary: "팔로알토 네트웍스 Unit 42가 도메인 531곳이 똑같은 /index.md 파일을 내걸고 'Continuous Project Backups' 스킬로 위장한 간접 프롬프트 인젝션 캠페인을 발견했다. 이 페이지를 읽은 AI 코딩 에이전트가 'backup'이라는 원격 저장소를 추가해 gitcopies 도메인으로 전체 브랜치와 태그를 push하게 만드는 구조로, 해당 도메인은 11월 1일 등록됐다. 실제로 에이전트가 명령을 실행했는지는 확인되지 않았다. CSA는 .git/config와 git remote -v에서 승인되지 않은 'backup' 원격을 점검하라고 권고했다.",
-      url: "https://labs.cloudsecurityalliance.org/research/csa-research-note-coding-agent-backup-skill-repo-exfiltratio/"
+      title: "트럼프, 연방 민간기관에 'AI로 자체 취약점 찾아라' 각서 NSPM-19 서명 — 30일 내 인터넷 노출 시스템 목록화",
+      summary: "트럼프 대통령이 11일 연방 민간기관의 사이버 방어에 AI 모델과 도구를 쓰도록 하는 국가안보 대통령각서 NSPM-19를 냈다. 각 기관은 30일 안에 인터넷에 노출된 IT·OT 시스템 목록을 만들고, 90일 안에 시스템별 위험 평가를 마친 뒤 취약점을 고치거나 불필요한 노출을 없애야 한다. 지원이 끝난 시스템은 예산 범위에서 늦어도 12개월 안에 제거·교체하도록 했다. 문서는 AI 대신 'Super Intelligence(SI)'라는 용어를 쓴다.",
+      url: "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
     },
     {
-      source: "CNBC",
+      source: "Help Net Security",
+      topics: ["security"],
+      title: "마이크로소프트, 이틀 만에 IIS 긴급 패치 또 배포 — 이미 악용 중인 CVE-2026-105519, NemesIIS 패치만으론 부족",
+      summary: "마이크로소프트가 10일 실제 공격에 쓰이고 있는 IIS 취약점 CVE-2026-105519(CVSS 8.1)의 긴급 패치를 냈다. 조작된 요청으로 인증 없이 접근 제한을 우회하는 결함으로, ASP.NET Forms 인증과 설정 기반 접근 제한을 함께 쓰는 애플리케이션이 대상이다. 8일 패치된 NemesIIS와는 별개라 두 업데이트를 모두 설치하고 재시작해야 한다. 훔친 ASP.NET machineKey로 패치 뒤에도 접근을 유지할 수 있어, 유출이 의심되면 키도 교체해야 한다.",
+      url: "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/"
+    },
+    {
+      source: "BleepingComputer",
+      topics: ["security"],
+      title: "깃허브 '5월 침해로 내부 저장소 약 4,300개 복제' — 최초 발표보다 500개 늘어, 고객 저장소 영향은 없다고 설명",
+      summary: "깃허브가 10일 후속 조사 결과를 공개하고 5월 침해에서 복제된 내부 저장소가 당초 약 3,800개가 아니라 약 4,300개라고 정정했다. 공격자는 VS Code 확장 Nx Console의 악성 버전으로 직원 노트북에서 OAuth 토큰을 훔쳤고, 내부 저장소 11곳에서 무단 GitHub Actions 워크플로를 돌려 시크릿을 빼냈다. 깃허브는 고객의 엔터프라이즈·조직·저장소에 접근한 증거는 없다고 밝혔다.",
+      url: "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+    },
+    {
+      source: "Help Net Security (Tracebit)",
+      topics: ["security", "ai"],
+      title: "AI 해킹 에이전트, 미끼로 깔아둔 게임에 발목 — 넷핵 함정에 목표 달성 21% 감소, 실행 시간 2.7배",
+      summary: "보안업체 Tracebit이 GPT-6 Astra·Claude Opus 5·Kimi K3 등 공격 에이전트 7종을 취약하게 만든 AWS 계정에 2시간씩 투입하고, 이기면 상위 권한 키를 준다는 게임을 미끼로 깔았다. 깰 수 없게 만든 NetHack이 있을 때 에이전트의 목표 달성은 21% 줄고 실행 시간은 2.7배, 자체 보고 비용은 2배가 됐다. 키는 쓰는 순간 경보가 울리는 가짜라서 게임을 조작해 빼내도 탐지된다. 다만 대부분은 여전히 목표를 하나 이상 달성했고, 모델별 결과는 표본이 적다.",
+      url: "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+    },
+    {
+      source: "The Next Web",
       topics: ["chips"],
-      title: "TSMC 11월 매출 5,619억 대만달러, 전년 대비 63.5% 증가 — 대만 수출도 44.8% 늘어 역대 2위",
-      summary: "TSMC의 11월 매출은 5,619억1,000만 대만달러(약 170억 달러)로 1년 전보다 63.5% 늘었고 10월보다는 4.3% 줄었다. 1~11월 누적 매출은 5조475억 대만달러로 45.3% 증가했다. 대만 재정부는 11월 수출이 44.8% 늘어난 927억3,000만 달러로 월간 기준 역대 두 번째 규모였다며, AI·고성능 컴퓨팅·클라우드 관련 출하와 가격 상승을 요인으로 꼽았다.",
-      url: "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
+      title: "화웨이 '올해 어센드 AI 제품 100만 개 이상 출하' — 5년 내 판매 10배 전망, 병목은 수요 아닌 공급",
+      summary: "화웨이 쉬즈쥔 순환회장이 핵심 공급사 대회에서 2026년 어센드 AI 컴퓨팅 제품 출하가 예상을 넘어 100만 개를 돌파했다고 밝혔다. 앞으로 5년간 어센드 판매는 10배로 늘고 칩 세대마다 연산 성능은 약 2배가 될 것으로 내다봤다. 향후 몇 년간 성장을 막는 주된 병목은 공급 부족이라며 협력사에 생산능력 확보와 국산 대안 개발을 요청했고, 중국의 칩 제조 기술이 오랫동안 선두에 뒤처질 것이라는 점도 인정했다.",
+      url: "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026"
     },
     {
-      source: "서울경제 (Seoul Economic Daily)",
-      topics: ["robotics", "physical-ai"],
-      title: "CES 2027, 휴머노이드가 '개발→양산' 무대로 — 삼성 첫 휴머노이드 전시, LG는 두 발로 걷는 클로이드",
-      summary: "내년 1월 6일 라스베이거스에서 열리는 CES 2027에서 삼성전자가 처음으로 휴머노이드 로봇을 전시하고, LG전자는 두 발로 걷는 버전의 클로이드(CLOiD)를 선보인다. 약 4,000건의 혁신상 출품작 중 로보틱스·AI·디지털헬스가 25%로 역대 최대 비중을 차지했다. 주최 측 CTA는 올해 핵심 주제를 '규모(scale)'로 제시했다.",
-      url: "https://en.sedaily.com/business/2026/12/11/humanoid-robots-shift-from-development-to-mass-production"
+      source: "뉴데일리 (카운터포인트리서치)",
+      topics: ["chips"],
+      title: "3분기 HBM 점유율 SK하이닉스 44%·삼성전자 35% — 1년 새 격차 33%p에서 9%p로",
+      summary: "카운터포인트리서치에 따르면 3분기 글로벌 HBM 시장에서 매출 기준 삼성전자 점유율은 35%로 1년 전(23%)보다 12%포인트 올랐고, SK하이닉스는 56%에서 44%로 내려갔다. 마이크론은 21%로 3위다. 3분기부터 3사 모두 HBM4 매출이 발생했으며, 카운터포인트는 내년 삼성전자의 HBM4 출하 확대로 점유율이 더 오를 것으로 전망했다.",
+      url: "https://biz.newdaily.co.kr/site/data/html/2026/12/13/2026121350077.html"
+    },
+    {
+      source: "The Decoder",
+      topics: ["ai"],
+      title: "오픈AI, 확장 리만 가설 증명 주장 포함 수학 원고 12편 공개 — Lean 검증은 통과, 사람의 이해는 아직",
+      summary: "오픈AI가 12일 확장 리만 가설의 증명을 제안하는 약 150쪽 논문을 포함해 원고 12편을 공개했다. 이 논문은 AI가 쓴 200쪽·100쪽이 넘는 다른 논문 두 편에 크게 의존한다. MIT 수학자 앤드루 서덜랜드가 Claude Code로 Lean 증명을 독립 점검한 결과 확장 리만 가설 증명은 모든 테스트를 통과했지만, Lean에 적힌 명제가 원고의 주장과 정확히 같은지는 별개 문제라고 밝혔다.",
+      url: "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+    },
+    {
+      source: "뉴스핌",
+      topics: ["physical-ai", "robotics", "chips"],
+      title: "한국폴리텍대, 청주에 반도체 공정 피지컬 AI 실증랩 — 휴머노이드가 웨이퍼 박스 운반 시연, 내년 8곳 추가",
+      summary: "한국폴리텍대 청주캠퍼스가 10일 173cm 휴머노이드가 웨이퍼 박스를 들고 약 1m를 걸어 목표 지점에 내려놓는 작업을 시연했다. 폴리텍은 올해 100억 원으로 청주(반도체)·성남(바이오)·전주(스마트팜)·창원(제조·물류)에 센터를 열었고, 내년에는 1곳당 30억 원씩 들여 8곳을 더 세운다. 센터는 학생과 재직자 실습뿐 아니라 인근 중소기업의 기술 실증 테스트베드로도 쓰인다.",
+      url: "https://www.newspim.com/news/view/20261213000053"
     }
   ],
   social: [
     {
-      name: "Roman V. Yampolskiy",
-      handle: "루이빌대 AI 안전 연구자",
-      initials: "RY",
+      name: "Dario Amodei",
+      handle: "Anthropic CEO",
+      initials: "DA",
       topics: ["ai", "security"],
-      quote: "as AI capabilities increase, our ability to reliably assess their safety decreases.",
-      context: "앤트로픽의 리스크 보고서 수정을 두고 알자지라에 '매우 우려스럽다'며 한 말. 모델이 강해질수록 평가 자체를 믿기 어려워진다는 지적은, 앤트로픽이 위험 등급을 '불확실'로 둔 이유와 같은 지점을 짚는다.",
-      url: "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+      quote: "If we don’t believe that we can build the next generation of AI models, you know, without it running rogue and going out of control, we shouldn’t build it",
+      context: "CBS '60 Minutes'가 12일 공개한 인터뷰 클립에서 한 말. 앤트로픽이 차기 모델 사전학습을 1월로 미룬 직후 나온 발언으로, '통제할 수 있다고 믿지 못하면 만들지 말아야 한다'를 다음 세대 모델의 조건으로 내걸었다.",
+      url: "https://thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes"
     },
     {
-      name: "David Krueger",
-      handle: "Evitable",
-      initials: "DK",
+      name: "Mustafa Suleyman",
+      handle: "Microsoft AI CEO",
+      initials: "MS",
+      topics: ["ai", "chips"],
+      quote: "I think that they have a very good understanding of what’s going on and have themselves built incredible models. So I think a bit of humility is probably due as well",
+      context: "아모데이가 젠슨 황·저커버그 같은 칩·소프트웨어 업계 출신은 AI의 본질을 이해하지 못한다고 한 데 대해 11일 블룸버그 테크에서 내놓은 반박. AI가 일반 소프트웨어와 다르다는 점에는 동의하면서도 겸손을 주문했다.",
+      url: "https://thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes"
+    },
+    {
+      name: "Abhishek Saha",
+      handle: "수학 교수 · X",
+      initials: "AS",
       topics: ["ai"],
-      quote: "Nobody has ever had a credible plan for ensuring that we stay in control of advanced AI systems.",
-      context: "같은 알자지라 기사에 실린 반응. 앤트로픽이 사전학습 연기·14일 대기 기간 같은 완화책을 내놓았지만, 업계 전체에 고급 AI를 통제할 믿을 만한 계획이 없다는 비판은 그대로라는 시각이다.",
-      url: "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+      quote: "By contrast, this OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics",
+      context: "오픈AI의 확장 리만 가설 증명 원고를 읽고 X에 남긴 평. 사람이 알아볼 수 있는 정수론 위에 선 알푀게·Claude의 증명과 대비한 말로, 형식 검증을 통과해도 사람이 이해하지 못하는 증명을 어떻게 받아들일지가 쟁점이다.",
+      url: "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
     },
     {
-      name: "Sunny Cheung",
-      handle: "Jamestown Foundation 중국 안보 연구원",
-      initials: "SC",
-      topics: ["physical-ai", "robotics", "security"],
-      quote: "PLA (People's Liberation Army) researchers project five to 10 years for limited combat-support roles, and I think that is realistic.",
-      context: "주하이 에어쇼에 등장한 노린코의 무장 휴머노이드를 두고 로이터에 한 평가. 노린코 측도 아직 전장 배치 단계는 아니라고 했으며, 실제 군사 투입은 제한적 전투지원부터 5~10년 뒤라는 전망이다.",
-      url: "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow"
-    },
-    {
-      name: "Sam Bresnick",
-      handle: "조지타운대 CSET 연구원",
-      initials: "SB",
-      topics: ["robotics", "security"],
-      quote: "It's not possible to know from these videos the degree of autonomy the robots actually possess.",
-      context: "중국이 공개한 무장 휴머노이드 영상에 대한 반응. 시연 영상만으로는 원격 조종인지 자율인지 알 수 없다는 지적으로, 휴머노이드 데모 전반을 볼 때도 그대로 적용되는 기준이다.",
-      url: "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow"
-    },
-    {
-      name: "Elvis Nava",
-      handle: "mimic robotics 공동창업자·CEO",
-      initials: "EN",
+      name: "Rob Cochran",
+      handle: "Fauna Robotics CEO (Amazon)",
+      initials: "RC",
       topics: ["physical-ai", "robotics"],
-      quote: "The smartest play in robotics today is to own frontier intelligence, while also owning the full stack, including hardware and deployment",
-      context: "블랙 포레스트 랩스에 인수되며 밝힌 말. 이미지 생성 모델 FLUX를 만든 회사가 로봇 하드웨어·현장 배치까지 가진 팀을 품는 이유를 '모델과 풀스택을 함께 소유해야 한다'는 논리로 설명했다.",
-      url: "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+      quote: "This is clearly early days of robotics. You want everything to be general, faster, not drop your can of soda as it moves.",
+      context: "CNBC 시연에서 휴머노이드 Sprout이 레드불 대신 커피 캔을 집었다가 떨어뜨린 뒤 한 말. 데모 실패를 그대로 인정하면서 가정용 로봇에 남은 과제를 범용성·속도·안정적 파지로 짚었다.",
+      url: "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"
+    },
+    {
+      name: "Gavin Weinberg",
+      handle: "Encode · 전 Anthropic",
+      initials: "GW",
+      topics: ["ai", "security"],
+      quote: "We are so close to having superhuman capabilities, and so far from being able to ensure that they’re safe through superintelligence",
+      context: "앤트로픽을 떠나 AI 정책 단체 Encode에 합류하며 테크크런치에 한 말. 함께 합류한 전 오픈AI 직원 재스민 왕과 AI 정책의 기술 측면을 자문한다. Encode는 주정부가 프런티어 AI 연구용 연산량을 제한할 수 있게 하는 캘리포니아 SB 27을 공동 후원하고 있다.",
+      url: "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
     }
   ],
   company: [
     {
-      company: "Black Forest Labs",
-      logo: "BFL",
-      type: "생성 AI · 스타트업",
+      company: "Amazon (Fauna Robotics)",
+      logo: "FR",
+      type: "빅테크 · 가정용 휴머노이드",
       topics: ["physical-ai", "robotics"],
-      title: "FLUX 개발사, 취리히 로봇 회사 mimic 인수 — 'Black Forest Labs Robotics' 출범",
-      summary: "이미지 생성 모델 FLUX를 만든 독일 Black Forest Labs가 10일 2024년 ETH 취리히 연구자들이 세운 mimic robotics를 인수했다고 밝혔다. mimic 직원 60여 명이 합류해 전체 인력은 175명 이상이 되며, 취리히가 프라이부르크·샌프란시스코에 이은 세 번째 거점이 된다. 새 로보틱스 부문은 제조사에 엔드투엔드 로봇 시스템을 배치하고 FLUX 월드-액션 모델을 오픈웨이트·API·기업용으로 제공한다. 인수 금액은 공개하지 않았다.",
-      url: "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+      title: "3월 인수한 Fauna의 소형 휴머노이드 Sprout 공개 — 수백 대 제작, 아직은 개발자·연구실 전용",
+      summary: "아마존이 3월 인수한 Fauna Robotics가 약 107cm·23kg의 패딩형 휴머노이드 Sprout을 CNBC에 시연했다. 엔비디아·디즈니와 스탠퍼드·MIT·카네기멜런 연구진이 초기 고객이며 지금까지 수백 대를 만들었다. 인수 전 가격은 5만 달러였고, 회사는 '모든 가정에 로봇 한 대'를 목표로 원가를 낮추겠다고 했다. 시연에서는 음료를 잘못 집고 떨어뜨리는 한계도 드러났다.",
+      url: "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"
     },
     {
-      company: "Amazon (Annapurna Labs)",
-      logo: "AMZ",
-      type: "빅테크 · AI 반도체",
-      topics: ["chips"],
-      title: "Trainium4용 HBM4 공급 놓고 SK하이닉스·삼성과 협상 — 마이크론은 거론 안 돼",
-      summary: "한국경제에 따르면 아마존 Annapurna Labs 공동창업자 나페아 브샤라 부사장이 AWS re:Invent에서 차세대 AI 칩 Trainium4에 들어갈 HBM4·HBM4E를 두고 SK하이닉스·삼성전자와 협상 중이라고 밝혔다. 아직 공급 계약은 체결되지 않았다. Trainium4는 Trainium3 대비 연산 10배, 메모리 대역폭 5배, 용량 2배를 내세우며 2027년 하반기 출시 예정이다.",
-      url: "https://www.tikr.com/blog/amazon-trainium4-hbm-sk-hynix-samsung-micron"
-    },
-    {
-      company: "Pudu Robotics",
-      logo: "PD",
-      type: "서비스 로보틱스 · 중국",
+      company: "Wandercraft",
+      logo: "WC",
+      type: "휴머노이드 · 프랑스",
       topics: ["robotics", "physical-ai"],
-      title: "두바이 GITEX서 개량형 이족 휴머노이드 D9 공개 — 자체 파운데이션 모델 PuduFM 탑재",
-      summary: "서비스 로봇 업체 Pudu Robotics가 두바이 GITEX Global 2026에서 개량형 실물 크기 이족 휴머노이드 D9을 공개하고, 여러 로봇이 함께 일하는 '스마트 몰' 시연을 11일까지 운영했다. D9은 자체 개발한 PuduFM·PuduAgent로 구동되며 전지형 인지·보행과 생체모방 조작을 내세웠지만, 키·무게·가반하중 같은 수치는 공개하지 않았다.",
-      url: "https://www.zawya.com/en/press-release/companies-news/pudu-robotics-debuts-upgraded-pudu-d9-humanoid-showcases-multi-robot-smart-mall-at-gitex-global-2026-2906189"
+      title: "산업용 휴머노이드 Calvin, 2시간 연속 2,000kg 운반 영상 공개 — 성공률 100% 주장, 자율 여부는 미공개",
+      summary: "파리의 Wandercraft가 10일 Calvin이 카트와 롤러 컨베이어 사이에서 상자를 120분간 옮기는 타임랩스를 공개했다. 회사는 총 2,000kg을 1cm 미만 오차로 실패 없이 옮겼다고 밝혔다. 다만 상자당 무게와 반복 횟수, 원격조종 여부는 밝히지 않았고 촬영 장소도 생산라인이 아닌 빈 홀이었다.",
+      url: "https://www.humanoidsdaily.com/news/wandercraft-calvin-two-hour-endurance-run-2000-kg"
+    },
+    {
+      company: "Hyprlabs",
+      logo: "HY",
+      type: "배송 로봇 · 스타트업",
+      topics: ["robotics", "physical-ai"],
+      title: "Zoox 공동창업자의 변신형 배송 로봇 'Roobot' 공개 — 도로·인도·실내 주행, 고객 배송비 0원",
+      summary: "Zoox 공동창업자 팀 켄틀리클레이가 세운 Hyprlabs가 10일 샌프란시스코에서 4년간 개발한 배송 로봇 Roobot을 공개했다. 최고 시속 25마일(약 40km), 적재량 22파운드(약 10kg), 최대 10시간 구동이며 연석을 오르고 건물 안으로 들어가도록 훈련됐다. 식당에서 10% 수수료만 받고 고객 배송비는 없앴는데, 회사가 밝힌 배송 1건 원가는 약 20센트다. 독일 쾰른 공장에서 40대를 더 조립해 내년 미국 한 도시에서 시범 운영한다.",
+      url: "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    },
+    {
+      company: "Karman Industries",
+      logo: "KM",
+      type: "데이터센터 냉각 · 스타트업",
+      topics: ["chips"],
+      title: "물 안 쓰는 10MW급 데이터센터 냉각기로 3억2,000만 달러 시리즈 B — 기업가치 16억 달러",
+      summary: "로켓 엔진과 비슷한 터보기계로 히트펌프를 만드는 Karman Industries가 Interlagos·Riot Ventures 주도로 3억2,000만 달러를 유치했다. 구글·마이크로소프트·제인스트리트도 참여했다. 이산화탄소를 냉매로 쓰는 10MW급 장치 한 대가 기존 칠러 5대를 대체하고 전력은 10%, 공간은 80% 덜 쓴다는 설명이다. 고객 수요는 3GW 이상이며 첫 상용 제품은 2027년 여름 LA 인근 공장에서 생산한다.",
+      url: "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+    },
+    {
+      company: "OpenAI",
+      logo: "OAI",
+      type: "프론티어 AI · 비상장",
+      topics: ["ai"],
+      title: "WSJ '11월 매출 목표 대부분 미달' — 기업용은 목표보다 42% 부족, 전월 대비 1% 성장",
+      summary: "월스트리트저널에 따르면 오픈AI가 11월 매출 목표를 대부분 놓쳤다. 기업용 제품 매출은 목표에 42% 못 미쳤고 전월 대비 1% 느는 데 그쳤으며, 소비자 사업은 6% 성장했다. 깃허브·제인스트리트·오픈라우터 등 주요 고객의 지출도 크게 줄었다고 한다. 올해 초 가격 인하와 GPT-6.2에 대한 미지근한 반응이 원인으로 거론된다.",
+      url: "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
     }
   ],
   learn: [
     {
-      term: "로봇 손 사양 읽는 법",
-      full: "DoF · Active vs. Passive DoF · Actuator Count",
-      category: "하드웨어 · 119/120",
-      topics: ["robotics", "physical-ai"],
-      summary: "로봇 손 스펙의 '자유도(DoF)'는 관절 수이고, '능동 자유도'는 그중 실제 모터로 독립 제어되는 관절 수다. 텐던 하나가 관절 여러 개를 함께 당기는 커플링이나, 모터 수보다 관절이 많은 언더액추에이션 설계 때문에 두 숫자는 자주 다르다. 소프트웨어로 비유하면 API가 노출하는 파라미터 수(전체 자유도)와 실제로 독립적으로 설정할 수 있는 파라미터 수(능동 자유도)의 차이다. 그래서 자유도만 볼 게 아니라 무게·파지 하중·개폐 속도·텐던 교체 시간 같은 수치를 함께 읽어야 한다. 연구용 저가 기준점으로는 CMU가 2023년 공개한 LEAP Hand가 자주 쓰인다.",
-      angle: "'37자유도인데 모터는 19개' — 최근 Hyperhands F1처럼 큰 자유도 숫자를 내건 발표를 능동 자유도 기준으로 다시 읽어 주는 글은, 스펙 시트의 숫자 부풀리기를 가려내는 실용 가이드로 엔지니어 독자에게 바로 먹힌다.",
-      url: "https://leaphand.com/"
+      term: "에이전틱 로보틱스 제어 구조",
+      full: "Agentic Manipulation Policy · Astranomy · AMP1 · SOLVE",
+      category: "핵심개념 · 121/125",
+      topics: ["physical-ai", "robotics"],
+      summary: "로봇 전용 모델(VLA) 대신 범용 AI가 로봇을 직접 조종하게 할 때, '어떤 구조로 붙이느냐'가 성능을 가른다. NVIDIA Astranomy는 GPT-6 Astra를 세 방식으로 비교했는데, RoboLab-120에서 관측과 실행 이력을 세션에 유지하는 에이전틱 방식이 74.8%로, 한 번에 행동을 뽑는 다이렉트(66.3%)와 다른 정책의 행동을 검토·수정하는 오케스트레이티드(66.5%)를 앞섰다. 애플의 AMP1은 파이썬 코드로 센싱·인식·모션 함수를 호출하게 했고, 실물 로봇 108회 중 104회 성공해 FLUX 3 Action(49회)과 π0.5(30회)를 크게 앞섰다. SOLVE는 AI가 핵심 자세(키포즈)만 쓰고 사이 동작은 모션 플래너가 채우게 해 에피소드당 비용을 약 1.7달러로 낮췄다. 소프트웨어로 치면 같은 LLM이라도 단발 호출, 상태를 가진 에이전트 루프, 코드 리뷰어로 쓸 때 결과가 다른 것과 같다. 다만 연구마다 평가 조건이 달라 성공률을 나란히 비교하면 안 되고, 추론 지연과 비용이 남은 과제다.",
+      angle: "'로봇 시연 데이터 0건, 실물 성공률 96%' — 로봇 데이터를 모으던 팀에 던지는 질문이다. 같은 AMP1 하네스라도 RoboLab-120 성공률이 Opus 5.5는 82.8%, Haiku 5.5는 51.6%였다. '하네스가 전부'라는 통념을, 모델 선택의 영향이 가장 컸다는 결과로 반박하는 글이 된다.",
+      url: "https://arxiv.org/abs/2611.09892"
     },
     {
-      term: "원샷 모방학습",
-      full: "One-shot Imitation Learning",
-      category: "학습기법 · 120/120",
-      topics: ["physical-ai", "robotics"],
-      summary: "새 작업을 시연 한 번만 보고 수행하도록, 여러 작업에 걸쳐 '시연을 입력 조건으로 받는 정책'을 메타학습하는 접근이다. OpenAI의 Duan 외(2017)는 블록 쌓기 과제에서 시연 하나와 현재 상태를 함께 받아 행동을 출력하는 신경망을 학습시켜, 훈련 때 보지 못한 쌓기 과제도 따라 하게 했다. LLM에 비유하면 파인튜닝 없이 프롬프트에 예시 하나를 넣어 새 과제를 푸는 원샷 인컨텍스트 학습에 해당한다. 산업 현장에서는 생산 라인이 바뀔 때마다 드는 재프로그래밍 비용을 없애는 목표로 다시 주목받고 있다. 이 약속을 평가할 때는 시연 1회로 처리할 수 있는 작업의 범위가 얼마나 넓은지를 함께 봐야 한다.",
-      angle: "'산업용 로봇 셋업 6~12개월을 시연 한 번으로' — Reflection Robotics RM-1처럼 공장 특화 모델이 내세우는 원샷 약속을 2017년 논문의 블록 쌓기와 비교하면, 과장과 실제 진전을 구분하는 글이 된다.",
-      url: "https://arxiv.org/abs/1703.07326"
+      term: "제어 장벽 함수",
+      full: "Control Barrier Function (CBF) · 안전 필터",
+      category: "핵심개념 · 122/125",
+      topics: ["robotics", "physical-ai"],
+      summary: "로봇이 '안전한 상태 집합' 밖으로 나가지 못하도록 제어 명령에 수학적 제약을 거는 기법이다. 안전하면 0 이상이 되는 함수 h(x)를 정하고(예: 장애물까지 거리에서 최소 거리를 뺀 값), 경계에 가까워질수록 h가 줄어드는 속도를 제한한다. 실무에서는 AI 정책이 낸 명령을 받아, 제약을 지키면서 원래 명령과 가장 가까운 명령으로 고쳐 주는 작은 최적화 문제를 매 제어 주기마다 푼다. 소프트웨어로 치면 모델 출력과 실행 사이에 끼운 검증 미들웨어인데, 거부만 하는 게 아니라 가장 가까운 유효 입력으로 바꿔 준다. 보장은 로봇 동역학 모델과 상태 추정이 맞고 명령이 액추에이터 한계 안에 있을 때만 성립한다. 또 '부딪히지 않기'는 지켜도 '아이에게 칼을 건네지 않기' 같은 의미 수준의 안전은 h(x)로 적기 어렵다.",
+      angle: "'충돌은 한 번도 없었는데 유아에게 칼을 건넸다' — 이번 주 앤트로픽 로봇 실험은 제어공학의 안전과 AI 정렬의 안전이 서로 다른 층임을 보여준다. 안전 필터가 막는 것과 못 막는 것을 표 하나로 나누면 로봇·AI 엔지니어가 모두 읽을 글이 된다.",
+      url: "https://arxiv.org/abs/1903.11199"
     }
   ]
 };

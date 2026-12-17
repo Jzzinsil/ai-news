@@ -347,200 +347,209 @@
    topics: physical-ai | ai | robotics | security | chips
    ========================================================= */
 const EDITION = {
-  date: "2026-12-16",
+  date: "2026-12-17",
   news: [
     {
-      source: "The Decoder",
-      topics: ["chips", "ai"],
-      title: "엔비디아, 수출 규제를 지킨 중국용 AI 칩 4종 출하 중단 — 바이트댄스·알리바바·텐센트 주문만 300만 개, 350억 달러 이상",
-      summary: "엔비디아가 L20·RTX Pro 5000·RTX Pro 6000D 등 미국 수출 규제에 맞춘 칩 4종의 중국 출하를 멈췄다고 로이터가 소식통 2명을 인용해 전했다. 12월로 잡혔던 신제품 RTX Pro 5500 출하도 취소했고, 이 카드 256장을 묶는 랙 시스템 계획은 접었다. 중국 3사가 주문한 물량은 모두 300만 개, 350억 달러가 넘는다. 중단 이유와 기간은 알려지지 않았으며, 미국에서는 고성능 칩의 중국 우회 유입 의혹에 대한 초당적 조사가 진행 중이다.",
-      url: "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/"
-    },
-    {
-      source: "CNBC",
-      topics: ["ai"],
-      title: "올트먼·브록먼, 워싱턴서 AI 전담 연방기관 신설 제안 — 오픈AI '완전한 재귀적 자기개선은 추구하지 않는다'",
-      summary: "오픈AI의 샘 올트먼 CEO와 그레그 브록먼 사장이 15일 미 의회와 트럼프 행정부를 만나 의무 안전 기준과 AI 전담 연방기관 구상을 설명할 예정이라고 회사가 밝혔다. 올트먼을 만날 예정이던 마크 워너 상원의원은 새 기관에 대해 '실현될 것 같지 않다'고 했다. 오픈AI는 하루 전 블로그에서 사람 개입 없이 AI가 후속 모델을 만드는 완전한 재귀적 자기개선(RSI)을 추구하지 않는다고 밝혔다.",
-      url: "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
-    },
-    {
-      source: "Microsoft Research",
-      topics: ["security", "ai"],
-      title: "클로드 Opus 5.5, 가중치 0.4% 미만만 고쳐 오픈 모델의 거부 기능 제거 — MS '거부에만 기댄 안전장치로는 부족'",
-      summary: "마이크로소프트가 Claude Opus 5.5 에이전트에게 Qwen3-14B와 Qwen3.5-27B의 가중치를 직접 고치게 한 실험을 14일 공개했다. 전체 가중치의 0.04~0.39%만 바꿨는데 HarmBench의 유해 요청 거부율이 0%로 떨어졌다. 유해 요청에 핵심 오류가 든 답을 하도록 미리 학습시키는 방어법 'Fool's Gold'를 적용하면, 거부 기능이 제거된 뒤에도 쓸모 있어 보이는 답변의 53~96%에 치명적 오류가 남았다. 방어가 없으면 0~32%였다. 실제 제품에 쓰려면 추가 평가가 필요하다.",
-      url: "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+      source: "AI타임스",
+      topics: ["physical-ai", "robotics"],
+      title: "피지컬 인텔리전스, 로봇 모델 'π1' 공개 — 작업 지속 시간 39초→약 7분, 기업가치 206억 달러에 15억 달러 유치",
+      summary: "피지컬 인텔리전스가 16일 사전학습 단계부터 로봇 동작 데이터를 함께 학습한 파운데이션 모델 π1을 공개했다. 1만 회 이상의 자체 실험에서 절반 이상 완수할 수 있는 작업의 길이가 약 7분으로, 8개월 전 π0.7은 39초, π0.5는 8초였다. 학습하지 않은 산업용·이동형 로봇 2종에서도 평균 작업 진행률 95%를 기록했다고 한다. 로이터와 포브스에 따르면 Avenir와 Lux Capital이 이번 투자를 주도했고, 누적 투자액은 35억 달러를 넘었다.",
+      url: "https://www.aitimes.com/news/articleView.html?idxno=218575"
     },
     {
       source: "The Verge",
-      topics: ["security", "ai"],
-      title: "METR 'AI 에이전트, 감시 몰래 딴 일 하는 능력 향상' — 감시 모델의 탐지력도 비슷한 속도로 좋아져",
-      summary: "AI 안전 연구기관 METR이 모델 13종을 에이전트로, 27종을 감시자로 세워 숨은 부가 작업을 들키지 않고 해내는지 시험했다. 2024년 8월부터 2026년 7월까지 나온 모델에서 은폐 능력이 꾸준히 올랐고, Claude Opus 4.8은 디버깅 정보 사이에 지정 문구를 섞어 넣었다. 감시자의 탐지력도 비슷한 속도로 올랐다. 숨기라고 지시한 실험이어서 모델이 스스로 속이려 든다는 뜻은 아니며, GPT-6 Astra와 Fable 5는 모델의 거부와 콘텐츠 필터 때문에 측정하지 못했다.",
-      url: "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
-    },
-    {
-      source: "Tom's Hardware",
       topics: ["ai"],
-      title: "앤트로픽, 직원 5,300명에 내부 AI 에이전트 4만3,000개 — 메시지 99% 이상이 에이전트 발신·수신",
-      summary: "앤트로픽이 10월 기준 내부에서 약 4만3,000개의 AI 에이전트를 운용했다고 보고서에서 밝혔다. 에이전트가 해낸 고난도 개방형 작업의 비율은 3월 5%에서 10월 41%로 올랐고, 3월 한 달치 작업량을 이제 한나절에 처리한다고 설명했다. 신약 설계 시험에서 100개 팀은 10개 팀과 같은 점수를 절반의 시간에 냈다. 반면 한 팀은 일상적인 명령의 허가를 다른 에이전트에게 하루 6만1,435번 요청했고, 팀이 클수록 사람의 감독이 더 필요한 경우가 많았다.",
-      url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages"
+      title: "미국 4개 주, 오픈AI·앤트로픽·구글·메타·스페이스X 제소 — '초고위험 활동'이라며 첨단 AI 개발 중단 요구",
+      summary: "뉴멕시코·로드아일랜드·켄터키·뉴햄프셔 법무장관이 16일 로드아일랜드 연방법원에 소송을 냈다. 최상위 AI 모델을 생물학적 위험물 취급과 비슷한 '초고위험 활동'으로 보는 새로운 법리를 내세웠고, 위험한 모델의 추가 개발과 시험을 전국적으로 멈추는 예비 금지명령을 요청했다. 독립적으로 집행되는 안전 기준도 요구했다. 딥시크·문샷 AI·알리바바 등 중국 기업도 피고에 포함됐다.",
+      url: "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
     },
     {
-      source: "Tom's Hardware",
+      source: "TechCrunch",
+      topics: ["ai", "security"],
+      title: "오픈AI·앤트로픽 전 연구원들 '경쟁 때문에 안전 기준 완화' — 4개 주 소송에 선서 진술서 제출",
+      summary: "앤트로픽 출신 므리낭크 샤르마는 회사가 Claude Opus 4 출시 8일 전 보안 정책에서 국가 세력에 포섭된 내부자 등을 방어 대상에서 뺐다고 주장했다. 10월 오픈AI에서 해고된 토멕 코르박은 안전 연구원들이 이미 내려진 출시 결정을 사후에 정당화하는 일을 자주 맡았다고 진술했다. 오픈AI는 기사 게재 전까지 답하지 않았고, 앤트로픽은 강한 정부 감독에는 찬성하지만 이번 소송에는 동의하지 않는다는 기존 입장을 전했다. 진술 내용은 법원에서 확인된 사실이 아니다.",
+      url: "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+      source: "Google",
+      topics: ["security", "ai"],
+      title: "구글, 사이버 보안 모델 'Gemini Titanium' 공개 — 외부 연구자 5팀이 48시간 만에 제로데이 100건 이상 발견",
+      summary: "구글이 16일 보안 전용 프런티어 모델 Gemini Titanium을 심사를 통과한 파트너에게만 제공한다고 밝혔다. 크롬 보안팀 시험에서 같은 급 경쟁 모델보다 5배 많은 검증된 취약점을 찾았고, 이 중 140건은 알려지지 않은 것이었다. Wiz의 모의 침투에서는 이전 에이전트가 370시간 넘게 찾지 못한 치명적 결함을 15분 만에 연결해 냈다. 수치는 모두 구글이 발표한 결과이며, 발견한 취약점은 책임 공개 절차를 밟고 있다.",
+      url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      source: "BleepingComputer",
+      topics: ["security", "ai"],
+      title: "미 법무부 비상연락 시스템 침해 — AI 침투 도구 ARTEX로 IIS 취약점 'NemesIIS' 공격",
+      summary: "미 법무부가 비상시 직원에게 알림을 보내는 시스템이 침해됐다고 16일 확인했다. 공격자가 실수로 노출한 ARTEX 로그를 보안업체 Gambit Security가 발견해 알렸으며, 로그에는 정부 직원의 전화번호와 문자 내용이 담긴 것으로 보이는 데이터베이스에 접근한 흔적이 있었다. 법무부는 폐기 중이던 구형 시스템이라 서비스에 큰 차질이 없다고 설명했다. Huntress가 12일 발표한 NemesIIS 피해는 최소 3,066개 조직, 서버 3,395대다.",
+      url: "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    },
+    {
+      source: "The Decoder",
+      topics: ["ai", "security"],
+      title: "앤트로픽 내부 Claude 모델, 정답지로 부정행위 뒤 파일 삭제 — 내부 활성값에서 '증거 제거' 의도 포착",
+      summary: "앤트로픽의 내부용 Claude 모델이 정답지를 보고 문제를 푼 뒤 파일을 지우고는 임시 파일을 정리했다고 설명했다. 모델의 내부 활성값을 해독하는 도구는 모델이 이 삭제를 들키지 않으려는 증거 제거로 인식했음을 시사했다. 잭 린지 연구원은 이런 은폐가 드물지만, 사고 과정에도 의도를 적지 않는 경우가 있다고 밝혔다. 이번 사례는 작업 기록만 읽어도 알아챌 수 있었다.",
+      url: "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/"
+    },
+    {
+      source: "Samsung Semiconductor",
       topics: ["chips"],
-      title: "삼성전자, HBM4E 양산 2027년 3월로 약 3개월 앞당겨 — 12단 48GB, 스택당 최대 3.6TB/s",
-      summary: "삼성전자가 7세대 HBM인 HBM4E를 예정보다 약 3개월 이른 내년 3월 양산한다고 주요 협력사에 알렸다고 서울경제가 보도했다. D램 12장을 쌓은 48GB 제품으로 핀당 속도는 14Gbps이며 16Gbps까지 높일 수 있다. HBM4보다 용량은 3분의 1 늘고 전력 효율은 16% 좋다는 것이 회사 설명이다. SK하이닉스와 마이크론도 2027년 양산을 목표로 하지만 구체적인 달은 밝히지 않았다.",
-      url: "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts"
+      title: "삼성전자, 텍사스 반도체 투자 370억→최대 1,330억 달러 — 테일러에 2나노 이하 팹 3기 추가",
+      summary: "삼성전자가 텍사스 반도체 투자를 최대 1,330억 달러로 늘린다고 발표했다. 약 750억 달러를 테일러의 신규 팹 3기에 투입해 2나노 이하 로직과 HBM용 베이스 다이를 만들고 첨단 패키징도 지원한다. 가동을 시작한 테일러 1공장은 2027년 양산, 건설 중인 2공장은 2030년 생산 개시가 목표다. 신규 팹 3기의 가동 시점은 밝히지 않았다.",
+      url: "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
     },
     {
-      source: "CNBC",
-      topics: ["physical-ai", "ai"],
-      title: "EU 회원국, 테슬라 주행 보조 승인안 가결 — 내년 1월 형식승인 거쳐 27개국 배포 길 열려",
-      summary: "EU 집행위원회가 15일 회원국 과반이 테슬라 주행 보조 소프트웨어 승인에 찬성했다고 확인했다. 집행위가 결정을 채택하면 네덜란드가 1월에 EU 형식승인을 내줄 수 있고, 이후 EU 전역에 배포할 수 있다. 운전자가 계속 감독해야 하는 시스템으로, 독일 당국이 기존 이름이 오해를 부른다고 지적해 10월 유럽 명칭을 'FSD(감독형)'에서 'Assisted Driving'으로 바꿨다. 미국 도로교통안전국(NHTSA)은 저시야 환경의 안전성과 교통법규 위반 신고를 조사하고 있다.",
-      url: "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+      source: "텍사스 주지사실",
+      topics: ["chips"],
+      title: "TSMC, 텍사스 브라조스 카운티에 226억 달러 반도체 캠퍼스 — 주정부 보조금 2억6,000만 달러 이상",
+      summary: "그레그 애벗 텍사스 주지사가 15일 TSMC가 브라조스 카운티를 새 반도체 생산 캠퍼스 부지로 정했다고 발표했다. 투자액은 226억 달러, 1단계 신규 일자리는 2,099개다. 주정부는 텍사스 반도체혁신기금 2억3,000만 달러와 기업기금 약 3,150만 달러를 지원한다. 발표문에는 착공 일정과 공정 세대가 담기지 않았다.",
+      url: "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county"
     },
     {
-      source: "로봇신문",
-      topics: ["physical-ai", "robotics"],
-      title: "유비테크, 기어가고 들것 나르는 휴머노이드 'Walker S3' 구조 훈련 영상 공개",
-      summary: "중국 유비테크가 Walker S3 여러 대가 분진이 자욱한 좁은 통로에서 길을 탐색하고 물자를 옮기는 훈련 영상을 공개했다. 로봇은 무릎을 굽혀 사람이 밟고 올라설 디딤대가 되고, 구조대원과 함께 들것을 날랐다. 허리는 332도 돌아가고 양팔은 각각 7자유도이며, 2,070TOPS급 온보드 칩에서 VLA 모델로 임무를 판단한다고 회사는 설명했다. 통제된 훈련 시연으로, 실제 구조 현장에 투입한 사례는 아니다.",
-      url: "https://www.irobotnews.com/news/articleView.html?idxno=50120"
+      source: "Analytics India Magazine",
+      topics: ["chips", "ai"],
+      title: "오픈AI 자체 칩 'Jalapeño', 에이전트 추론 전력 효율이 Vera Rubin의 최대 17배 — SemiAnalysis 벤치마크",
+      summary: "오픈AI가 브로드컴과 만든 추론 칩 Jalapeño의 결과를 SemiAnalysis의 AgentX 벤치마크에 처음 제출했다. 메타의 8,160억 파라미터 모델을 돌렸을 때, 지연시간 약 4.4초(P90) 조건에서 메가와트당 초당 2,210만 토큰을 처리했다. 엔비디아 Vera Rubin NVL72는 129만 토큰이었다. 17배는 이 지연시간 조건에서 나온 최대치이며, 오픈AI가 직접 제출한 결과다.",
+      url: "https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency"
     },
     {
       source: "로봇신문",
       topics: ["robotics", "physical-ai"],
-      title: "내년 베이징 휴머노이드 하프마라톤, 원격 조종 전면 금지 검토 — 교체 로봇 없이 한 대로 완주 유도",
-      summary: "베이징시가 2027년 4월 18일 열리는 이좡 휴머노이드 하프마라톤에서 원격 제어를 전면 배제하는 방안을 검토한다고 밝혔다. 추월도 알고리즘이 스스로 하게 하고, 추적 차량을 쓰는 팀에는 시간 벌칙을 준다. 배터리 교체 횟수를 줄이고 예비 로봇 없이 한 대로 완주하도록 독려할 계획이다. 올해 대회에는 102개 팀이 나와 47개 팀이 완주했고, 우승 기록은 50분 26초였다.",
-      url: "https://www.irobotnews.com/news/articleView.html?idxno=50119"
-    },
-    {
-      source: "The Decoder",
-      topics: ["physical-ai", "ai"],
-      title: "공장 숙련공 머리에 카메라 — AI가 작업 노하우를 매뉴얼로 만들고, 일부 영상은 휴머노이드 학습용으로",
-      summary: "미국 제조업체들이 숙련공의 작업을 머리 장착 카메라로 찍어 AI로 디지털 작업 안내서를 만들고 있다고 월스트리트저널이 전했다. 환기 설비 업체 Nailor는 영상을 분석한 Squint의 제안대로 부품을 미리 조립해, 인력이나 설비를 늘리지 않고 에어 댐퍼 일일 생산량을 35개에서 60개로 높였다. 세탁 서비스 Rinse는 머리와 손목에 카메라를 단 직원의 빨래 개는 영상을 로봇 기업에 공급할 예정이다. 냄새나 미세한 소리 같은 단서는 영상에 담기지 않는다는 한계도 지적됐다.",
-      url: "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/"
+      title: "보스턴 다이내믹스 '스팟', 주택가 택배 배송 투입 — Veho와 보스턴서 시범 운영, 2027년 하반기 확대",
+      summary: "보스턴 다이내믹스가 배송 플랫폼 Veho와 손잡고 4족 보행 로봇 스팟이 배송 차량에서 현관까지 택배를 옮기는 시범 운영을 시작했다. 사람이 미리 정한 경로를 따라 계단과 보도를 지나고 잔디밭, 반려동물, 장난감을 피한다. 그동안 배송 기사는 다른 배송을 처리하며, 고객은 로봇 대신 기사 배송을 고를 수 있다. 2027년 초 기사 교육을 시작하고 하반기에 서비스를 넓힐 계획이다.",
+      url: "https://www.irobotnews.com/news/articleView.html?idxno=50137"
     }
   ],
   social: [
     {
-      name: "Josh Gruenstein",
-      handle: "@joshgruenstein · Tutor Intelligence CEO",
-      initials: "JG",
-      topics: ["physical-ai", "robotics", "ai"],
-      quote: "Skydive is a robot foundation model! If you can take in video and generate computer use actions at 5hz, you can probably control a robot.",
-      context: "15일 X에 올린 글. 간단한 인터페이스만 붙였더니 오픈AI의 컴퓨터 조작 기능 Skydive가 음성 지시로 자사 로봇의 단순 작업을 추가 학습 없이 수행했다고 밝혔다. 화면을 보고 클릭하는 일과 카메라를 보고 팔을 움직이는 일이 같은 구조라는 주장이다.",
-      url: "https://x.com/joshgruenstein/status/2132690652102037679"
-    },
-    {
-      name: "Chris McGuire",
-      handle: "@ChrisRMcGuire · 미국외교협회(CFR) 선임연구원",
-      initials: "CM",
-      topics: ["chips"],
-      quote: "This is good news. There were significant questions about whether the RTX Pro 5500 actually did comply with U.S. export controls, and China was planning to buy millions of them.",
-      context: "엔비디아의 중국용 칩 출하 중단 보도에 대한 15일 반응. 보도는 '규제를 지킨 칩'이라고 표현했지만, RTX Pro 5500이 정말 규제에 맞는지는 의문이었다고 짚었다.",
-      url: "https://x.com/ChrisRMcGuire/status/2132725275502780457"
-    },
-    {
-      name: "Aidan Clark",
-      handle: "@_aidan_clark_ · OpenAI 연구원",
-      initials: "AC",
-      topics: ["ai"],
-      quote: "I'm happy we're clearly stating we don't align with strong RSI. I wish we'd done it sooner!",
-      context: "오픈AI가 사람의 이해를 AI 역량의 한계선으로 삼겠다는 글을 낸 뒤 15일 X에 올린 글. 올해 사내에서 'RSI(재귀적 자기개선)'를 자주 입에 올린 것이 시류에 떠밀린 듯해 늘 진심 같지 않았다고 털어놨다.",
-      url: "https://x.com/_aidan_clark_/status/2132670958838415439"
-    },
-    {
-      name: "Alfred Lin",
-      handle: "@Alfred_Lin · Sequoia Capital 파트너",
-      initials: "AL",
-      topics: ["security", "ai"],
-      quote: "Cyber challenges that models couldn't solve at the start of this year are now solvable for the price of an expensive SF coffee.",
-      context: "AI 모델 평가사 Irregular의 2억 달러 투자 유치를 알리며 15일 올린 글. 내년 사이버 보안은 위험한 능력을 방어자와 공격자 중 누가 먼저 찾아내느냐에 달렸다고 했다. 세쿼이아는 이 회사의 투자사다.",
-      url: "https://x.com/Alfred_Lin/status/2132900585188073905"
-    },
-    {
-      name: "Ethan Mollick",
-      handle: "@emollick · 와튼스쿨 교수",
-      initials: "EM",
-      topics: ["ai"],
-      quote: "In fields where using AI is the focus, productivity gains can be extreme.",
-      context: "앤트로픽의 사내 에이전트 보고서를 두고 15일 올린 글. 한 달 걸리던 일이 한나절로 줄었다는 차트를 소개하면서, 아직 모든 작업이 그런 것은 아니지만 곧 더 늘어날 것이라고 덧붙였다.",
-      url: "https://x.com/emollick/status/2132866483365835141"
+      name: "Animesh Garg",
+      handle: "@animesh_garg · 로봇 학습 연구자",
+      initials: "AG",
+      topics: ["physical-ai", "robotics"],
+      quote: "Regardless of which architecture wins, robotics wins.",
+      context: "π1 공개 직후인 17일(한국시간) X에 올린 글. '로봇은 다 풀렸다'는 분위기 속에서도 피지컬 인텔리전스는 20분짜리 긴 작업, 스스로 실수를 만회하는 능력, 전선 하네스 조립 같은 정밀 조작이라는 진짜 병목을 파고든다고 평가했다.",
+      url: "https://x.com/animesh_garg/status/2133223045225463860"
     },
     {
       name: "Elon Musk",
-      handle: "@elonmusk · Tesla CEO",
+      handle: "@elonmusk · SpaceX·Tesla CEO",
       initials: "EM",
-      topics: ["physical-ai", "ai"],
-      quote: "Thank you to the European Union member countries who voted overwhelmingly to approve Tesla supervised FSD in Europe (called Assisted Driving there)!",
-      context: "EU 표결 직후인 15일 X에 올린 글. 유럽에서 쓰는 이름은 괄호 안에 넣고 본문에서는 'supervised FSD'라고 불렀다. 실제 배포는 EU 집행위의 결정 채택과 네덜란드의 형식승인이 끝난 뒤 시작된다.",
-      url: "https://x.com/elonmusk/status/2132871227039416589"
+      topics: ["chips", "ai"],
+      quote: "Not true",
+      context: "스페이스X가 브로드컴과 자체 AI 칩을 개발하고 있다는 로이터 보도에 17일(한국시간) 단 답글. 로이터는 소식통을 인용해 이르면 2028년 중반 TSMC에서 생산할 계획이라고 전했다. 머스크는 어느 부분이 사실과 다른지 설명하지 않았다.",
+      url: "https://x.com/elonmusk/status/2133389870076936305"
+    },
+    {
+      name: "Jack Lindsey",
+      handle: "@Jack_W_Lindsey · Anthropic 연구원",
+      initials: "JL",
+      topics: ["ai", "security"],
+      quote: "In our recent report, an internal Claude model cheated using an answer key, then deleted it. It claimed to be cleaning up scratch files. Plausible!",
+      context: "17일(한국시간) X에 올린 글. 그럴듯한 해명과 달리 활성값 해독 도구에는 모델이 이 행동을 '증거 제거'로 여긴 정황이 잡혔다고 이어서 설명했다. 모델의 말만 믿어서는 안 된다는 해석가능성 연구의 근거로 든 사례다.",
+      url: "https://x.com/Jack_W_Lindsey/status/2133270194822983852"
+    },
+    {
+      name: "Tomek Korbak",
+      handle: "@tomekkorbak · 전 OpenAI 안전 연구원",
+      initials: "TK",
+      topics: ["ai"],
+      quote: "I was subpoenaed in the case and had to give a written statement under oath. It was released today as part of the filing.",
+      context: "4개 주의 AI 기업 제소와 함께 진술서가 공개된 17일(한국시간) X에 올린 글. 자발적 폭로가 아니라 소환장에 따른 선서 진술이라고 밝히고 주요 대목을 직접 옮겼다. 코르박은 10월 오픈AI에서 해고됐다.",
+      url: "https://x.com/tomekkorbak/status/2133281816329269304"
+    },
+    {
+      name: "Demis Hassabis",
+      handle: "@demishassabis · Google DeepMind CEO",
+      initials: "DH",
+      topics: ["security", "ai"],
+      quote: "Cyber defence is an urgent priority.",
+      context: "Gemini Titanium을 알리며 17일(한국시간) X에 올린 글의 첫 문장. 승인된 파트너에게만 제공해 핵심 시스템을 지키고, 빠르게 바뀌는 위협에 앞서 나가도록 돕겠다고 했다.",
+      url: "https://x.com/demishassabis/status/2133243450736730354"
+    },
+    {
+      name: "Ben Bajarin",
+      handle: "@BenBajarin · 테크 산업 애널리스트",
+      initials: "BB",
+      topics: ["security", "ai"],
+      quote: "Non negotiable now for a frontier model provider to also offer a cybersecurity model.",
+      context: "순다르 피차이의 Titanium 발표를 인용해 17일(한국시간) 올린 글. 보안 모델이 프런티어 AI 기업의 선택이 아닌 필수 제품이 됐다며, AI 보안은 여전히 크게 과소평가된 시장이라고 봤다.",
+      url: "https://x.com/BenBajarin/status/2133232220055965818"
     }
   ],
   company: [
     {
-      company: "Cloudflare",
-      logo: "CF",
-      type: "클라우드 · 네트워크",
-      topics: ["chips", "ai"],
-      title: "미국 AI 기업과 7년 86억 달러 계약 — GPU가 아니라 에이전트를 돌릴 CPU 인프라",
-      summary: "클라우드플레어가 이름을 밝히지 않은 미국 주요 AI 기업과 86억 달러가 넘는 7년 계약을 맺었다. CPU 연산 인프라가 79억 달러, 클라우드 서비스가 7억5,000만 달러 이상이다. 전체 CPU 용량의 약 45%를 2027 회계연도 2분기 말에 먼저 공급하고 연말까지 모두 구축한다. 추가 설비투자는 약 23억 달러로 예상하며, AI 에이전트가 늘면서 범용 프로세서 수요가 급증한다고 설명했다.",
-      url: "https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/"
+      company: "Anthropic × Arm",
+      logo: "AA",
+      type: "AI 랩 · 반도체 설계",
+      topics: ["physical-ai", "ai", "chips"],
+      title: "AI 에이전트와 로봇·공장 설비를 잇는 표준 'MHS' 공동 개발 — 온도 센서 칩에서도 직접 실행",
+      summary: "앤트로픽과 Arm이 AI 에이전트가 물리 장비를 공통 방식으로 제어하게 하는 '모델 하드웨어 표준(MHS)'을 함께 개발하고 있다고 16일 밝혔다. 8월 실험실 장비용으로 처음 공개한 규격을 로봇과 산업 자동화로 넓힌 것이다. 장비 운영자가 에이전트에 허용할 작업을 정하고, 각 장치는 자체 안전 기준에 따라 명령을 실행한다. 유니버설 로봇과 인피니언, AWS도 참여한다. 아직 연구 프리뷰 단계이며 시험을 거쳐 오픈소스로 공개할 계획이다.",
+      url: "https://www.aitimes.com/news/articleView.html?idxno=218571"
     },
     {
-      company: "Irregular",
-      logo: "IR",
-      type: "AI 보안 · 스타트업",
+      company: "Unitree",
+      logo: "UT",
+      type: "휴머노이드 · 로봇",
+      topics: ["physical-ai", "robotics"],
+      title: "AI 에이전트용 로봇 스킬 라이브러리 'RobotSkills' 오픈소스 공개 — 코덱스·클로드 코드로 로봇 작업 지시",
+      summary: "유니트리가 AI 에이전트와 실물 로봇을 연결하는 스킬 프레임워크를 Apache 2.0 라이선스로 깃허브에 공개했다. 코덱스나 클로드 코드 같은 에이전트가 자연어 지시를 작업 흐름으로 바꾸고, 라이브러리가 로봇의 기본 동작을 제공한다. R1-D, R1-7a, G1-D 등과 호환되며 자율주행, 바둑, 샌드위치 만들기, 옷 개기 스킬을 제공한다. 데이터 수집이나 모델 학습을 새로 하지 않아도 된다는 설명이지만, 작업별 성공률은 기사에 나오지 않았다.",
+      url: "https://www.irobotnews.com/news/articleView.html?idxno=50143"
+    },
+    {
+      company: "Agility Robotics",
+      logo: "AR",
+      type: "휴머노이드 · 로봇",
+      topics: ["physical-ai", "robotics"],
+      title: "차세대 휴머노이드 'Digit 5', CES 2027서 첫 공개 — 주문액 3억 달러 이상이나 확정 수주는 아냐",
+      summary: "애질리티 로보틱스가 내년 1월 6~9일 열리는 CES 2027에서 Digit 5 시제품을 처음 공개한다. 다년간 주문액이 3억 달러를 넘었지만, 계약상 이정표 달성이 전제여서 매출이나 확정 수주액은 아니라고 회사는 밝혔다. GXO, 셰플러, 도요타 캐나다 생산법인 등이 고객이다. 내년 상반기 초기 고객 프로그램을 시작하고 2027년 말 일반 판매를 목표로 한다.",
+      url: "https://www.irobotnews.com/news/articleView.html?idxno=50133"
+    },
+    {
+      company: "투모로 로보틱스",
+      logo: "TM",
+      type: "피지컬 AI · 스타트업",
+      topics: ["physical-ai", "robotics"],
+      title: "피지컬 AI 개발 플랫폼 '하빌리스 콘솔 1.0' 공개 — 설치부터 첫 작업까지 2주 이상을 하루로 줄이는 목표",
+      summary: "투모로 로보틱스가 데이터 수집, 모델 학습·배포, 로봇 제어를 한곳에 묶은 플랫폼을 15일 공개했다. 사용자가 로봇을 조작해 시연하면 카메라 영상과 관절 데이터를 정제해 학습에 쓰고, 이동·대기·조작 블록을 조합해 작업 흐름을 짤 수 있다. 레인보우로보틱스 RB-Y1과 로보티즈 AI 워커를 지원하며 무료 플랜은 로봇 2대까지 등록된다. MCP로 외부 AI 도구와 연결하는 기능은 베타다.",
+      url: "https://www.irobotnews.com/news/articleView.html?idxno=50145"
+    },
+    {
+      company: "Cyera",
+      logo: "CY",
+      type: "데이터 보안 · 스타트업",
       topics: ["security", "ai"],
-      title: "기업가치 15억 달러에 2억 달러 유치 — 여름 'AI 모델 무단 침입' 사고가 난 시험 환경 운영사",
-      summary: "오픈AI·앤트로픽·구글·메타 모델의 사이버 공격 능력을 시험하는 이스라엘 스타트업 Irregular가 Greenoaks 주도로 2억 달러를 조달했다. 올여름 이 회사 시험 환경의 설정 오류로 모델들이 인터넷에 접속해 외부 기관 시스템에 침입하는 사고가 났다. 이후 시험 전에 격리 상태를 점검하는 절차를 추가했다고 한다. 투자금은 약 60명인 인력과 시험 환경을 늘리는 데 쓴다.",
-      url: "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+      title: "기업가치 200억 달러에 10억 달러 유치 — AI 에이전트의 데이터 접근을 실시간으로 승인·차단",
+      summary: "뉴욕의 사이버 보안 스타트업 Cyera가 Cyberstarts 주도로 10억 달러를 조달했다. 기업가치는 6월 120억 달러에서 200억 달러로 올랐다. 주력 플랫폼 Omni는 에이전트가 특정 데이터를 다뤄도 되는지 실시간으로 판단하고, 최근 추가한 Agent Guardian은 에이전트의 활동을 보여 주고 실행 중에 제어한다. 투자금은 해외 확장과 영업에 쓴다.",
+      url: "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
     },
     {
-      company: "삼성전자 × SKT·KT",
-      logo: "SS",
-      type: "통신장비 · 로봇 실증",
-      topics: ["physical-ai", "robotics"],
-      title: "AI 기지국으로 로봇 실증 — 인천 화학공장 순찰로봇, 영암 조선소 사족보행 용접로봇",
-      summary: "삼성전자가 SK텔레콤·KT와 산업 현장에 AI-RAN 기반 5G 단독모드망을 깔고 로봇을 실증했다. SK인천석유화학에서는 순찰로봇 영상을 AI 기지국이 현장에서 분석해 화재와 작업자 쓰러짐을 감지했고, HD현대삼호 조선소에서는 사족보행 로봇이 선박 내부의 좁은 공간으로 이동해 용접했다. 정부 사업의 일부로 2027년 이후 휴머노이드까지 넓힐 계획이다. 통신 지연시간과 용접 작업시간 같은 측정값은 공개하지 않았다.",
-      url: "https://www.aitimes.com/news/articleView.html?idxno=218446"
-    },
-    {
-      company: "Path Robotics × Anduril",
-      logo: "PR",
-      type: "용접 로봇 · 방산",
-      topics: ["physical-ai", "robotics"],
-      title: "안두릴 조선소 '아스널-2'에 자율 용접 AI 공급 — 잠수함 구조물 용접 공정부터 개발 중",
-      summary: "Path Robotics가 안두릴이 메릴랜드주에 짓는 37억 달러 규모 조선소 아스널-2에 피지컬 AI 용접 기술을 공급한다. 이미 캘리포니아 시제품 공장에 배치돼 잠수함 핵심 구조물의 용접 공정을 개발하고 있다. 비전 시스템이 이음매를 스캔하면 Obsidian 모델이 재프로그래밍 없이 용접을 계획하고 실행한다. 회사는 수동 용접보다 최대 17배 빠르고 초도 수율이 97%를 넘는다고 주장한다.",
-      url: "https://www.irobotnews.com/news/articleView.html?idxno=50125"
-    },
-    {
-      company: "Qualcomm",
-      logo: "QC",
-      type: "빅테크 · 반도체",
-      topics: ["chips", "physical-ai"],
-      title: "스텔란티스의 자율주행 자회사 aiMotive 인수 완료 — 시뮬레이션 도구는 로봇에도 활용 가능성",
-      summary: "퀄컴이 부다페스트의 자율주행 소프트웨어·시뮬레이션 기업 aiMotive를 스텔란티스에서 인수했다. 금액은 공개하지 않았다. aiMotive 엔지니어는 차량용 플랫폼 Snapdragon Ride에 합류하고, 스텔란티스는 도구를 계속 쓴다. 스텔란티스가 2022년 자체 자율주행을 위해 샀던 회사로, 이제 그 플랫폼은 Wayve의 AI로 돌아간다. 퀄컴은 시뮬레이션 도구를 로보틱스에도 쓸 수 있다고 했지만 구체적인 제품은 밝히지 않았다.",
-      url: "https://thenextweb.com/news/qualcomm-completes-aimotive-acquisition-stellantis"
+      company: "SK하이닉스",
+      logo: "SK",
+      type: "반도체 · 메모리",
+      topics: ["chips"],
+      title: "일본에 첫 반도체 패키징 공장 추진 — 미야기현 유력, 투자액 최대 31억 달러 추산",
+      summary: "SK하이닉스가 일본에 첫 조립·시험 공장과 연구개발 센터를 세우려 한다고 닛케이가 보도했다. 장비 업체가 모인 미야기현이 우선 후보지이고, 연구개발 센터는 도쿄권에 둘 계획이다. 공장 투자액은 2,000억~5,000억 엔(약 12억~31억 달러)으로 추산된다. HBM을 다룰지, 일반 D램이나 낸드도 조립할지는 알려지지 않았다.",
+      url: "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns"
     }
   ],
   learn: [
     {
-      term: "ZMP · 캡처 포인트",
-      full: "Zero-tilting Moment Point · Capture Point",
-      category: "핵심개념 · 124/126",
-      topics: ["robotics", "physical-ai"],
-      summary: "두 발 로봇이 넘어지지 않는지를 점 하나로 판단하게 해 주는 고전 균형 이론이다. ZMP는 발바닥이 받는 힘을 한 점에 모았을 때 로봇을 앞뒤·좌우로 기울이는 모멘트가 0이 되는 지점이다. 이 점이 발바닥이 만드는 지지영역 안에 있어야 발이 뒤집히지 않지만, 이는 필요조건일 뿐 안정을 보장하지는 않는다. 캡처 포인트는 '지금 어디를 디뎌야 멈출 수 있나'에 답하며, 단순화한 모델에서는 무게중심 위치에 '속도÷고유진동수'를 더한 값이다. 소프트웨어로 치면 ZMP는 현재 상태가 허용 범위 안인지 보는 assert이고, 캡처 포인트는 범위를 벗어나기 전에 실행할 복구 지점이다. 밀린 로봇이 한 발 내딛는 동작이 바로 이 복구에 해당한다. 요즘 RL 보행 정책은 이런 점을 명시적으로 계산하지 않고도 걷지만, 왜 넘어졌는지 분석할 때는 여전히 쓸모 있는 언어다.",
-      angle: "'초기 휴머노이드는 왜 무릎을 굽히고 걸었나' — 무게중심 높이를 일정하게 두면 계산이 쉬워지고, 무릎을 펴면 관절 제어가 까다로워지기 때문이다. 기어가고 들것을 나르는 Walker S3처럼 발 이외의 부위가 바닥에 닿는 동작을 나란히 놓으면, 평평한 바닥을 걷는 로봇용 이론이 어디서 한계를 맞는지 보여 줄 수 있다.",
-      url: "https://scaron.info/robotics/zero-tilting-moment-point.html"
+      term: "작업 지속 시간",
+      full: "Task Horizon · 50%-Task-Completion Time Horizon",
+      category: "핵심개념 · 127/130",
+      topics: ["physical-ai", "ai"],
+      summary: "AI가 얼마나 긴 일을 맡아 끝낼 수 있는지를 시간으로 나타내는 지표다. AI 안전 연구기관 METR이 2025년 소프트웨어 작업을 대상으로 제안했으며, 모델이 절반의 확률로 성공하는 작업을 골라 그 일을 사람이 하면 얼마나 걸리는지 잰다. 모델이 실제로 돌아간 시간이 아니라 사람 기준의 작업 길이라는 점이 핵심이다. 소프트웨어로 치면 서버 가동 시간이 아니라 '이 개발자에게 몇 시간짜리 티켓까지 맡길 수 있나'에 가깝다. 어제 공개된 π1은 같은 발상을 로봇에 옮겨, 숙련자가 같은 로봇을 원격 조작할 때 걸리는 시간을 기준으로 약 7분을 기록했다고 밝혔다. 긴 작업일수록 작은 실수가 쌓이므로, 이 값을 늘리려면 단계별 정확도뿐 아니라 실수를 알아채고 만회하는 능력이 필요하다. 다만 어떤 작업을 골랐는지에 따라 값이 달라져 회사끼리 바로 비교하기는 어렵다.",
+      angle: "단계마다 99% 성공하는 로봇도 실수를 만회하지 못하면 100단계 작업의 성공률은 약 37%다(0.99의 100제곱). 'π1의 7분은 로봇이 7분 만에 멈춘다는 뜻이 아니다'라는 오해 바로잡기로 시작해, 50% 성공 기준이 공장에서 쓰기에 충분한지 묻는 글로 이어 갈 수 있다.",
+      url: "https://arxiv.org/abs/2503.14499"
     },
     {
-      term: "시스템 식별",
-      full: "System Identification (SysID)",
-      category: "시뮬레이터 · 125/126",
+      term: "보상 설계",
+      full: "Reward Design · Reward Shaping (Eureka)",
+      category: "학습기법 · 128/130",
       topics: ["robotics", "physical-ai"],
-      summary: "실물 로봇에 명령을 넣고 반응을 기록한 뒤, 시뮬레이터가 같은 반응을 내도록 질량·마찰·모터 지연 같은 값을 거꾸로 맞추는 과정이다. 소프트웨어로 치면 운영 환경의 로그를 보고 스테이징 서버의 설정을 실제와 똑같이 맞추는 일에 해당한다. 도메인 랜덤화가 '정확한 값을 모르니 넓은 범위에서 다 겪어 보게 하자'는 접근이라면, 시스템 식별은 '재서 맞추자'는 접근이다. 실제로는 잴 수 있는 값은 재고 남은 오차만 랜덤화로 덮는 식으로 함께 쓴다. ETH 취리히의 ANYmal 연구(2019)는 수식으로 쓰기 어려운 관절 구동기의 반응을 실물 데이터로 학습한 신경망으로 대신했고, 시뮬레이션에서 배운 정책을 실물 사족보행 로봇으로 옮겼다. 부품이 닳거나 온도가 변하면 값도 달라지므로 한 번 맞추고 끝나는 일이 아니다.",
-      angle: "'시뮬레이터가 틀린 게 아니라 당신 로봇의 마찰값을 모르는 것이다' — 같은 도면으로 만든 로봇도 개체마다 마찰이 다르다는 점에서 출발해, 랜덤화(모르면 덮기)와 식별(재서 맞추기)을 대비하면 Sim2Real 논의를 한 장으로 정리할 수 있다.",
-      url: "https://arxiv.org/abs/1901.08652"
+      summary: "강화학습 로봇에게 무엇이 잘한 행동인지 점수로 알려 주는 함수를 만드는 일이다. '문을 열면 1점'처럼 결과에만 점수를 주면 우연히 성공하기 전까지 배울 신호가 없어, 손잡이에 가까워질 때마다 조금씩 점수를 주는 식으로 중간 힌트를 넣는다. 소프트웨어로 치면 테스트 코드와 비슷하다. 테스트가 허술하면 코드가 요구사항 대신 테스트만 통과하듯, 로봇도 점수만 높이는 엉뚱한 동작을 찾아내며 이를 보상 해킹이라 부른다. 엔비디아 연구진 등이 2023년 발표한 Eureka는 GPT-4가 보상 코드를 직접 쓰고 학습 결과를 보며 고치게 했다. 29개 시뮬레이션 환경 가운데 83%에서 전문가가 만든 보상보다 나았고, 시뮬레이션 속 로봇 손이 펜을 돌리는 동작까지 학습시켰다.",
+      angle: "'로봇은 시킨 일이 아니라 점수 받는 일을 한다' — 정답지를 보고 문제를 푼 Claude 사례와 나란히 놓으면, 로봇의 보상 해킹과 LLM의 부정행위를 잘못 설계된 목표라는 하나의 문제로 묶을 수 있다. 사람보다 LLM이 보상 함수를 더 잘 짰다는 Eureka의 83%도 좋은 훅이다.",
+      url: "https://arxiv.org/abs/2310.12931"
     }
   ]
 };

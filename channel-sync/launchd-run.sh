@@ -9,6 +9,21 @@ MIRROR="$HOME/Library/ainews-sync/ai-news"
 export AINEWS_LOG="$HOME/Library/Logs/ainews-channelsync.log"
 
 echo "=== $(date '+%F %T') launchd-run start ==="
+
+# Mac이 깨어난 직후에는 Wi-Fi가 아직 안 붙어 git fetch가 바로 죽는다 — 연결될 때까지 최대 10분 기다린다
+NET_OK=0
+for TRY in {1..60}; do
+  if curl -sf -o /dev/null --max-time 5 https://github.com; then
+    NET_OK=1
+    break
+  fi
+  [ "$TRY" -eq 1 ] && echo "network not ready — waiting (max 10m)"
+  sleep 10
+done
+if [ "$NET_OK" -ne 1 ]; then
+  echo "NETWORK-FAILED: github.com unreachable after 10m"
+  exit 1
+fi
 if [ ! -d "$MIRROR/.git" ]; then
   mkdir -p "$(dirname "$MIRROR")"
   git clone https://github.com/Jzzinsil/ai-news.git "$MIRROR"

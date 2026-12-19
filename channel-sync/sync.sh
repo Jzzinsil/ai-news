@@ -7,6 +7,8 @@ set -uo pipefail
 REPO="${AINEWS_REPO:-$HOME/Documents/developments/ai-news}"
 YTDLP="$(command -v yt-dlp || echo /opt/homebrew/bin/yt-dlp)"
 CLAUDE="$(command -v claude || echo /opt/homebrew/bin/claude)"
+# Fable 주간 한도에 걸리면 아침 갱신이 통째로 빠지므로 모델을 고정한다 (바꾸려면 AINEWS_MODEL 환경변수 또는 아래 기본값)
+MODEL="${AINEWS_MODEL:-claude-opus-5-5}"
 KNOWN="$REPO/channel-sync/known_ids.txt"
 LOG="${AINEWS_LOG:-$REPO/channel-sync/sync.log}"
 CHANNELS=(
@@ -61,7 +63,7 @@ PROMPT="너는 AI Daily의 커리큘럼 관리자다. $TMP/new.txt 에 신규 �
 - 채널 싱크 로그의 '마지막 싱크' 날짜를 오늘로 갱신한다.
 LEARNING.md 외 다른 파일은 절대 수정하지 마라. 완료 후 무엇을 어떻게 처리했는지 한 줄씩 출력하라."
 
-"$CLAUDE" -p "$PROMPT" --allowedTools "Read,Edit" --max-turns 30 || {
+"$CLAUDE" -p "$PROMPT" --model "$MODEL" --allowedTools "Read,Edit" --max-turns 30 || {
   echo "claude distill FAILED — known_ids 갱신 없이 종료(다음 실행에서 재시도)"
   exit 1
 }

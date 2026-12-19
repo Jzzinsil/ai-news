@@ -5,6 +5,8 @@ set -uo pipefail
 REPO="${AINEWS_REPO:-$HOME/Documents/developments/ai-news}"
 LOG="${AINEWS_LOG:-$REPO/channel-sync/sync.log}"
 CLAUDE="$(command -v claude || echo /opt/homebrew/bin/claude)"
+# Fable 주간 한도에 걸리면 아침 갱신이 통째로 빠지므로 모델을 고정한다 (바꾸려면 AINEWS_MODEL 환경변수 또는 아래 기본값)
+MODEL="${AINEWS_MODEL:-claude-opus-5-5}"
 
 cd "$REPO" || exit 1
 exec >>"$LOG" 2>&1
@@ -30,7 +32,7 @@ index.html의 EDITION 외 영역과 LEARNING.md 외 파일은 절대 수정하�
 # 일시적 API/네트워크 오류(예: connection closed mid-response)로 한 번 죽으면 아침 갱신이 통째로 빠지므로 재시도한다
 RUN_OK=0
 for ATTEMPT in 1 2 3; do
-  if "$CLAUDE" -p "$PROMPT" --allowedTools "WebSearch,WebFetch,Read,Edit,Bash" --max-turns 100; then
+  if "$CLAUDE" -p "$PROMPT" --model "$MODEL" --allowedTools "WebSearch,WebFetch,Read,Edit,Bash" --max-turns 100; then
     RUN_OK=1
     break
   fi

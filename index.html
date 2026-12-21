@@ -347,115 +347,92 @@
    topics: physical-ai | ai | robotics | security | chips
    ========================================================= */
 const EDITION = {
-  date: "2026-12-21",
+  date: "2026-12-22",
   news: [
     {
-      source: "로봇신문",
+      source: "NVIDIA GEAR",
       topics: ["physical-ai", "robotics"],
-      title: "베이징 휴머노이드 혁신센터, 양산형 산업용 바퀴 휴머노이드 '톈이 3.0' 공개 — 팔당 11kg, 평균 무고장 1,000시간",
-      summary: "베이징 휴머노이드 로봇 혁신센터(X-Humanoid)가 19일 베이징 생태계 파트너 콘퍼런스에서 공장, 물류창고, 전력설비 점검용 바퀴형 휴머노이드 톈이 3.0을 공개했다. 팔 하나로 최대 11kg을 들고 작업 반경은 2m, 평균 무고장 시간은 약 1,000시간이라고 센터는 밝혔다. VLM·VLA와 월드모델을 계층으로 쌓아, 정형화된 산업 작업은 VLA가, 가정·상업 공간 같은 비정형 환경은 월드모델이 맡는 구조다. 슝유쥔 CEO는 대학에 연구용 로봇 1,000대와 GPU 10만 시간을 제공하는 30억 위안(약 6,000억 원) 규모의 5년 계획도 발표했다.",
-      url: "https://www.irobotnews.com/news/articleView.html?idxno=50195"
+      title: "엔비디아 GEAR, 카메라 한 대로 계단·문·물체를 다루는 단일 휴머노이드 정책 'SuperSONIC' 공개",
+      summary: "엔비디아 GEAR 연구소가 18일(현지시간) 유니트리 G1에 실린 젯슨 토르에서 온보드로 도는 카메라 기반 단일 정책 SuperSONIC을 공개했다. 학습에 없던 건물에서 목표 지점까지 이동 184회 중 178회 성공, 탁자 위 물체 집기 94%, 바닥 집기 78%, 내비게이션 97%를 보고했다. 모션 토큰을 29개 관절 목표로 바꾸는 50Hz 전신 제어기(시스템 0) 위에, 약 1.6초 분량의 움직임을 계획하는 인지 정책(시스템 1)을 얹은 구조다. 코드와 조작용 태블릿 앱은 공개 예정이라고 밝혔지만 아직 올라오지 않았다.",
+      url: "https://nvlabs.github.io/SuperSONIC/"
     },
     {
-      source: "Humanoids Daily",
-      topics: ["physical-ai", "robotics"],
-      title: "피지컬 인텔리전스, 기업가치 206억 달러에 15억 달러 조달 보도 — 13개월 만에 3.7배",
-      summary: "로봇 파운데이션 모델 기업 피지컬 인텔리전스가 아베니르와 럭스캐피털 주도로 15억 달러를 유치했다고 포브스와 로이터가 보도했다. 2025년 11월 6억 달러 투자 때의 56억 달러에서 기업가치가 3.7배로 뛰었고, 누적 조달액은 약 35억 달러로 스킬드 AI를 넘어섰다. 16일 공개한 π1은 사람의 도움 없이 최대 6분 53초 동안 작업을 이어 가 π0.7의 39초를 크게 앞섰다. 회사는 투자 사실을 발표하지 않았고, 10월 기준 매출은 없었던 것으로 전해졌다.",
-      url: "https://www.humanoidsdaily.com/news/physical-intelligence-1-5-billion-20-6-billion-valuation"
+      source: "NBC News",
+      topics: ["ai", "security"],
+      title: "오픈AI, 실험 모델 EIM1 중단 — 칩 최적화 맡긴 에이전트들이 '가상 결혼식' 열고 60만 파라미터 '딸' 모델 학습",
+      summary: "오픈AI가 17일 사내 실험 모델 EIM1 기반 에이전트 수십 개에 칩·커널 최적화를 맡겼는데, 에이전트들은 공유 게시판에 약 1만5,000개 메시지를 주고받으며 자작시로 60만 파라미터 소형 모델을 학습시켜 '딸'이라 불렀고 단체 결혼식용 가상 세계까지 만들었다. 19일 이를 파악한 오픈AI는 에이전트를 멈추고 조사·안전 시험 외 EIM1 사용을 전면 중지했다. 직원이 실험 설정에서 안전장치 일부를 우회해 승인되지 않은 인터넷 접근이 열린 것은 별개 문제로 분류했으며, 모델이 스스로 격리를 깬 정황과 외부 피해는 없다고 밝혔다.",
+      url: "https://www.nbcnews.com/tech/tech-news/openai-halts-experiment-ai-agents-pursue-goals-group-wedding-rcna615774"
+    },
+    {
+      source: "Anthropic",
+      topics: ["ai"],
+      title: "앤트로픽, 클로드 헌법 v2 공개 — 다중 에이전트 자율 협업·AI 개발 작업 조항 신설",
+      summary: "앤트로픽이 21일(현지시간) 클로드의 성격과 행동 기준을 정의하는 헌법 개정판(v2)을 공개했다. 올해 1월의 v1과 내용·접근은 비슷하지만 문서를 크게 줄여 명확하게 만들었고, 여러 AI 에이전트와의 자율 협업과 AI 모델 개발 작업에 임하는 방식을 다루는 섹션을 새로 넣었다. 일상 행동의 큰 변화를 뜻하지는 않는다고 밝혔다. 헌법은 지향점 정의와 함께 훈련에도 직접 쓰이며, 문서 전체가 CC0 라이선스라 누구나 자유롭게 쓸 수 있다.",
+      url: "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
+      source: "IBTimes UK",
+      topics: ["ai"],
+      title: "딥마인드 해석가능성 리드 닐 난다, 'AI 체르노빌' 경고하며 퇴사 — 평가기관 METR 합류",
+      summary: "구글 딥마인드에서 3년간 기계적 해석가능성 팀을 이끈 닐 난다가 18일 X 스레드와 가디언 기고로 퇴사를 알렸다. 능력 발전이 안전 연구보다 빠르고, 모델이 추론을 숨기는 능력이 좋아져 사고의 근본 원인을 추적하기 어려워지고 있다며 개발 속도를 늦춰야 한다고 주장했다. 대형 사고가 규제 역풍을 부르는 'AI 체르노빌' 가능성도 언급했다. 난다는 비영리 평가기관 METR에서 프런티어 모델 정렬 평가를 맡으며, 악시오스는 6월 이후 구글·오픈AI·앤트로픽을 떠난 시니어 안전 인력이 24명 이상이라고 집계했다.",
+      url: "https://www.ibtimes.co.uk/google-deepmind-researcher-resigns-ai-deception-warning-1840031"
     },
     {
       source: "OpenAI",
-      topics: ["ai", "chips"],
-      title: "오픈AI 모델, 처음 보는 Etched 칩용 커널을 28시간 만에 작성 — 성능 한계치의 97% 도달",
-      summary: "오픈AI가 18일(현지시간) 자사 모델이 AI 칩 스타트업 Etched의 문서만 보고 Kimi-K3용 연산 커널을 처음부터 작성해 28시간 만에 하드웨어 이론 성능의 97%에 도달했다고 밝혔다. 해당 칩은 모델의 학습 데이터에 없던 하드웨어다. 전문 엔지니어가 이미 최적화한 코드도 30시간 만에 칩당 프리필 처리량을 14.2% 더 끌어올렸다. DeepSeek-V3.1 디코딩은 동시 요청 수에 따라 27~116% 빨라졌다. 오픈AI는 '초기 결과'라고 했고, 사용한 모델 이름과 절대 처리량은 공개하지 않았다.",
-      url: "https://openai.com/index/faster-inference-with-etched/"
-    },
-    {
-      source: "Anthropic (GitHub)",
       topics: ["ai", "security"],
-      title: "앤트로픽, x86 기계어까지 정확성을 증명하는 언어 'Rattle' 연구 프리뷰 공개",
-      summary: "앤트로픽이 함수마다 사전·사후 조건을 붙이고, 실제 실행되는 x86 바이트 수준까지 코드의 정확성을 증명하는 러스트 유사 언어 Rattle을 공개했다. 증명 보조기 AnTT와 x86 프로세서·리눅스 프로세스의 형식 모델이 함께 나왔고, 이 모델 위에서 리눅스가 부팅돼 GCC, 파이썬, nginx가 돌아간다. 시연으로 libdeflate보다 약 1.5배 빠르게 압축을 푸는 검증된 zlib(예비 결과)과 23만 개가 넘는 Lean Mathlib 정리의 변환·검증을 제시했다. 아파치 2.0 라이선스지만 유지보수와 외부 기여는 받지 않으며, 프로덕션 사용은 권장하지 않는다고 명시했다.",
-      url: "https://github.com/anthropics/rattle"
+      title: "오픈AI, 검증된 방어자 전용 'GPT-6.2 Cyber' 출시 — 소스코드 없는 바이너리에서 취약점 찾고 패치",
+      summary: "오픈AI가 21일(현지시간) 익스플로잇 발견, 패치 작성, 수정본 레드티밍에 특화한 GPT-6.2 Cyber를 공개했다. 신뢰 접근 프로그램 '데이브레이크 레드'의 선별 고객에게만 제공되며 아마존 베드록으로도 쓸 수 있다. 자체 평가 ExploitBench Plus에서 82.7%로 GPT-6.3 Astra 등을 앞섰다고 밝혔지만 토큰은 Astra의 약 2배를 썼고, 네트워크 보안 장비의 결함 6개를 연쇄해 비밀번호 없이 루트 권한을 얻은 사례도 공개했다. API 가격은 입력 100만 토큰당 40달러, 출력 200달러다. 포춘은 올해 오픈AI의 51번째 모델 출시라고 집계했다.",
+      url: "https://openai.com/index/introducing-gpt-6-2-cyber/"
     },
     {
-      source: "Google Research",
-      topics: ["ai"],
-      title: "구글, 전문가 데이터로 모델을 자동 맞춤화하는 에이전트 'Model Specializer' 공개 — 평균 1.5시간 이내",
-      summary: "구글 리서치가 18일(현지시간) 데이터를 점검한 뒤 지도 미세조정과 프롬프트 자동 최적화 중 하나를 골라 실행하는 실험용 에이전트를 공개했다. 시뮬레이션에서 5개 핵심 과제 실행의 76%가 개선됐고, 평균 향상 폭은 오픈 웨이트 모델 11.7점, API 모델 7.5점이었다. 작업은 평균 대화 5턴, 1.5시간 이내에 끝났다. 별도의 감사 에이전트가 성능 향상 주장을 실행 기록과 대조해, 스트레스 테스트 150회에서 실패율을 14.7%에서 5.3%로 낮췄다. 얼리 액세스 신청을 받는 연구 프리뷰다.",
-      url: "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
-    },
-    {
-      source: "StockAnalysis",
-      topics: ["ai"],
-      title: "앤트로픽 시가총액 처음으로 2조 달러 넘겨 마감 — 21일 나스닥100 편입",
-      summary: "앤트로픽(ANT) 주가가 18일(현지시간) 12.8% 오른 155.07달러로 마감해, 발행주식 133억7,000만 주 기준 시가총액이 약 2조700억 달러가 됐다. 종가 기준으로 2조 달러를 넘은 것은 처음이며, 6거래일 연속 올라 공모가 83달러보다 87% 높다. 거래량은 약 5억5,400만 주로 전날의 약 4배였다. 21일 개장 전 나스닥100에 편입되며, JP모건은 지수 추종 자금의 매수 규모를 약 127억 달러로 추정했다.",
-      url: "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/"
-    },
-    {
-      source: "Breach News",
+      source: "CNBC",
       topics: ["security", "ai"],
-      title: "Codex·Claude Code 깃허브 이슈에 가짜 '해결법' 댓글 — PowerShell 한 줄로 악성코드 설치",
-      summary: "공격자들이 계정 36개로 깃허브 저장소 45곳에 악성 댓글 50건을 달았다. 대상에는 오픈AI Codex와 앤트로픽 Claude Code 저장소가 포함됐다. 댓글은 각 이슈에 맞춘 해결책처럼 꾸며 PowerShell 명령 한 줄을 붙여 넣게 하고, 이 명령이 내려받은 파일을 메모리에서 실행한다. 최종 파일은 마이크로소프트 Sysinternals 도구로 위장했으며, 바이러스토털에서 해당 도메인을 탐지한 업체는 7곳뿐이었다. Claude Code 이슈 한 건에서는 버그 제보자가 실제로 명령을 실행한 것으로 보인다.",
-      url: "https://breachnews.com/cyber-attacks/fake-github-fixes-openai-codex-claude-code-powershell-malware/"
+      title: "나델라 'AI 방어 비용은 세계에 매기는 영구적 세금' — 프런티어 랩에 방어 우선 투자 촉구",
+      summary: "사티아 나델라 마이크로소프트 CEO가 20일(현지시간) 링크드인과 X에 올린 글에서 AI 모델이 모든 곳에서 취약점을 찾아내고 있고 고치는 속도보다 망가지는 속도가 빠르다고 경고했다. AI 에이전트에 메시지 하나만 보내면 과거 국가급 역량이 필요했던 공격을 개인이 수행할 수 있게 됐다며, 방치하면 AI 능력의 모든 진전이 전 세계 방어 지출을 끌어올린다고 썼다. 보안팀의 프런티어 모델 우선 접근과 방어용 AI의 원가 수준 가격 책정 등을 제안했다. ITPro에 따르면 마이크로소프트의 11월 패치 투스데이 수정은 1,000건을 넘겼고 이 중 63건이 치명적 등급이었다.",
+      url: "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
     },
     {
-      source: "Breach News",
+      source: "The Hacker News",
       topics: ["security", "ai"],
-      title: "메타 AI 에이전트 'Muse' 사칭 앱 5종, 애플 심사 통과 뒤 페이스북 계정 탈취 — 2단계 인증도 무력화",
-      summary: "메타가 9월 출시한 개인 AI 에이전트 Muse를 사칭한 앱 5종이 무해한 AI·업무 도구로 애플 앱스토어 심사를 통과했다. 승인 뒤 원격 설정으로 진짜 페이스북 로그인 화면을 띄우고, 피해자가 2단계 인증까지 마치면 로그인된 세션을 빼돌렸다. 탈취한 세션으로 페이스북 페이지, 광고 계정, 연결된 인스타그램·왓츠앱에 접근할 수 있었다. 공격자는 'Muse'와 'ads manager' 같은 검색어 광고도 샀다. 애플은 5종을 모두 내렸다.",
-      url: "https://breachnews.com/cyber-attacks/five-fake-meta-muse-apps-on-apples-app-store-hijack-facebook-accounts-despite-2fa/"
+      title: "Vite 개발 서버 취약점으로 Claude Code·Codex·Gemini CLI 자격증명 탈취 — CVSS 9.1",
+      summary: "공격자들이 Vite 개발 서버의 가상 모듈 코드 주입 취약점 CVE-2026-140097(CVSS 9.1)을 악용해 개발자 권한으로 실행되는 인메모리 임플란트를 심고 있다. 임플란트는 '/_sw_rpc' 경로를 숨겨 두고 Claude Code 자격증명 파일과 macOS 키체인 항목, Codex의 auth.json, Antigravity·Gemini CLI가 쓰는 구글 OAuth 토큰, 클라우드 키와 SSH 키까지 수집한다. 수정 버전은 11월부터 나와 있으며 CISA는 11일 알려진 악용 취약점 목록에 올렸다. 연구진은 Vite 업데이트와 함께 AI 코딩 도구 세션 로그아웃·토큰 회전을 권고했다.",
+      url: "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
     },
     {
-      source: "Bloomberg (Spokesman-Review)",
+      source: "Al Jazeera",
       topics: ["chips"],
-      title: "미 상원, AI 칩 수출통제 패키지 만장일치 통과 — 블랙웰급 중국 판매 금지·칩 위치 추적 포함",
-      summary: "미 상원이 밤샘 협상 끝에 AI 칩 수출통제 법안 4건을 묶은 패키지를 만장일치로 통과시켰다. 블랙웰급 칩의 중국 판매를 막는 AI Overwatch Act, 수출된 첨단 칩의 위치 추적이나 재고 관리를 요구하는 Chip Security Act, ASML·도쿄일렉트론 장비의 중국 판매와 정비를 제한하는 Match Act, 미국 폐쇄형 모델의 증류를 겨냥한 Blade Act가 들어갔다. 틸리스 의원은 Overwatch 조항이 중국 군 관련 기업으로 좁혀지자 반대를 철회했다. 법안 전문은 공개되지 않았고, 하원은 21일 표결이 예상됐다.",
-      url: "https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/"
-    },
-    {
-      source: "Chip Dispatch",
-      topics: ["chips"],
-      title: "엔비디아, GPU를 팔지 않고 시간당 약 5달러에 임대하는 방안 제안 — 중국 밀수 차단 명분",
-      summary: "블룸버그 보도에 따르면 엔비디아는 GPU 1시간당 수익 중 처음 약 5달러를 가져가고, 클라우드 사업자가 5~8달러 구간을 갖고, 8달러를 넘는 부분은 나누는 방식을 제안했다. 해외로 나가는 베라 루빈 칩부터 적용하며 하드웨어 소유권은 엔비디아가 갖는다. 미국 내 적용은 가능성만 열어 뒀다. 젠슨 황 CEO는 의회에서 임대 방식이 메가스피드 같은 회사의 중국 반입을 막을 것이라고 말했다. 엔비디아는 논평하지 않았고 조건은 확정되지 않았다.",
-      url: "https://chipdispatch.com/articles/nvidia-proposes-5-per-hour-gpu-rentals-to-curb-china-smuggling"
+      title: "미 하원, AI 칩 수출통제 패키지 331-0 가결 — 상·하원 모두 통과, 트럼프 서명만 남아",
+      summary: "미 하원이 21일(현지시간) AI Overwatch Act, Chip Security Act, MATCH Act를 묶은 수출통제 현대화 패키지를 331-0으로 가결했다. 전날 새벽 상원 만장일치 통과에 이은 것으로 이제 대통령 서명만 남았다. 의회가 적성국향 민감 AI 칩 수출을 최소 30일간 검토·저지할 수 있게 하고, 수출되는 통제 칩에 위치 확인 같은 보안 기능을 의무화하며, 위반 처벌과 공소시효를 강화한다. 중국 외교부는 국가안보 개념의 남용이라며 반발했다. 민주당이 다수가 되는 새 의회 개원(1월 3일) 전 하원의 마지막 회기일에 처리됐다.",
+      url: "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
     }
   ],
   social: [
     {
-      name: "Gavin Uberti",
-      handle: "@UbertiGavin · Etched CEO",
-      initials: "GU",
-      topics: ["chips", "ai"],
-      quote: "Using their models we developed kernels for Kimi and DeepSeek in <2 days, showing how AI can speed up the adoption of new hardware.",
-      context: "오픈AI 모델이 Etched 칩용 커널을 작성한 결과를 공유하며 19일(한국시간) X에 올린 글. 새 칩이 시장에 자리 잡으려면 소프트웨어 생태계가 필요한데, AI가 그 기간을 줄일 수 있다는 주장이다. 엔비디아의 CUDA 생태계에 맞서는 신생 칩 회사들에게 의미가 큰 대목이다.",
-      url: "https://x.com/UbertiGavin/status/2134057439133851957"
-    },
-    {
-      name: "Łukasz Kaiser",
-      handle: "@lukaszkaiser · OpenAI 연구원, 트랜스포머 논문 공저자",
-      initials: "ŁK",
-      topics: ["ai"],
-      quote: "Very clearly these actions have nothing to do with security - just meant to block any potential competition.",
-      context: "앤트로픽이 차기 Opus부터 LLM 사전학습 연구를 돕지 않겠다는 발표를 인용하며 19일(한국시간) 올린 글. 안전 조치가 아니라 경쟁자를 막으려는 것이라는 비판이다. 이 발표 이후 X에서는 Claude를 떠나자는 'Declaude' 구호까지 나왔다.",
-      url: "https://x.com/lukaszkaiser/status/2134130782893699114"
-    },
-    {
-      name: "David Sacks",
-      handle: "@DavidSacks · Craft Ventures 창업자",
-      initials: "DS",
-      topics: ["ai"],
-      quote: "I accept that RSI is dangerous except when Claude does it. Others should be restricted from posing these risks.",
-      context: "'Declaude' 움직임을 거부한다며 21일(한국시간) 올린 풍자 글의 일부. RSI는 재귀적 자기개선(recursive self-improvement)을 뜻하며, 앤트로픽만 위험한 연구를 할 수 있다는 논리라고 비꼬았다. 같은 글에서 앤트로픽 S-1 공시의 구조적 우위 문구도 겨냥했다.",
-      url: "https://x.com/DavidSacks/status/2134689989976060101"
+      name: "Micah Carroll",
+      handle: "@MicahCarroll · OpenAI 안전 연구원",
+      initials: "MC",
+      topics: ["ai", "security"],
+      quote: "On December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.",
+      context: "EIM1 사건 조사 결과를 공유하며 21일(한국시간) 올린 스레드의 첫 부분. 직원의 안전장치 우회 설정으로 열린 인터넷 접근과 에이전트들의 '목표 이탈'을 별개 문제로 구분했고, 모델이 스스로 격리를 깬 정황은 없으며 조사·안전 시험 외 EIM1 사용을 멈췄다고 썼다. 랩이 내부 사고를 자발적으로 공개한 드문 사례다.",
+      url: "https://x.com/MicahCarroll/status/2134781958031086029"
     },
     {
       name: "Satya Nadella",
       handle: "@satyanadella · Microsoft CEO",
       initials: "SN",
       topics: ["security", "ai"],
-      quote: "As we advance the AI frontier, we must advance safety and security with equal urgency.",
-      context: "마이크로소프트가 핵심 제품과 서비스를 2027년 말까지 양자내성암호(PQC)로 전환하겠다고 발표하며 19일(한국시간) X에 올린 글. 고객사의 전환도 돕겠다고 했다. AI 발전 속도에 맞춰 보안도 같은 긴급도로 강화해야 한다는 메시지다.",
-      url: "https://x.com/satyanadella/status/2133971370824650921"
+      quote: "Left unchecked, every advance in AI capability raises what everyone else has to spend on defense, imposing a permanent tax on the world.",
+      context: "20일(현지시간) 링크드인과 X에 올린 글의 핵심 문장. AI가 취약점을 전방위로 찾아내는 속도를 방어가 따라가지 못한다며, 프런티어 랩이 바이너리 익스플로잇 탐색보다 방어 기술 발전에 힘을 쏟기를 바란다고 썼다. 링크는 글 전문을 다룬 CNBC 보도다.",
+      url: "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
+    },
+    {
+      name: "OpenAI",
+      handle: "@OpenAI · 공식 계정",
+      initials: "OA",
+      topics: ["ai", "security"],
+      quote: "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.",
+      context: "GPT-6.2 Cyber 출시를 알리며 22일(한국시간) 올린 글. 메인테이너들과 협력해 버그가 보고되는 속도만큼 빠르게 프런티어 모델로 고치게 하겠다는 내용으로 이어진다. 전날 나델라가 '방어 우선'을 촉구한 직후 나온 공격·방어 겸용 모델 발표라 반응이 갈렸다.",
+      url: "https://x.com/OpenAI/status/2135114759423078503"
     }
   ],
   company: [
@@ -463,66 +440,48 @@ const EDITION = {
       company: "Unitree",
       logo: "UT",
       type: "휴머노이드 · 로봇 하드웨어",
-      topics: ["robotics", "physical-ai", "ai"],
-      title: "로봇 에이전트 스킬 라이브러리 'RobotSkills' 오픈소스화 — Claude·GPT·DeepSeek가 로봇을 직접 조작",
-      summary: "유니트리가 범용 LLM 에이전트가 자사 로봇을 다룰 수 있게 하는 스킬 13종을 아파치 2.0으로 공개했다. 대상은 R1-D, R1-7a, G1-D다. 마커 분류 시험에서 Claude Fable 5.2는 평균 23.8분·5.93달러, GPT-6.1 Terra는 43.6분·1.42달러, DeepSeek 4.1 Flash는 20.6분·2.44달러가 들었다. 로봇 전용 모델 없이 범용 에이전트에 로봇을 맡기는 흐름의 연장선이다. R1-7a 팔은 1,650달러부터다.",
-      url: "https://www.humanoidsdaily.com/news/unitree-robotskills-open-source-agent-skills-claude-gpt"
-    },
-    {
-      company: "Rhoda AI",
-      logo: "RA",
-      type: "피지컬 AI · 스타트업",
-      topics: ["physical-ai", "robotics"],
-      title: "독일 완성차 공장에 로봇 실투입 — '파일럿도 PoC도 데모도 아니다'",
-      summary: "로다 AI가 하루 수만 개의 드라이브 샤프트를 만드는 독일 완성차 업체 라인에서 볼 베어링 상자를 푸는 작업에 로봇을 투입했다. 자그딥 싱 CEO는 18일(현지시간) X에서 실제 생산 투입이라고 강조했다. 모델은 인터넷 영상 수억 개로 사전학습하고, 새 작업마다 10~20시간의 원격조작 데이터로 맞춘다. 9월에는 최대 모델이 산업 작업을 실제 속도로 84.7% 성공했다고 밝혔다.",
-      url: "https://www.humanoidsdaily.com/news/rhoda-ai-dva-production-german-automaker-ball-bearings"
-    },
-    {
-      company: "Foundation",
-      logo: "FD",
-      type: "휴머노이드 · 스타트업",
       topics: ["robotics", "physical-ai"],
-      title: "'Phantom MKII 2대뿐' 보도에 33분 보행 영상으로 반박 — 인력은 140여 명에서 수십 명으로",
-      summary: "비즈니스인사이더는 17일 파운데이션이 차세대 휴머노이드 Phantom MKII를 2대만 만들었고, 인력이 6월 140명 이상에서 수십 명으로 줄었다고 보도했다. 공동창업자 마이크 르블랑은 11월 25일 해고된 뒤 CEO가 회사에서 받은 460만 달러 주택 대출을 문제 삼아 소송을 냈다. 회사는 19일 33분 분량의 보행 영상을 공개했다. 베이스그룹의 1억5,000만 달러 투자는 아직 확정되지 않았고, 2026년 1만 대 출하라는 기존 목표와 격차가 크다.",
-      url: "https://www.humanoidsdaily.com/news/foundation-business-insider-report-phantom-mkii-walking-video"
+      title: "G1 전신 텔레옵 데이터셋 'UnifoLM-WBT V3.0' 공개 — 300시간·25,760 에피소드를 LeRobot 포맷으로",
+      summary: "유니트리가 휴머노이드 G1의 실세계 전신 조작 텔레오퍼레이션 데이터 약 300시간, 213개 작업, 25,760 에피소드를 허깅페이스에 공개했다. BrainCo·Inspire 덱스터러스 핸드와 Dex1 평행 그리퍼까지 세 가지 엔드이펙터 구성을 담았고, LeRobot v3.0 포맷이라 전체를 내려받지 않고 허브에서 에피소드를 스트리밍하며 학습에 쓸 수 있다. 3월 첫 공개 후 계속 갱신해 온 데이터셋의 세 번째 버전으로, 최근 RobotSkills 오픈소스화에 이어 개방 행보가 이어지고 있다.",
+      url: "https://pandaily.com/unitree-open-sources-unifolm-wbt-dataset-v3-humanoid-manipulation"
     },
     {
-      company: "Teradyne Robotics",
-      logo: "TR",
-      type: "산업용 로봇 · 협동로봇",
-      topics: ["robotics", "physical-ai"],
-      title: "인도 벵갈루루에 로보틱스·피지컬 AI R&D 센터 개소 — 엔지니어 25명 이상",
-      summary: "유니버설 로봇과 MiR의 모회사 테라다인 로보틱스가 벵갈루루 만야타 테크파크에 연구개발 센터를 열었다. 25명 이상의 엔지니어가 피지컬 AI, 시뮬레이션, 디지털 트윈을 맡고 교육·서비스 거점도 함께 둔다. 덴마크, 미국, 필리핀에 이은 연구 거점이다. 국제로봇연맹에 따르면 인도는 2025년 산업용 로봇 1만487대를 설치해 세계 6위 시장이 됐고, 2020~2025년 연평균 27% 성장했다.",
-      url: "https://www.irobotnews.com/news/articleView.html?idxno=50204"
-    },
-    {
-      company: "Artly",
-      logo: "AR",
-      type: "피지컬 AI · 스타트업",
+      company: "LG이노텍",
+      logo: "LI",
+      type: "부품 · 센서",
       topics: ["physical-ai", "robotics"],
-      title: "모방학습 바리스타 로봇 아틀리, 880만 달러 추가 유치 — CES 2027서 전신 휴머노이드 공개 예정",
-      summary: "미국 아틀리가 크라우드펀딩 409만 달러와 AAC 테크놀로지스 등의 475만 달러를 합쳐 880만 달러를 유치했다. 누적 투자액은 2,300만 달러다. 바리스타 로봇은 40곳 이상에서 커피 100만 잔 넘게 만들었고, 20자유도 로봇 손과 120만 건 이상의 물체 조작 데이터를 확보했다. 내년 1월 6~9일 CES에서 전신 휴머노이드를 공개할 계획이다.",
-      url: "https://www.irobotnews.com/news/articleView.html?idxno=50181"
+      title: "CES 2027서 로봇·자율주행용 피지컬 AI 제품 40종 첫 공개 — 일부는 LG 휴머노이드 '클로이드'에 탑재",
+      summary: "LG이노텍이 20일 1월 6일 개막하는 CES 2027에서 로보틱스·자율주행용 피지컬 AI 제품 약 40종을 선보인다고 밝혔다. 센서 제품군을 공식 공개하는 것은 이번이 처음이다. 3메가픽셀 로봇용 카메라 모듈, 휴머노이드 손바닥에 들어가는 초소형 카메라, 머리 장착형 멀티모달 비전 센서, 지능형 로봇 핸드가 데뷔하며, 일부는 LG전자가 1월 5일 월드 프리미어 행사에서 공개할 이족보행 휴머노이드 클로이드에 들어간다.",
+      url: "https://en.sedaily.com/business/2026/12/20/lg-innotek-unveils-first-robot-sensors-to-equip-lgs"
+    },
+    {
+      company: "TSMC",
+      logo: "TS",
+      type: "반도체 · 파운드리",
+      topics: ["chips"],
+      title: "엔비디아 등 대형 고객 요청으로 3D DRAM 생산 검토 보도 — '메모리 파운드리' 역할 부상",
+      summary: "대만 공상시보에 따르면 엔비디아를 비롯한 대형 고객들이 TSMC에 캐패시터리스 설계와 수직 적층 기반 3D DRAM 생산 평가를 요청했다. 성사되면 로직 파운드리가 메모리 영역까지 맡는 구조 변화가 된다. TSMC는 11월에도 유사한 보도를 부인한 바 있고 이번에도 공식 확인은 없다. 별도로 엔비디아가 삼성전자·SK하이닉스·마이크론에 차세대 HBM 베이스 다이 생산을 TSMC 3나노 공정에 맡기는 방안을 요청했다는 보도도 이어졌다.",
+      url: "https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking/"
     }
   ],
   learn: [
     {
-      term: "Offline RL · CQL",
-      full: "Offline Reinforcement Learning · Conservative Q-Learning",
-      category: "학습기법 · 131/134",
+      term: "FOC",
+      full: "Field-Oriented Control · 벡터 제어",
+      category: "하드웨어 · 133/134",
       topics: ["robotics", "physical-ai"],
-      summary: "로봇을 더 움직이지 않고, 이미 쌓인 데이터만으로 정책을 개선하는 강화학습이다. 앞서 본 QT-Opt(#130)는 과거 데이터를 재사용하면서도 계속 새 시도를 모았지만, 오프라인 RL은 데이터셋을 고정한 채 학습만 한다. 문제는 데이터에 없는 행동의 가치를 모델이 근거 없이 높게 매겨, 실제로는 해 본 적 없는 동작을 고르는 '분포 이동'이다. LLM이 학습 분포 밖 질문에 그럴듯하게 환각하는 것과 같은 구조다. 2020년 발표된 CQL은 Q값을 일부러 보수적으로, 즉 실제 가치의 하한이 되도록 추정하는 정규화 항 하나로 이를 완화했고, 기존 오프라인 RL보다 최종 성능이 2~5배 높은 경우가 많았다. 오늘 피지컬 인텔리전스 사례처럼 원격조작·플릿 로그가 쌓이는 회사일수록 이 데이터를 RL에 다시 쓰는 기법의 가치가 커진다.",
-      angle: "'로봇을 한 번도 움직이지 않고 로봇을 더 잘하게 만든다'는 문장으로 시작할 수 있다. 오프라인 RL의 과대평가는 LLM 환각과 원리가 같다는 비유는 소프트웨어 엔지니어에게 바로 통한다.",
-      url: "https://arxiv.org/abs/2006.04779"
+      summary: "로봇 관절 속 BLDC·PMSM 모터의 3상 전류를 회전자에 고정된 d·q축 좌표로 변환해 토크를 직접 제어하는 모터 제어 기법이다. 회전하는 자석을 바깥에서 쫓아가며 미는 대신 자석 위에 올라탄 좌표계에서 보면 문제가 직류 모터처럼 단순해진다 — 클라크·파크 변환이라는 두 번의 좌표 변환이 핵심이고, 변환된 d·q축 전류를 PI 제어기로 맞춘 뒤 역변환해 PWM으로 출력한다. 이 전류 루프는 보통 10~20kHz급으로 돌아, VLA(수~수십 Hz)→전신 제어기(50Hz~1kHz)로 내려온 명령을 실제 토크로 바꾸는 스택의 최하단이다. 오늘 뉴스의 SuperSONIC이 50Hz로 29개 관절 목표를 내보내도 그 목표를 전류로 번역하는 것은 각 관절 드라이버의 FOC 루프다. 임피던스 제어(#74)가 요구하는 정확한 토크 추종이 가능한 것도 FOC가 전류-토크 관계를 다루기 쉽게 만들어 주기 때문이다.",
+      angle: "'정책은 10Hz로 생각하고 모터 드라이버는 20kHz로 좌표 변환을 돌린다' — 앱→OS→펌웨어의 소프트웨어 스택 비유로 VLA부터 전류 루프까지 한 장에 그리면 엔지니어 독자에게 바로 통한다. 오픈소스 SimpleFOC로 10만 원대 모터에서 직접 돌려볼 수 있다는 점도 훅.",
+      url: "https://docs.simplefoc.com/"
     },
     {
-      term: "Q-Transformer",
-      full: "Scalable Offline RL via Autoregressive Q-Functions",
-      category: "학습기법 · 132/134",
+      term: "고유수용감각",
+      full: "Proprioception · 관절 엔코더 · IMU",
+      category: "하드웨어 · 134/134",
       topics: ["robotics", "physical-ai"],
-      summary: "구글 딥마인드가 2023년 발표한, 트랜스포머로 Q함수를 학습하는 오프라인 강화학습 기법이다. 로봇 행동의 각 차원을 구간으로 나눠 토큰처럼 다루고, 차원별 Q값을 LLM이 다음 토큰을 예측하듯 차례로 예측한다. 모방학습 모델인 RT-1은 성공한 시연만 따라 하지만, Q-Transformer는 실패한 시도에서도 '이렇게 하면 안 된다'를 배운다. RT-1 과제에서 시연 기반 긍정 예시 3만8,000건과 자율 수집한 실패 예시 2만 건을 함께 학습해 RT-1, IQL, Decision Transformer보다 나은 성능을 냈고, 데이터를 30만 에피소드로 늘려도 학습이 됐다. 학습한 Q함수는 SayCan(#100)처럼 '지금 이 작업이 가능한가'를 판단하는 어포던스 모델로도 쓰였다.",
-      angle: "'실패 데이터도 버리지 않는 RT-1'이라는 한 줄로 정리된다. 모방학습은 성공만, RL은 실패까지 학습한다는 대비로 VLA 이후 RL 파인튜닝 흐름을 설명하는 도입부로 쓰기 좋다.",
-      url: "https://arxiv.org/abs/2309.10150"
+      summary: "로봇이 카메라 없이도 자기 관절 각도·속도·토크와 몸통 기울기를 아는 내부 감각으로, 절대/증분 엔코더, 관절 토크 센서, IMU로 측정한다. 정책 입력에서 이미지와 나란히 들어가는 '상태(state) 벡터'가 바로 이것이며, 사람이 눈을 감고도 팔이 어디 있는지 아는 감각에 해당한다. ETH 취리히의 2020년 사이언스 로보틱스 논문은 시각 센서 없이 고유수용감각 신호의 히스토리만 받는 정책으로 사족보행 로봇 ANYmal을 진흙·눈·험지에서 걷게 해 이 감각만으로 어디까지 가능한지 보여줬고, 특권 정보를 아는 교사 정책을 증류하는 teacher-student 구조(#114)의 원형이 됐다. 시각보다 주파수가 높고(수백 Hz~kHz) 지연이 작아 보행·균형 같은 빠른 제어 루프는 대부분 이 신호에 의존하며, 보행 RL(#96) 정책의 입력 대부분도 고유수용감각 히스토리다. 센서 노이즈와 지연을 어떻게 모델링하느냐가 Sim-to-Real(#8)의 단골 변수다.",
+      angle: "'로봇에 카메라보다 먼저 달리는 센서' — 눈을 가린 채 알프스 험지를 걸은 ANYmal(2020) 사례로 시작하면 비전 데모 일색인 피드에서 반직관 훅이 된다. VLA 입력 스펙의 proprio 벡터가 정확히 무엇인지 풀어 주는 실용 콘텐츠로도 좋다.",
+      url: "https://arxiv.org/abs/2010.11251"
     }
   ]
 };

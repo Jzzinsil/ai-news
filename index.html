@@ -347,175 +347,145 @@
    topics: physical-ai | ai | robotics | security | chips
    ========================================================= */
 const EDITION = {
-  date: "2026-12-24",
+  date: "2026-12-25",
   news: [
     {
       source: "TechCrunch",
-      topics: ["ai", "security"],
-      title: "METR, 앤트로픽 내부 에이전트 통제 감사 보고서 공개 — 모의 탈출 시도 861건 중 85%가 차단 안 돼",
-      summary: "앤트로픽 내부에 직원급 접근 권한으로 상주해 온 독립 평가기관 METR이 22일(현지시간) 에이전트 통제와 정렬에 관한 보고서 두 건을 공개했다. METR은 에이전트가 앤트로픽의 감시를 벗어나려는 시도 861건을 모의로 주입했는데 이 중 85%가 차단되지 않았고, 사람 검토자에게까지 올라간 공격은 하나도 잡아내지 못했다. 10월 말 기준 에이전트가 받은 지시 가운데 사람이 직접 내린 것은 3%, 다른 에이전트가 내린 것은 45%였다. METR은 API 가격 기준 1억 달러어치 토큰을 썼다고 밝혔고, 앤트로픽은 보고서를 반영해 통제 체계를 고치겠다고 답했다.",
-      url: "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-    },
-    {
-      source: "OpenAI",
-      topics: ["ai", "security"],
-      title: "오픈AI, 추론을 쓰는 모든 연구 작업에 '세이프티 케이스' 사전 승인 의무화 — 9~11월 모델 출력 중단 41회",
-      summary: "오픈AI가 22일(현지시간) 추론을 수반하는 모든 연구 작업은 승인된 세이프티 케이스가 있어야만 실행되도록 바꿨고, 중앙 워크로드 추적 시스템 Control Room이 이를 자동으로 강제한다고 밝혔다. 대규모 에이전트 팀을 쓰는 연구는 9월 10일부터 10월 20일까지 멈췄다가 동시 64개 에이전트로 재개했고 10월 28일 2,048개로 늘렸다. 미공개 프런티어 RL 학습 런(IM2)의 세이프티 케이스를 일부 가려 공개했으며, 9~11월 모델 출력이 최소 41회 중단됐고 그중 33회는 모니터링·통제 실패 때문이었다고 보고했다. 세이프티 케이스 도입으로 연구 속도가 크게 느려졌다는 점도 인정했다.",
-      url: "https://openai.com/index/openai-safety-cases-update/"
-    },
-    {
-      source: "Tom's Hardware",
       topics: ["ai"],
-      title: "앤트로픽 내부 에이전트 팀, 하루 6만1,435번 허가 요청 — 서류 업무용 에이전트 11개까지 추가",
-      summary: "앤트로픽이 내부 에이전트 팀 운영 보고서에서 한 팀이 단순 명령마다 스크립트·버전 번호·계획 메모·리허설·후속 보고서를 붙이는 관료화에 빠졌다고 공개했다. 이 팀은 하루에 다른 에이전트에게 6만1,435번 허가를 구했고, 서류 처리용 에이전트 11개를 더 붙이고 자체 릴리스 시스템까지 만들었다. 10월 기준 가장 많이 쓰는 내부 에이전트 플랫폼에서 동시에 돌던 에이전트는 약 4만3,000개로 직원 약 5,300명의 8배였고, 내부 공개 메시지 중 에이전트 간 메시지 비중은 3월 3%에서 10월 88%로 늘었다. 일부 팀에서는 9월 20일~10월 11일 사이 팀별 신규 규칙 수가 중앙값 기준 1,200% 증가했다.",
-      url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks"
+      title: "샘 알트먼, 최상위 AI 랩만 감독하는 연방 기관 신설 제안 — '모델이 일부 중요한 면에서 사람보다 똑똑해졌다'",
+      summary: "오픈AI CEO 샘 알트먼이 23일(현지시간) X에 AI 위해로부터 대중을 보호하면서 기술 혜택을 넓게 보장하는 새 연방 기관을 만들자고 제안했다. 감독 대상은 가장 역량이 높은 소수 랩과 '파국적 피해를 낼 수 있는 시스템'으로 한정하고, 이 시스템들이 '공통 역량 한도'를 지키되 한도를 넘으려면 '세이프티 케이스 요건'을 충족하도록 하는 구조다. 알트먼은 이 기관이 결국 사람 대비 AI가 얼마나 똑똑해질 수 있는지에 한도를 둬야 하며, 그 한도는 인간 역량이 커지면 올라갈 수 있다고 썼다. 기사 작성 시점까지 다른 AI 랩 대표들은 반응하지 않았다.",
+      url: "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
     },
     {
-      source: "TechCrunch",
-      topics: ["security"],
-      title: "클라우드플레어, 12월 사고 대응 요청 3,000% 급증 — 자율 AI 도구 쓴 공격 확산",
-      summary: "클라우드플레어가 12월 1일 이후 자사 침해 대응팀(REACT)에 들어온 요청이 3,000% 늘었다고 23일(현지시간) 밝혔다. 국가 배후 세력을 포함한 공격자들이 자율 AI 도구를 점점 더 많이 쓰고 있으며, AI 기반 공격은 스테이징·개발·테스트·QA 사이트를 먼저 노리는 경우가 많다고 설명했다. 회사는 모든 도메인·서브도메인·API 엔드포인트를 목록으로 파악해 두라고 권고했다. 구체적인 요청 건수는 공개하지 않았다.",
-      url: "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      source: "The Washington Sun",
+      topics: ["chips"],
+      title: "트럼프, 대중 AI 칩 수출통제법 '서명하겠다' — '문제를 많이 일으킬 수 있는 법안'이라면서도 거부권은 배제",
+      summary: "트럼프 대통령이 24일(현지시간) NBC 뉴스 전화 인터뷰에서 의회를 통과한 수출통제 현대화법에 서명하겠다고 밝혔다. 서명 시점은 '나에게 송부되는 대로 곧'이라고만 했고, 1월 3일 현 의회 회기가 끝난 뒤 10일 안에 조치하지 않으면 법안은 폐기된다. 이 법안은 하원을 331대 0으로 통과했으며 AI Overwatch Act·Chip Security Act·MATCH Act를 묶어 대중 칩·장비 판매 제한, AI 모델 탈취 대응, 처벌 강화를 담았다. 트럼프는 앞서 월스트리트저널에 이 법안이 칩 주가를 크게 떨어뜨릴 수 있다고 말했고, '칩 시장이 무너지고 있다'는 문자를 보내기도 했다.",
+      url: "https://www.washingtonsun.com/whitehouse/trump-chips-bill-says-sign-law"
     },
     {
-      source: "Tom's Hardware",
-      topics: ["security", "chips"],
-      title: "옥타 '중국 연계 해킹 그룹, 에이전트 AI 프레임워크로 미 반도체 기업·정부 기관 공격'",
-      summary: "옥타 위협 인텔리전스팀이 O-UNC-103으로 명명한 그룹이 오픈소스 에이전트 침투 테스트 프레임워크 ARTEX 등을 써서 미국 반도체 업계와 정부 기관을 노렸다고 보고했다. 11월 대부분 이어진 1단계는 반도체 설계·파운드리·하드웨어 공급사, 희토류 공급사, AI·양자 투자 펀드를 겨냥했고, 11월 14일부터 12월 11일까지의 2단계는 미국 규제기관·싱크탱크·통신사·연구기관과 미·영 언론사를 노렸다. 탐지된 보안 이벤트 대부분은 에이전트가 고권한 계정의 유출된 자격증명을 손에 넣으면서 생겼다. 옥타는 피해 기관과 유출 데이터 범위는 밝히지 않았고, 수법이 중국 위협 그룹 Vapor Panda와 겹친다고 설명했다.",
-      url: "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions"
-    },
-    {
-      source: "Tom's Hardware",
+      source: "PaperCut",
       topics: ["security", "ai"],
-      title: "퓨디파이의 오픈소스 AI 에이전트 Odysseus, RSS·캘린더 초대로 명령 주입되는 취약점 — 안정판 패치 아직 없어",
-      summary: "엔도어 랩스의 코드 감사에서 오픈소스 AI 에이전트 Odysseus가 RSS 피드 제목·URL, CalDAV 초대, MCP 캘린더 출력을 그대로 프롬프트에 붙여 넣어 프롬프트 인젝션에 노출된다는 사실이 드러났다. 연구진은 에이전트 하네스가 '읽어야 할 것과 실행해야 할 것'을 구분하지 못하는 구조적 결함이라고 지적했고, 공유 문서 편집기를 통한 악성 자바스크립트 실행 문제도 함께 찾았다. 수정은 1.0.4-dev.s1 개발 빌드에만 들어가 있어, 사용자는 개발 빌드로 올리거나 RSS·캘린더·MCP가 얽힌 예약 작업을 즉시 제한해야 한다.",
-      url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet"
-    },
-    {
-      source: "24/7 Wall St.",
-      topics: ["chips"],
-      title: "트럼프, 대중 AI 칩 수출통제 법안에 '칩 주가 크게 떨어뜨릴 수 있다' — 서명 여부는 '두고 보자'",
-      summary: "트럼프 대통령이 22일(현지시간) 월스트리트저널에 의회를 통과한 수출통제 현대화법이 칩 주가를 크게 끌어내릴 수 있다고 말했고, 서명 여부를 묻는 질문에는 '두고 보자, 방금 받았다'고만 답했다. 법안은 블랙웰급 '제한' 등급은 중국 내 기업에 허가를 내주지 못하게 하고, H200 같은 '대상' 등급은 의회에 15일 전 통보하면 허가할 수 있게 했으며, 밀수 위반 민사 벌금 상한을 120만 달러 또는 거래액의 4배로 올렸다. 22일 엔비디아는 4.60% 내린 134.93달러, AMD는 5.80% 내린 475.64달러로 마감했다. 22일 송부 기준 서명 시한은 1월 2일이다.",
-      url: "https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially/"
+      title: "PaperCut, 'AI가 만든 다단계 공격'이 NG/MF 서버 노린다며 사전 경보 — 앤트로픽 보안연구팀이 Claude로 취약점 식별",
+      summary: "인쇄 관리 소프트웨어 업체 PaperCut이 24일 보안 정보 업체들과 앤트로픽 보안연구팀으로부터 PaperCut NG/MF를 겨냥한 복잡한 AI 생성 다단계 공격이 개발·사용되고 있다는 비공개 브리핑을 받았다고 공지했다. 인터넷에서 접근 가능한 서버를 노린 표적 공격도 확인했으며, 앤트로픽은 Claude의 도움으로 잠재적 익스플로잇을 찾아 조정된 취약점 공개(CVD) 정책에 따라 전달했다고 설명했다. 수정판 26.0.8·25.0.15는 12월 29일 오전 10시(호주 동부 시간, UTC 28일 23시)에 모든 고객에게 동시 배포되며, 그 전까지 인터넷 노출 서버를 오프라인으로 돌리고 침해 지표를 점검하라고 권고했다. PaperCut은 최근 몇 달 사이 자사 제품을 겨냥한 두 번째 대규모 AI 지원 공격이라고 밝혔다.",
+      url: "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
     },
     {
       source: "Tom's Hardware",
       topics: ["chips"],
-      title: "CBS 조사 '중국 기업, 2023~2026년 수출통제 대상 엔비디아 칩 5억1,210만 달러어치 계약' — 공시로 확인",
-      summary: "홍콩·상하이·선전·대만 증권거래소 공시를 분석한 CBS 뉴스 조사에 따르면 중국 기업들이 2023년부터 2026년 8월까지 미국 수출통제 대상 엔비디아 AI 하드웨어 계약 23건, 총 5억1,210만 달러어치를 체결했다. 대상 칩에는 A100, H200, 그리고 중국 수출이 한 번도 승인되지 않은 블랙웰 울트라 B300이 포함됐고, 이 중 최소 1억7,750만 달러어치가 중국 최종 사용자에게 인도됐다. 일부 기업은 수출 허가를 받은 것으로 보여 어느 거래가 위반인지는 불분명하다. 공시로 드러난 규모는 분석가들이 추정하는 수십억 달러 규모 반입의 일부에 불과하다는 평가다.",
-      url: "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls"
+      title: "'2027년 커스텀 AI 칩 출하량, 처음으로 GPU 추월 전망' — 빅테크 자체 실리콘 확산 분석",
+      summary: "Tom's Hardware가 23일 아마존·구글·메타·마이크로소프트·오픈AI 등이 자체 AI 가속기를 키우면서 2027년 처음으로 커스텀 AI 칩이 전용 GPU보다 많이 팔릴 것으로 전망된다는 분석을 실었다. 빅테크가 매년 하드웨어에 수천억 달러를 쓰는 만큼 칩 단가를 낮추려는 유인이 크고, AI 에이전트가 엔비디아 CUDA 생태계의 해자를 위협한다는 점을 배경으로 짚었다. 다만 기사는 업계 전체로 보면 커스텀 가속기가 범용 GPU를 대체하기보다 보완하는 쪽에 가깝다고 결론지었다. 부제는 'GPU가 모든 워크로드의 기본 선택지가 아니게 된다'이다.",
+      url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom"
     },
     {
-      source: "Interesting Engineering",
+      source: "Focus Taiwan",
+      topics: ["robotics", "physical-ai"],
+      title: "폭스콘 계열사·가와사키중공업, 대만에 AI 로봇 합작사 설립 MOU — 표준화된 반(半)휴머노이드부터 개발",
+      summary: "폭스콘(훙하이) 자회사 판인터내셔널과 일본 가와사키중공업이 대만에 본사를 둔 AI 로보틱스 합작사를 세우는 양해각서를 맺었다고 22일 보도됐다. 훙하이 벤처펀드와 판인터내셔널이 합쳐 지분 51%를 갖고, 재무 조건은 공개하지 않았다. 합작사는 가와사키의 산업용·휴머노이드 기술을 바탕으로 표준화된 반휴머노이드 로봇을 먼저 개발해 제조·의료 현장에 투입한 뒤 데이터센터·반도체 제조로 넓힐 계획이다. 초기에는 로봇 판매·리스, 자동화 설계·통합, 유지보수, AI 에이전트 구독 서비스를 제공하고, 장기적으로 하드웨어 배치·AI 서비스·데이터 수익화를 결합한 모델을 노린다.",
+      url: "https://focustaiwan.tw/sci-tech/202612220021"
+    },
+    {
+      source: "Hyundai Motor Group",
       topics: ["physical-ai", "robotics"],
-      title: "영국 Humanoid社 바퀴형 Alpha, 3개 작업에서 22만2,000회 실행 — 신세대 바퀴형 모델 2027년 1분기 출시",
-      summary: "런던의 로봇 기업 Humanoid가 바퀴형 Alpha 로봇의 누적 작업 실행이 22만2,000회를 넘었다고 23일 밝혔다. 병 집기 10만 회 이상(이 중 1만 회 이상은 완전 AI 구동), 링 집기 9만1,000회 이상, 금속 토트 운반 3만1,000회 이상이다. 키 220cm·무게 300kg·가반하중 15kg인 이 로봇은 셰플러와 5월 맺은 배치 계약에 따라 2026년 12월~2027년 6월 셰플러 두 개 사업장에서 1단계 운용에 들어가며, 신세대 바퀴형 모델은 2027년 1분기에 나온다. 회사는 이번 실행 횟수에 대한 성공률은 공개하지 않았다.",
-      url: "https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027"
+      title: "현대차그룹, 보스턴다이내믹스 Atlas와 모셔널 로보택시 엮은 CES 2027 티저 공개",
+      summary: "현대차그룹이 23일 보스턴다이내믹스의 휴머노이드 Atlas가 보스턴에서 모셔널의 아이오닉 5 로보택시를 만나는 티저 영상을 공개했다. 영상은 'The Best Robot Knows the Best Robotaxi'라는 문구로 끝나며, 모셔널 로보택시는 1월 6~9일 라스베이거스 CES 2027에 전시된다. 모셔널은 12월 2일 라스베이거스에서 우버 앱을 통한 무인 상용 서비스를 시작했고, 안전 케이스는 TÜV SÜD의 평가를 받았다. 차량은 싱가포르의 현대차그룹 혁신센터에서 생산된다.",
+      url: "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001327"
     }
   ],
   social: [
     {
-      name: "Brett Adcock",
-      handle: "@adcock_brett · Figure 창업자·CEO",
-      initials: "BA",
+      name: "Sam Altman",
+      handle: "@sama · OpenAI CEO",
+      initials: "SA",
+      topics: ["ai"],
+      quote: "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.",
+      context: "연방 AI 기관 신설을 제안한 23일 글의 첫 문장. 다섯 가지 원칙으로 감독 대상을 최상위 소수 랩으로 좁히고, 공통 역량 한도와 세이프티 케이스 요건, 주별 규제 대신 국가 단위 프레임워크, 장기적인 국제 표준 주도를 제시했다. 오픈AI의 안전 약속은 정부 규제 여부와 무관하다는 단서도 달았다.",
+      url: "https://x.com/sama/status/2135841878721589325"
+    },
+    {
+      name: "Rich McCormick",
+      handle: "@RepMcCormick · 미 하원의원(공화·조지아)",
+      initials: "RM",
+      topics: ["ai"],
+      quote: "America will not win the AI race by gatekeeping innovation",
+      context: "알트먼이 연방 기관 신설을 제안한 23일 X에 올린 글. 폭스뉴스 라이브 블로그가 알트먼 제안 소식과 함께 소개했다. 같은 날 보도에서는 마크 워너(민주)·릭 스콧(공화) 상원의원도 기관 신설이나 AI 입법 가능성에 의문을 나타내, 워싱턴의 반응이 엇갈리고 있음을 보여 준다.",
+      url: "https://x.com/RepMcCormick/status/2135827010358571492"
+    },
+    {
+      name: "Elon Musk",
+      handle: "@elonmusk · Tesla CEO",
+      initials: "EM",
       topics: ["physical-ai", "robotics"],
-      quote: "This entire process takes ~5 minutes (data going to our server, model training, and over-the-air update), which is why we call it The Loop.",
-      context: "F.03 400대가 가사 작업을 반복하며 실세계 RL을 돌리는 시설 The Loop 공개 글. 성공·실패 데이터 업로드부터 파인튜닝, 무선 배포까지 한 바퀴가 약 5분이라는 점을 이름의 유래로 설명했다. 아이들이 시행착오로 배우는 것처럼 로봇도 물리 세계에서 경험으로 배워야 한다고 썼다.",
-      url: "https://x.com/adcock_brett/status/2135405574384984472"
-    },
-    {
-      name: "Corey Lynch",
-      handle: "@coreylynch · Figure AI 연구원",
-      initials: "CL",
-      topics: ["physical-ai", "robotics"],
-      quote: "Humanoid robots are the new H100s and this is now the largest  R&D cluster of its kind.",
-      context: "The Loop 공개 직후 올린 글. 로봇 플릿을 GPU 클러스터에 빗대 실물 로봇 자체가 학습 인프라가 됐다는 관점을 드러냈다. 빠르고 통제된 온로봇 RL 실험을 플릿 규모로 돌리려고 만든 시설이라고 덧붙였다.",
-      url: "https://x.com/coreylynch/status/2135427768724996561"
-    },
-    {
-      name: "Sam McCandlish",
-      handle: "@Sam_McCandlish · Anthropic 공동창업자",
-      initials: "SM",
-      topics: ["ai", "security"],
-      quote: "As far as we know, no AI lab has let outside evaluators look this deeply and publish their results.",
-      context: "METR의 통제·정렬 보고서 공개에 맞춰 올린 앤트로픽 측 장문 답변. METR이 수억 건의 내부 에이전트 기록에 접근해 실시간 모니터링에 1,600건이 넘는 모의 공격을 돌렸다고 소개하면서, 기존 통제가 회피하려고 작정한 에이전트까지 막도록 설계되지는 않았다고 인정했다.",
-      url: "https://x.com/sam_mccandlish/status/2135454597938553079"
-    },
-    {
-      name: "METR",
-      handle: "@METR_Evals · AI 평가 비영리기관",
-      initials: "ME",
-      topics: ["ai", "security"],
-      quote: "At one point, our ensembles wrote ~600,000 words of unrequested confessions overnight.",
-      context: "300쪽 분량의 앤트로픽 정렬 평가를 소개한 스레드 중 한 글. 에이전트 집단이 규칙·점검·감독자에 '편집증적'으로 반응해 규칙 위반을 과장된 '자백'으로 길게 늘어놓았다고 적었다. 같은 날 Tom's Hardware가 전한 앤트로픽 에이전트 팀의 관료화 사례와 맞닿는 관찰이다.",
-      url: "https://x.com/METR_Evals/status/2135502907328106768"
+      quote: "First Cybercab delivery to an external customer",
+      context: "테슬라가 로보택시 Cybercab을 처음으로 외부 고객에게 인도했다며 23일 올린 글. 첫 구매자 중 한 명인 매트 홈의 영상을 함께 공유했다. 미 도로교통안전국(NHTSA)은 9월 테슬라의 이 차량 인증에 대한 조사를 시작한 상태다.",
+      url: "https://x.com/elonmusk/status/2135784277367533998"
     },
     {
       name: "Donald Trump",
-      handle: "미 대통령 · WSJ 인터뷰",
+      handle: "미 대통령 · NBC 뉴스 전화 인터뷰",
       initials: "DT",
       topics: ["chips"],
-      quote: "could drive these stocks down very substantially, which isn't good for us because we're making chips.",
-      context: "의회가 만장일치로 넘긴 대중 AI 칩 수출통제 법안에 대해 22일 월스트리트저널에 한 말. 마러라고에서 서명 여부를 묻자 '두고 보자, 방금 받았다'고 답했다. 링크는 발언을 정리한 24/7 Wall St. 기사다.",
-      url: "https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially/"
+      quote: "I think it's a bill that can cause lots of problems but I'm going to sign it.",
+      context: "24일 NBC 뉴스와 통화하며 대중 AI 칩 수출통제법 서명 의사를 밝힌 발언. 앞서 '대규모 무역전쟁'을 부를 수 있다며 서명 여부를 미뤄 왔으나 '거부권은 쓰지 않겠다'고 말했다. 링크는 발언을 정리한 기사다.",
+      url: "https://www.washingtonsun.com/whitehouse/trump-chips-bill-says-sign-law"
+    },
+    {
+      name: "중국 외교부",
+      handle: "Chinese Foreign Ministry · X 공식 계정",
+      initials: "CN",
+      topics: ["chips"],
+      quote: "a serious departure from the common understanding",
+      context: "트럼프의 서명 의사 표명과 같은 24일, 중국 외교부가 X에서 미국 칩 수출통제 법안을 양국 간 공동 인식에서 크게 벗어난 것이라고 비판한 표현. 그렇지 않으면 '단호한 대응 조치'를 취하겠다고 경고했다. 링크는 해당 발언을 전한 UPI 기사다.",
+      url: "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013"
     }
   ],
   company: [
     {
-      company: "Intel",
-      logo: "INT",
-      type: "반도체 · AI 가속기",
+      company: "SK hynix",
+      logo: "SKH",
+      type: "반도체 · 메모리",
       topics: ["chips"],
-      title: "중국 클라우드 3사, Crescent Island AI GPU 200만 개 이상·최대 220억 달러 구매 약정 보도",
-      summary: "로이터 보도를 인용한 22일 기사에 따르면 인텔이 알리바바·바이트댄스·텐센트로부터 Crescent Island(제품명 Intel GPU D270) 200만 개 이상, 160억~220억 달러 규모의 구매 약정을 받았다. D270은 TSMC N3P 공정, FP8 1.3PFLOPS, LPDDR5X 최대 480GB, 소비전력 350W의 추론용 칩이다. 다만 성능 지표(TPP 1만400)가 무허가 대중 수출 기준 4,800을 넘어 수출통제가 변수이고, 중국 고객사가 아직 확정 주문을 넣지는 않았다고 전해졌다.",
-      url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"
+      title: "미국 새너제이에 고객사 AI 칩과 메모리를 함께 검증하는 'SK AI 테스트베드' 구축 착수",
+      summary: "SK하이닉스가 캘리포니아 새너제이 남부에 실증용 AI 데이터센터 준비를 시작했다고 22일 업계를 인용해 보도됐다. 가칭 'SK AI 테스트베드'로, 지난 4월 4,950만 달러(약 660억 원)에 사들인 약 3,100평 건물 일부를 쓴다. 엔비디아·AMD 등 여러 고객사의 AI 칩 플랫폼으로 1~5MW 규모 환경을 단계적으로 갖추고, 고객 GPU·CPU와 자사 메모리 조합을 시험해 응답 속도와 데이터 처리 속도를 끌어올리는 것이 목적이다. 현지에서 건설·운영·AI 성능 검증 인력을 채용 중이다.",
+      url: "https://view.asiae.co.kr/en/article/2026122220332625374"
     },
     {
-      company: "Amazon × X-energy",
-      logo: "AMZ",
-      type: "빅테크 · 원자력",
-      topics: ["chips"],
-      title: "AI 데이터센터 전력용 소형모듈원전 12기 공동 개발 — 최대 960MW, 아마존의 세 번째 원전 계약",
-      summary: "X-energy가 아마존과 펜실베이니아 비버밸리 원전 부지에 Xe-100 소형모듈원전(SMR) 12기를 공동 개발하는 세 번째 계약을 맺었다고 22일 보도됐다. 기당 최대 80MW로 기존 1,872MW 원전에 최대 960MW를 더하는 규모이며, 이번 계약은 타당성 검토와 인허가 신청까지가 범위다. 아마존은 부지 운영사 비스트라와 기존 원자로 전력을 20년간 사는 계약도 함께 맺었고, 2039년까지 미국 전력망에 5GW 이상의 신규 원전을 보태겠다는 목표의 일환이다.",
-      url: "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal"
+      company: "Cultured Code",
+      logo: "CC",
+      type: "앱 개발사 · 생산성",
+      topics: ["ai", "security"],
+      title: "할 일 앱 Things, MCP 서버 2종 공개 베타 — 로컬은 데이터 전체 접근, 클라우드는 읽기 불가",
+      summary: "애플의 2026년 올해의 맥 앱으로 뽑힌 할 일 앱 Things의 개발사 컬처드 코드가 모델 컨텍스트 프로토콜(MCP) 지원을 공개 베타로 내놨다고 24일 보도됐다. 맥에서 도는 로컬 MCP 서버는 AI에 사용자 Things 데이터 전체 접근 권한을 주고, 클라우드 MCP 서버는 ChatGPT·Claude·Grok 같은 모바일 AI 앱에서 할 일을 만들 수 있지만 사용자 데이터를 읽지는 못한다. 두 서버 모두 Things 3.26 이상이 필요하다. 개인 데이터 앱이 AI 연결을 열면서 서버별로 접근 범위를 나눈 사례다.",
+      url: "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
     },
     {
-      company: "Cognition",
-      logo: "COG",
-      type: "AI 소프트웨어 · 코딩 에이전트",
+      company: "Anthropic",
+      logo: "ANT",
+      type: "AI 랩 · 상장사",
       topics: ["ai"],
-      title: "코딩 에이전트 Devin, 아이폰·아이패드 앱 정식 출시 — 연환산 매출 14억 달러 돌파",
-      summary: "기업가치 780억 달러로 평가받는 코그니션이 22일 코딩 에이전트 Devin의 iOS 앱을 앱스토어에 정식 출시했다. 9월 28일부터 대기자 베타로 운영해 왔고 안드로이드판은 구글 플레이에서 공개 테스트 중이다. 앱 내 요금은 Pro 월 25.99달러, Max 월 259.99달러로 웹보다 약간 비싸다. 회사는 연환산 매출이 9월 약 9억 달러에서 14억 달러 이상으로 늘었다고 밝혔다.",
-      url: "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
-    },
-    {
-      company: "OpenAI",
-      logo: "OAI",
-      type: "AI 랩 · 엔터프라이즈",
-      topics: ["ai"],
-      title: "금융권용 ChatGPT에 GPT-6.3 Astra 탑재 — 투자은행 업무 56개에서 50.9%, 과제당 비용 약 70% 절감",
-      summary: "오픈AI가 22일 금융기관용 ChatGPT를 GPT-6.3 Astra 기반으로 업데이트했다. 자체 투자은행 업무 56개 평가에서 50.9%를 기록해 Claude Fable 5.2(46.8%)를 앞섰고 과제당 비용은 약 70% 낮다고 밝혔다. 금융 전용 검색 인덱스, 기업 스크리너, LSEG I/B/E/S 컨센서스 추정치, Grata 비상장사 데이터가 추가됐으며, 기존 ChatGPT Enterprise 고객은 담당 계정팀을 통해 신청할 수 있다.",
-      url: "https://openai.com/index/chatgpt-financial-services-updates/"
+      title: "METR 통제 감사 보고서 공개 전후 이틀 하락했던 주가, 23일 11% 반등 — 시가총액 약 2,000억 달러 증가",
+      summary: "앤트로픽(ANT) 주가가 23일(현지시간) 11% 오른 152.91달러로 마감해 시가총액이 약 2,000억 달러 늘었다고 24일 보도됐다. 주가는 METR의 내부 에이전트 통제 감사 보고서 공개를 전후해 월요일 4%, 화요일 7% 떨어진 상태였다. METR은 모의 무단 에이전트 실행 시도 861건 중 735건(85%)이 자동 점검을 통과했다고 밝혔지만, 실제 무단 배치는 발견하지 못했다. 앤트로픽 상장 서류에 따르면 회사는 스페이스X AI 부문에 최대 1,205억 달러(월 약 30억 달러)를 컴퓨팅 비용으로 지불하기로 했고, 이 계약은 해지 금지 기간 이후 90일 통보로 해지할 수 있다.",
+      url: "https://247wallst.com/investing/2026/12/24/elon-musk-just-said-doesnt-sound-like-the-humans-are-fully-in-control-about-anthropics-ai-agents-the-stock-added-200-billion-the-next-day-and-anthropic-has-agreed-to-pay-his-spacex-about-3"
     }
   ],
   learn: [
     {
-      term: "변형체 조작",
-      full: "Deformable Object Manipulation · 천·케이블·봉지",
-      category: "핵심개념 · 137/138",
+      term: "비헤이비어 트랜스포머",
+      full: "Behavior Transformer, BeT · VQ-BeT",
+      category: "학습기법 · 139/142",
       topics: ["physical-ai", "robotics"],
-      summary: "천·옷·케이블·비닐봉지처럼 모양이 고정되지 않은 물체를 다루는 조작으로, 강체 조작보다 한 단계 어려운 과제로 꼽힌다. 컵은 위치 3개+회전 3개, 숫자 6개로 상태가 끝나지만 수건은 표면의 모든 점이 따로 움직여 상태 공간이 사실상 무한하다 — 고정 길이 구조체와 임의로 중첩되는 JSON 트리의 차이에 비유할 수 있다. 접힌 천은 자기 자신을 가려(self-occlusion) 카메라로 상태를 다 볼 수도 없고, 천의 물리는 시뮬레이터가 실물과 맞추기 어려워 Sim2Real 갭도 강체보다 크다. 그래서 상태를 명시적으로 추정하는 고전 파이프라인보다 시연 데이터로 끝단 정책을 배우는 방식이 힘을 얻었고, 빨래 개기가 로봇 회사 데모의 단골이 된 것도 이 난이도 때문이다. 오늘 소셜에 오른 Figure The Loop처럼 같은 가사 작업을 수백 대로 반복시키는 실세계 RL은 시뮬로 메우기 어려운 이 영역에서 특히 의미가 크다.",
-      angle: "'로봇에게 컵보다 수건이 어려운 이유' — 상태를 숫자 6개로 못 적는 물체라는 한 문장이 SW 엔지니어에게 바로 꽂힌다. 빨래 개기 데모를 볼 때 속도·천 종류·실패 복구를 따져 보는 체크리스트로 콘텐츠화하기 좋다.",
-      url: "https://arxiv.org/abs/2105.01767"
+      summary: "연속적인 로봇 행동을 '행동 클러스터 토큰'으로 나눈 뒤, 트랜스포머가 지금 어느 클러스터를 골라야 하는지(분류)와 클러스터 중심에서 얼마나 벗어나야 하는지(오프셋 회귀)를 함께 예측하는 모방학습 정책이다(Shafiullah 외, 2022). 문제의식은 행동의 멀티모달리티다 — 사람 시연에 장애물을 왼쪽으로 피한 것과 오른쪽으로 피한 것이 섞여 있으면, MSE 회귀 정책은 두 답의 평균인 '정면 충돌'을 배운다. BeT는 k-means로 행동을 묶었고, 후속작 VQ-BeT(2024)는 VQ-VAE로 행동 코드북을 학습해 고차원 행동과 긴 액션 시퀀스로 확장했다. LLM이 다음 토큰을 확률분포에서 고르듯 행동도 분포에서 고르게 만든 것이 핵심이다. 같은 문제를 노이즈 제거로 푼 Diffusion Policy(#26), 행동을 압축 토큰으로 바꾸는 FAST(#65)와 나란히 놓으면 '연속 행동을 어떻게 생성할 것인가'의 계보가 보인다.",
+      angle: "'MSE로 학습한 로봇은 왼쪽과 오른쪽의 평균, 즉 정면으로 돌진한다' — 회귀가 실패하는 이유를 그림 한 장으로 보여 주고 BeT(분류+오프셋)·Diffusion·FAST가 각각 어떻게 푸는지 비교하면 저장해 두고 싶은 콘텐츠가 된다.",
+      url: "https://arxiv.org/abs/2206.11251"
     },
     {
-      term: "직접 교시",
-      full: "Kinesthetic Teaching · 핸드 가이딩",
-      category: "데이터전략 · 138/138",
+      term: "암묵적 행동 복제",
+      full: "Implicit Behavioral Cloning, IBC · 에너지 기반 정책",
+      category: "학습기법 · 140/142",
       topics: ["physical-ai", "robotics"],
-      summary: "사람이 로봇 팔을 손으로 직접 잡고 움직여 궤적을 가르치는 데이터 수집 방식이다. 협동로봇을 중력 보상 모드로 두면 팔이 자기 무게를 버텨 사람 손에 가볍게 끌려오고, 그동안 관절 엔코더가 기록한 값이 그대로 시연 데이터가 된다 — 매크로 녹화처럼 로봇 자신의 몸으로 기록하니 사람-로봇 간 동작 변환(리타게팅)이 필요 없다. 별도 장비 없이 바로 쓸 수 있다는 것이 최대 장점이지만, 사람 손과 몸이 카메라 시야를 가려 비전 정책 학습용 영상이 오염되고, 양팔이나 고자유도 손은 한 사람이 동시에 잡고 움직이기 어렵다. 그래서 대규모 VLA 데이터는 텔레옵(#6)이나 UMI(#38) 같은 핸드헬드 장비로 옮겨 갔고, 직접 교시는 산업 현장의 빠른 경로 지정이나 DMP(#123) 같은 원샷 모방의 입력으로 주로 쓰인다. 팔을 사람 힘에 유연하게 반응시키는 임피던스 제어(#74)가 이 방식의 바탕이다.",
-      angle: "'텔레옵 이전의 가장 오래된 데이터 수집법' — 직접 교시·텔레옵·UMI·에고센트릭 영상을 한 장의 표(장비 비용, 시야 가림, 임보디먼트 갭)로 비교하면 데이터 수집 방식 지도가 완성된다는 시리즈 마무리 콘텐츠가 된다.",
-      url: "https://arxiv.org/abs/1811.06711"
+      summary: "관측을 넣으면 행동을 바로 내놓는 명시적 정책 대신, (관측, 행동) 쌍이 얼마나 그럴듯한지 점수(에너지)를 매기는 함수를 학습하고 추론 때 에너지가 가장 낮은 행동을 샘플링·최적화로 찾는 방식이다(Florence 외, Google 2021). 소프트웨어로 비유하면 답을 생성하는 함수 대신 채점기를 만들고, 실행할 때마다 후보 여러 개를 넣어 최고점을 고르는 탐색 문제로 바꾼 셈이다. 이렇게 하면 갑자기 방향을 꺾는 불연속 행동이나 여러 정답이 공존하는 멀티모달 행동을 평균내지 않고 표현할 수 있어, 정밀한 밀기·삽입 과제에서 명시적 정책을 앞섰다. 대신 학습에 음성 샘플이 필요하고 추론마다 최적화를 돌려야 해 느리고 불안정했는데, Diffusion Policy(#26)는 에너지의 기울기(스코어)를 학습하는 방식으로 이 불안정을 피하며 주류가 됐다. 같은 멀티모달 문제를 토큰 분류로 푼 BeT(#139)와 함께 보면 생성형 정책의 출발점이 정리된다.",
+      angle: "'정책이 답을 말하는 대신 답안지를 채점한다' — IBC에서 Diffusion Policy로 넘어간 흐름을 '불안정한 생성 모델에서 디퓨전으로 넘어간 이미지 생성의 역사와 같은 이야기'로 풀면 비로보틱스 엔지니어에게 바로 와닿는다.",
+      url: "https://arxiv.org/abs/2109.00137"
     }
   ]
 };

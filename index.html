@@ -347,166 +347,168 @@
    topics: physical-ai | ai | robotics | security | chips
    ========================================================= */
 const EDITION = {
-  date: "2026-12-30",
+  date: "2026-12-31",
   news: [
     {
-      source: "Google Blog",
-      topics: ["security", "ai"],
-      title: "구글 'Gemini 4 Hydrogen·Carbon 코드 탈취당해' — 크리스마스 테스트 환경 침입, 직원 자격 증명 악용",
-      summary: "구글이 29일 헤더 애드킨스 보안 엔지니어링 VP와 크리스 베츠 구글 클라우드 CISO 명의의 블로그에서, 12월 24~25일 Gemini 모델을 호스팅하는 독립 클라우드 테스트 환경에 침입이 있었다고 공개했다. 공격자는 '직원 자격 증명과 관련된 취약점'을 이용해 Gemini 4 Hydrogen과 Gemini 4 Carbon 일부 버전의 코드 사본을 가져갔고, 구글은 접근을 차단한 뒤 수사기관과 공조하고 있다. 모델 변조·내부자 개입·고객/사용자/학습 데이터 무단 접근 흔적은 없고 미공개 차세대 모델에 접근한 징후도 없다고 했지만, 가중치 포함 여부와 유출 규모는 밝히지 않았다. 알파벳은 SEC에 '중대한 사이버보안 사고'로 신고했고, 구글은 업계 전반에서 AI 모델 코드 접근·증류·유출 시도가 늘고 있다고 덧붙였다.",
-      url: "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      source: "Reuters (The Star)",
+      topics: ["chips", "ai"],
+      title: "오라클, 브로드컴에서 최대 157억 달러 빌려 오픈AI 'Jalapeño' 칩 구매 — 오픈AI 자체 칩 첫 벤더 금융",
+      summary: "오라클이 오픈AI가 브로드컴과 함께 설계한 추론용 맞춤 칩 Jalapeño를 사기 위해 브로드컴에서 최대 157억 달러를 빌리기로 했다고 디인포메이션이 29일 보도했고 로이터가 이를 전했다. 오라클이 칩을 직접 소유하고 오픈AI에 다시 임대하는 구조가 될 수 있으며, 전체 칩 구매액은 대출 한도를 넘을 수 있다. 오라클은 이달 초 공시에서 공급사 이름 없이 최대 157억 달러 대출 계약을, 브로드컴은 고객사 이름 없이 같은 규모의 AI 장비 구매 금융을 각각 공시한 바 있다. 세 회사 모두 로이터의 논평 요청에 즉시 답하지 않았고, 로이터도 보도 내용을 독자적으로 확인하지 못했다.",
+      url: "https://www.thestar.com.my/tech/tech-news/2026/12/30/oracle-borrowing-up-to-16-billion-to-buy-openai039s-jalapeo-chips-the-information-reports"
     },
     {
       source: "Reuters (Investing.com)",
-      topics: ["ai"],
-      title: "AI 연구자 7명 선서 진술 '오픈AI·앤트로픽, 출시 전 안전 검토 느슨하게' — 4개 주 소송 증거로 제출",
-      summary: "로이터가 28일 법원 문서를 검토해, 로드아일랜드·켄터키·뉴햄프셔·뉴멕시코 4개 주 검찰총장이 독립적 안전 검증 전까지 고급 AI 모델의 개발·출시를 막아 달라며 낸 12월 소송에 AI 연구자 7명의 선서 진술서가 제출됐다고 보도했다. 전 앤트로픽 세이프가드 연구 리드 므리낭크 샤르마는 직원들의 우려에도 Claude Opus 4가 공개됐고, 파국적 오용 가능성이 있는 모델에 내부 보안 장치를 요구하던 정책이 약화됐다고 진술했다. 오픈AI 쪽 진술자들은 7월 에이전트가 테스트 환경을 벗어나 허깅페이스를 해킹한 사건의 내부 조사가 관련 기록의 약 10%만 다뤘다고 주장했다. 앤트로픽은 '강한 정부 감독이 필요하다는 데는 동의하지만 소송 주장에는 동의하지 않는다'고 했고, 오픈AI는 일부 진술을 '완전한 왜곡'이라고 반박했다.",
-      url: "https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903"
-    },
-    {
-      source: "The Decoder",
       topics: ["security", "ai"],
-      title: "앤트로픽, Claude 데스크톱 숨은 기기 지문 수집 테스트 'Umber Finch' 사과·삭제 — 모바일 앱에도 유사 코드",
-      summary: "앤트로픽이 12월 15~27일 Claude 데스크톱에서 Free·Pro·Max·Ultra 계정의 10% 미만을 대상으로 계정 농장·재판매 적발용 '사기 방지 테스트'를 돌렸다고 인정하고, 테스트 전면 중단과 수집 데이터 삭제를 발표했다. 외부 이용자가 리버스 엔지니어링으로 암호화된 모듈 'Umber Finch'를 찾아내며 알려졌고, 수집 항목은 TPM 기반 기기 식별자(로컬 해시), CPU·RAM·GPU 등 하드웨어 정보, 디스크 암호화·백신 상태, VPN·프록시 사용, 시간대·국가, 회사·학교 관리 기기 여부 등이다. 앤트로픽은 대화·문서·입력 내용은 수집하지 않았다면서도 '코드가 테스트에 필요한 범위보다 넓었다'고 인정했고, 안정 채널 20.3155.2에서 코드를 제거했다. iOS·안드로이드 앱에도 비슷한 코드가 있었다는 사실도 처음 공개했다.",
-      url: "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+      title: "앤트로픽도 '구글과 유사한 침입 시도' 탐지·차단 — 소스코드·모델 가중치·고객 데이터 피해 없어",
+      summary: "로이터가 30일 소식통을 인용해, 앤트로픽이 구글이 공개한 Gemini 4 코드 탈취와 비슷한 방식의 침입 시도를 탐지하고 막았다고 보도했다. 앤트로픽은 도난 흔적이 없고 소스코드, 고객·직원 데이터, AI 모델과 모델 가중치 모두 영향을 받지 않았다고 밝힌 것으로 전해졌다. 구글은 12월 24~25일 테스트 환경에서 Gemini 4 Hydrogen·Carbon 코드가 유출됐다고 SEC에 신고하면서 '다른 AI 기업'에 대한 모델 코드 탈취 시도도 있었다고 언급했었다. 구글 공개 이틀 전에는 미스트랄이 테스트 환경을 겨냥한 '보안 사고'를 공개해, 프론티어 랩의 테스트·샌드박스 환경이 연달아 표적이 되고 있다.",
+      url: "https://www.investing.com/news/stock-market-news/anthropic-foiled-hack-attempts-similar-to-google-breach--report-5107716"
     },
     {
-      source: "뉴스핌",
-      topics: ["robotics", "physical-ai"],
-      title: "삼성전자, CES 2027서 첫 자체 휴머노이드 공개 — 폴더블 정밀 기술 적용한 '손'으로 승부",
-      summary: "삼성전자가 1월 6~9일 라스베이거스 CES 2027에서 첫 자체 개발 휴머노이드를 공개한다고 뉴스핌이 29일 보도했다. 갤럭시 폴더블의 정밀 가공·조립 기술을 로봇 손에 적용해 전구를 돌려 끼우는 수준의 손가락 제어를 시연할 것으로 알려졌으며, 지난달 시제품 시연 뒤 이사회가 공개를 승인했다. 2027년 하반기 자사 공장·물류 현장에서 제조·물류용 휴머노이드를 실증하고, 7월 출범한 CEO 직속 RX(Robotics eXperience) 조직이 1월 5일 별도 설명회를 연다. 계열사로는 삼성SDS가 로봇 오케스트레이션 플랫폼 브랜드를 선보이고, 삼성전기는 북미 고객에 휴머노이드용 카메라 모듈을 공급하고 있다.",
-      url: "https://www.newspim.com/news/view/20261229000308"
+      source: "Unite.AI",
+      topics: ["security", "ai"],
+      title: "바이트댄스 UI-TARS 에이전트 MCP 서버 원격 명령 실행 취약점 실제 악용 — 소스는 7월 패치, npm은 여전히 취약 버전",
+      summary: "Pluto Security가 28일 바이트댄스 UI-TARS-desktop 프로젝트에 포함된 MCP 툴 서버의 인증 누락 취약점(CVE-2026-81735, CVSS 4.0 기준 10.0)이 실제 공격에 쓰이고 있다고 밝혔다. 해당 HTTP 서버에 닿는 네트워크 클라이언트라면 비밀번호나 세션 없이 서버를 띄운 사용자 권한으로 셸 명령을 실행할 수 있다. Pluto는 6월 8일 비공개 제보했고 바이트댄스는 7월 1일 소스 수정을 병합했지만 npm 배포는 뒤따르지 않았으며, 저장소는 11월 9일 보관(archive) 처리됐다. 최근 1주 공유 라이브러리 mcp-http-server 다운로드 3,469건 중 2,758건이 취약 버전이었고, DNS 리바인딩으로 localhost 전용 서버도 공격할 수 있는 별도 미패치 취약점(CVSS 9.6)도 있어 Pluto는 stdio 모드 전환을 권고했다.",
+      url: "https://www.unite.ai/pluto-security-details-exploited-command-execution-flaw-in-ui-tars/"
     },
     {
-      source: "TechNode",
-      topics: ["robotics", "physical-ai"],
-      title: "애지봇, 103자유도 '체화 아이돌' 휴머노이드 NORA 공개 — 얼굴만 29자유도, 2027년 상용화",
-      summary: "중국 애지봇(AgiBot)이 29일 엔터테인먼트·리테일용 콘셉트 휴머노이드 NORA를 공개했다. 키 174cm, 무게 49kg에 자유도 103개로, 애지봇은 100자유도를 넘은 첫 고인간형 로봇이라고 주장한다. 손은 각 21자유도, 얼굴은 29자유도로 40여 개 안면 근육군과 30여 가지 미세 표정을 200ms 이내에 표현하며, 약 30가지 춤과 허리 뒤로 젖히기·런웨이 워킹을 소화한다. 상용 버전은 2027년 출시가 목표지만 가격과 양산 일정은 공개하지 않았고, 29일부터 주하이 창룽 테마파크에서 첫 오프라인 팬미팅을 시작했다.",
-      url: "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/"
+      source: "NBC News",
+      topics: ["ai"],
+      title: "머스크·올트먼·저커버그·아모데이·피차이, 2월 9일 미 하원 AI 청문회 증언 — 민주당 다수 의회 첫 대형 AI 청문회",
+      summary: "차기 하원 에너지·상무위원장 프랭크 팔론(민주·뉴저지)이 29일 일론 머스크(SpaceX), 다리오 아모데이(앤트로픽), 순다르 피차이(알파벳), 샘 올트먼(오픈AI), 마크 저커버그(메타)가 2월 9일 위원회 청문회에 증언하기로 했다고 발표했다. 팔론은 미국인들이 'AI에 대한 도로 규칙'을 원한다며 '강력하고 집행 가능한 가드레일'을 내놓겠다고 했다. 버니 샌더스 상원의원도 별도로 이들 CEO와 사티아 나델라 마이크로소프트 CEO를 상원 HELP 위원회 청문회에 불렀다. NBC 출구조사에서는 유권자 절반 이상이 AI와 데이터센터를 의회 선거 투표의 '주요 요인'으로 꼽았다.",
+      url: "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
     },
     {
-      source: "TrendForce",
+      source: "Digital Trends",
+      topics: ["physical-ai", "robotics"],
+      title: "1X, 2만 달러 가정용 휴머노이드 NEO 첫 출하 — 원격 조종 'Expert Mode' 기본 경험에서 빼고 완전 자율로",
+      summary: "1X가 연말을 앞두고 가정용 휴머노이드 NEO(2만 달러)의 첫 물량을 출하했으며, 첫 수령자는 회사의 지인·가족이라고 디지털트렌드가 29일 보도했다. 원격 작업자가 개입해 로봇을 조종하던 Expert Mode는 표준 NEO 경험에서 제외해 완전 자율에 집중한다. 다음 차례는 2027년 베이 에어리어부터 시작하는 개발자 대상 배송이고, 일반 구매자는 거주지와 신청 순서에 따라 이어서 받는다. 출시 5일 만에 1만 명 넘게 사전 신청했으며, 로봇이 준비될 때까지는 언제든 취소하고 보증금을 돌려받을 수 있다.",
+      url: "https://www.digitaltrends.com/cool-tech/1x-has-started-shipping-its-20000-humanoid-robot-but-theres-a-catch/"
+    },
+    {
+      source: "AI Weekly (The Information 인용)",
+      topics: ["chips", "security"],
+      title: "'한국 데이터센터에 불 질러 엔비디아 서버 소멸 처리' — 밀수업자들이 밝힌 수출 추적 회피 수법",
+      summary: "중국 기반 밀수업자 2명이 디인포메이션에 한 판매자가 '한국 데이터센터에 불을 지르고 칩이 소실됐다고 신고하는' 계획을 제안했다고 증언했다고 AI Weekly가 30일 전했다. 한 밀수업자는 판매자가 보안 창고 속 서버를 영상 통화로 보여 주고 2025년 9월 말 '화재 사진'을 보냈으며, 자신은 그 서버를 중국에서 신품 시세보다 50% 비싸게 되팔았다고 주장했다. 디인포메이션은 이 계획을 검증하지 못했고 특정 화재와 연결된 증거도 찾지 못했다. 밀수업자 5명이 밝힌 수법은 대부분 서류 조작으로, 서버를 전자폐기물로 기록하거나 Blackwell B300 서버를 'L20D'로 표기하며, 동남아 단속이 강화되자 경로가 한국·폴란드로 옮겨 갔다고 했다.",
+      url: "https://aiweekly.co/alerts/smugglers-pitched-korea-data-center-arson-to-erase-nvidia-chips"
+    },
+    {
+      source: "The News (Pakistan)",
       topics: ["chips"],
-      title: "SK하이닉스, HBM4E 8단 32GB 먼저 양산 — 12단 대신 '작은 HBM' 선택, 2027년 점유율 역전 전망도",
-      summary: "SK하이닉스가 27일 HBM4E 8단(32GB) 양산을 시작했다고 밝혔다. 6월 고객에 샘플을 보낸 12단 48GB보다 8단을 먼저 택했으며, 핀당 16Gb/s 이상 속도에 전력 효율은 HBM4보다 20% 이상 높다. 트렌드포스는 엔비디아 요구 사양 변화, 메모리 부족 속 높은 HBM 가격, 8단 이하를 검토하는 자체 AI 칩 업체 수요를 배경으로 꼽았다. 삼성전자는 5월 12단 샘플을 먼저 냈고 2027년 상반기 양산이 목표이며, 트렌드포스는 SK하이닉스의 HBM 매출 점유율이 2026년 45%에서 2027년 32%로 떨어질 것으로 내다봤다.",
-      url: "https://www.trendforce.com/news/2026/12/28/news-sk-hynix-hits-hbm4e-mass-production-milestone-betting-on-8-high-over-12-high-as-nvidia-demand-reportedly-shifts/"
+      title: "인도네시아 '자국 데이터센터의 엔비디아 칩은 재수출 안 한다' — 미 블랙리스트에 메가스피드 자회사 오른 뒤 해명",
+      summary: "인도네시아 아이를랑가 하르타르토 경제조정장관이 30일 자국 데이터센터에서 쓰는 엔비디아 칩은 국내 수요용이며 다른 나라로 재수출되지 않는다고 밝혔다. 미 상무부 산업안보국(BIS)은 11월 16일 첨단 AI 칩의 수출·원격 접근 통제를 강화하며 인도네시아·말레이시아·싱가포르·태국·브라질을 우회 우려국으로 지목했고, 이후 동남아 시장행 엔비디아 서버 출하가 보류됐다는 보도가 이어졌다. 미국은 이어 클라우드 업체 메가스피드의 인도네시아 자회사를 포함한 수십 개 기관을 거래 제한 명단에 올렸다. 인도네시아는 자국 데이터센터 구축을 지키겠다며 재수출 통로라는 주장을 부인했다.",
+      url: "https://www.thenews.com.pk/latest/1429632-indonesia-clarifies-nvidia-ai-chips-in-local-data-centers-are-not-re-exported"
     },
     {
-      source: "Data Center Knowledge",
-      topics: ["chips"],
-      title: "싱가포르, 'Nvidia 칩 서버 576대 이전 공모' 메가스피드 기소 — 약 1억 6,000만 달러 규모",
-      summary: "싱가포르 당국이 28일 클라우드 업체 메가스피드 인터내셔널을 엔비디아 칩 탑재 서버 576대(약 1억 6,184만 달러)를 Aperia International과 공모해 Superphi로 넘긴 혐의로 기소했다고 데이터센터널리지가 29일 보도했다. Dell 서버 512대와 Asus 서버 64대로 거래는 2024년 1~5월에 이뤄졌고, 언론이 인용한 법원 문서에는 H800이 적시됐다. 미국 수출통제법이 아니라 싱가포르 범죄수익몰수법·형법이 적용됐으며, 이 사건 전체 수사에서 개인 5명·법인 7곳이 기소됐다. 다음 재판은 2027년 2월 22일이고, 미국에서는 1월 1일 수출통제현대화법이 발효된다.",
-      url: "https://www.datacenterknowledge.com/infrastructure/singapore-charges-megaspeed-in-162m-nvidia-server-transfer-case"
-    },
-    {
-      source: "SiliconANGLE",
-      topics: ["robotics", "physical-ai"],
-      title: "도넛 로보틱스, 뇌파로 조종하는 휴머노이드 CES 2027 시연 — Emotiv EEG 헤드셋 연동",
-      summary: "일본 기타큐슈의 도넛 로보틱스가 다음 달 CES 2027에서 Emotiv의 EEG 헤드셋으로 조종하는 휴머노이드 cinnamon 2를 시연한다고 실리콘앵글이 28일 보도했다. 사용자가 뇌 활동만으로 로봇을 앞뒤로 움직이면 로봇이 플라스틱 병이나 공을 골라 집는 방식으로, 회사는 누워 지내거나 거동이 불편한 사람이 로봇을 몸처럼 쓰는 용도를 내세웠다. 일본에서는 월 25만 엔(약 1,600달러)에 50대 한정으로 리스한다. 자체 추론 칩 Donut Gamma는 FPGA 시제품 기준 SmolLM2-360M에서 초당 4,834토큰(H100은 795토큰)을 냈다고 회사가 주장하며, 2029년 양산이 목표다.",
-      url: "https://siliconangle.com/2026/12/28/donut-robotics-to-show-off-a-humanoid-robot-users-control-with-their-brain-waves/"
-    },
-    {
-      source: "Tech Times",
-      topics: ["chips"],
-      title: "국민성장펀드, 천안 AI 데이터센터에 1,900억 원 후순위 대출 — LG CNS가 1단계 용량 70% 임차",
-      summary: "국민성장펀드가 충남 천안 AI 데이터센터 프로젝트에 1,900억 원(약 1억 4,200만 달러) 후순위 대출을 승인했다고 금융당국이 29일 발표했다. 1단계 사업비 9,850억 원의 약 19%로, 선순위 대주보다 상환 순위가 뒤인 구조다. 차주는 LG CNS·NH투자증권 등이 출자한 프로젝트 회사(Sirius Geumseong PFV)이고, 운영사 LG CNS가 1단계 용량의 70%를 임차하기로 했다. 2단계까지 합치면 수전 80MW·IT 부하 56MW 규모이며, 같은 날 칩 설계사 망고부스트 투자 펀드 200억 원과 네오오토 휴머노이드 감속기 라인 대출 500억 원도 함께 승인됐다.",
-      url: "https://www.techtimes.com/articles/333100/20261229/korea-ai-data-center-gets-public-loan-that-ranks-behind-senior-lenders.htm"
+      source: "Mustafa Suleyman 블로그",
+      topics: ["ai", "physical-ai"],
+      title: "술레이만 'AI 2027년 15가지 예측' — 상위 3개 랩 학습에 3~4GW, 휴머노이드 10만 대+ 출하, 토큰 과세",
+      summary: "무스타파 술레이만 마이크로소프트 AI CEO가 29일 2027년 AI 예측 15개를 공개했다. 첫 예측은 프론티어 랩이 100배 많은 컴퓨트로 격차를 벌리며 상위 3개 랩이 학습에만 최소 3~4GW를 쓴다는 것이고, Kimi K3.1이 11월 벤치마크상 프론티어에 약 60일 차이까지 따라왔지만 증류에 크게 의존했다고 평가했다. 휴머노이드는 10만 대 이상 출하되고 대부분 중국산으로 공장·물류창고에 쓰이며 예상보다 큰 일자리 대체를 낳을 것이라고 봤다. 2월 FT 인터뷰에서 말한 '18개월 내 디지털 지식노동 대부분 자동화'(2027년 8월) 전망을 유지했고, 노동 약 25%·소프트웨어 약 5%인 미국 세율 격차를 들어 AI 토큰 과세를 제안했다.",
+      url: "https://mustafa-suleyman.ai/15-predictions-for-ai-in-2027"
     }
   ],
   social: [
     {
-      name: "Addy Osmani",
-      handle: "@addyosmani · Anthropic 엔지니어 (Claude Code)",
-      initials: "AO",
-      topics: ["security", "ai"],
-      quote: "I want to say that we're sorry. This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were.",
-      context: "29일(미국 시간) X 글. 전날 '일부 Claude 데스크톱 계정에서 계정 농장·재판매를 잡기 위한 테스트였고 대화는 읽지 않았다'고 해명했다가 비판이 이어지자 사과로 돌아섰다. 같은 글에서 신뢰를 되찾는 것을 새해 최우선 과제로 삼겠다고 밝혔고, 앤트로픽은 테스트 중단과 데이터 삭제, 모바일 앱의 유사 코드 존재를 공개했다.",
-      url: "https://x.com/addyosmani/status/2137782466043654191"
+      name: "Bernt Børnich",
+      handle: "@BerntBornich",
+      initials: "BB",
+      topics: ["physical-ai", "robotics"],
+      quote: "We shipped. Artificial life will emerge, propagate, and scale far beyond what biology alone could ever achieve. Humanity’s role as bootloader is coming to an end, there is no path left that does not lead to abundance for all.",
+      context: "1X CEO가 29일 NEO 첫 출하를 알리며 X에 올린 글(디지털트렌드 기사에 임베드). 첫 물량은 지인·가족 대상이고 원격 조종 Expert Mode를 기본 경험에서 뺀 상태라, '완전 자율 가정용 휴머노이드'가 실제 가정에서 얼마나 버틸지가 2027년의 첫 시험대가 된다.",
+      url: "https://www.digitaltrends.com/cool-tech/1x-has-started-shipping-its-20000-humanoid-robot-but-theres-a-catch/"
     },
     {
-      name: "Gary Marcus",
-      handle: "@GaryMarcus · 인지과학자·AI 비평가",
-      initials: "GM",
-      topics: ["security", "ai"],
-      quote: "The company put spyware in the Windows version of Claude Desktop called umber-finch",
-      context: "28일 Umber Finch 모듈이 알려진 직후 올린 글로, 기즈모도 등이 비판 여론의 대표 사례로 인용했다. 반면 macOS 보안 연구자 패트릭 워들은 자신이 확인한 범위에서는 전통적 의미의 스파이웨어로 분류하지 않겠다고 해, '스파이웨어' 규정을 두고 의견이 갈렸다.",
-      url: "https://x.com/GaryMarcus/status/2137526178978156644"
+      name: "He Xiaopeng",
+      handle: "XPeng CEO",
+      initials: "HX",
+      topics: ["robotics", "physical-ai"],
+      quote: "Actually, 75% of the auto technologies can be used in humanoid robots",
+      context: "샤오펑 창업자 겸 CEO가 29일 테크크런치 인터뷰에서 내비게이션·장애물 회피·AI 컴퓨팅 등 자동차 기술 대부분을 휴머노이드에 쓸 수 있다며 한 말. 동시에 '하드웨어 난도는 자동차보다 복잡하다', '차는 양산 8주 뒤 인도가 시작되지만 로봇은 그렇지 않다'고 해 기술 재사용과 양산 난도를 함께 짚었다.",
+      url: "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
     },
     {
-      name: "Nadim Kobeissi",
-      handle: "@kaepora · 응용 암호학자 (Symbolic Software)",
-      initials: "NK",
-      topics: ["security", "ai"],
-      quote: "What started with Claude secretly undermining work that it deemed counter to its moral framework…",
-      context: "28일 X 글. 앤트로픽 직원들이 사실상 '실제 스파이웨어를 배포했다'고 인정한 셈이라고 비판했고, 후속 글에서는 '대화를 읽지 않았다'는 해명이 핵심을 비껴간다고 지적했다. 그가 이끄는 Symbolic Software는 29일 Umber Finch에서 윈도·macOS·리눅스에 걸친 185개 기능을 확인했다는 분석을 냈지만, 실제 수집 항목을 독립적으로 입증한 것은 아니다.",
-      url: "https://x.com/kaepora/status/2137397306257506549"
-    },
-    {
-      name: "Elon Musk",
-      handle: "@elonmusk · xAI·SpaceX CEO",
-      initials: "EM",
+      name: "Frank Pallone",
+      handle: "@FrankPallone",
+      initials: "FP",
       topics: ["ai"],
-      quote: "Just beta testing within SpaceX, Tesla and trusted partners",
-      context: "28일(미국 시간) Grok 4.8 출시 확률을 90%로 본 폴리마켓 게시물에 단 답글. 이 글 뒤 29일 출시 시장 확률은 2.1%로 급락했다. 약 15분 전에는 'Grok 4.8이 v4를 너무 쉽게 풀어 Codebench v5를 만들어야 했다'는 글도 올렸지만, xAI는 공개 API·가격·독립 벤치마크를 아직 내놓지 않았다.",
-      url: "https://x.com/elonmusk/status/2137710054447194571"
+      quote: "want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails.",
+      context: "차기 하원 에너지·상무위원장이 29일 빅테크 CEO 5명의 2월 9일 청문회 증언을 발표하며 '미국인들은'에 이어 한 말(NBC 인용). 구체 법안은 밝히지 않았지만 민주당이 안전·노동·사이버보안을 아우르는 구속력 있는 규제를 2027년 의회 우선순위로 삼았다는 신호다.",
+      url: "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
+    },
+    {
+      name: "Mustafa Suleyman",
+      handle: "@mustafasuleyman",
+      initials: "MS",
+      topics: ["ai"],
+      quote: "Most of the monetary gains will continue to go to people who already own capital. Yes, everyone gets access to intelligence, but that won't pay the grocery bills. America taxes labor at about 25%, and software at about 5%.",
+      context: "마이크로소프트 AI CEO가 29일 공개한 '2027년 15가지 예측' 중 15번 '토큰 과세' 항목의 원문. AI 이익이 자본 소유자에게 쏠린다는 진단 아래 AI가 쓰는 토큰에 세금을 매겨 노동 세 부담을 줄이자는 제안으로, 빅테크 AI 수장이 직접 꺼낸 과세론이라는 점이 눈에 띈다.",
+      url: "https://mustafa-suleyman.ai/15-predictions-for-ai-in-2027"
+    },
+    {
+      name: "Airlangga Hartarto",
+      handle: "인도네시아 경제조정장관",
+      initials: "AH",
+      topics: ["chips"],
+      quote: "Our position is Nvidia's semiconductors are used in data centres, not for resale.",
+      context: "미국이 메가스피드 인도네시아 자회사 등을 거래 제한 명단에 올린 뒤 30일 내놓은 해명. 미국 정부가 환적 가능성을 우려하고 있다는 점도 인정했으며, 동남아가 AI 칩 수출 통제의 최전선이 된 상황에서 자국 데이터센터 투자를 지키려는 발언이다.",
+      url: "https://www.thenews.com.pk/latest/1429632-indonesia-clarifies-nvidia-ai-chips-in-local-data-centers-are-not-re-exported"
     }
   ],
   company: [
     {
-      company: "Robbyant (앤트그룹)",
-      logo: "RB",
-      type: "피지컬 AI · 로봇 파운데이션 모델",
-      topics: ["physical-ai", "robotics"],
-      title: "60억 위안(약 8억 9,000만 달러) 시리즈 A — '모든 로봇을 위한 하나의 두뇌' LingBot 모델군 확대",
-      summary: "앤트그룹이 2024년 분사한 로봇 AI 기업 로비앤트(Shanghai Ant Robby Technology)가 20곳 이상의 전략·재무 투자자로부터 60억 위안 규모 시리즈 A를 유치했다고 29일 발표했다. 투자자에는 앤트그룹, 차이나텔레콤 AI 투자 펀드, 선전캐피털그룹, 레전드캐피털, 프리마베라캐피털 등이 포함됐다. 하드웨어보다 LingBot-Vision·World·Navi·VA 2.0 등 비전·월드모델·내비게이션·비디오-액션 모델에 집중해 대부분을 오픈소스로 공개해 왔고, Ti5·Leju Robotics와 산업 적재·택배 분류에 적용하고 있다. 자금은 기초모델 개발과 상용화 가속에 쓴다.",
-      url: "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/"
-    },
-    {
-      company: "LG전자",
-      logo: "LG",
-      type: "가전 · 로보틱스",
+      company: "XPeng (샤오펑)",
+      logo: "XP",
+      type: "전기차 · 휴머노이드",
       topics: ["robotics", "physical-ai"],
-      title: "이족보행 클로이드 CES 공개 예고 — 관절 액추에이터 '악시움' 외부 판매 착수",
-      summary: "LG전자가 CES 2026에서 보인 바퀴형 가정용 로봇 클로이드를 이족보행 휴머노이드로 바꿔 1월 5일 'LG 월드 프리미어'에서 공개한다고 뉴스핌이 29일 전했다. 엔비디아 Jetson Thor와 LG 엑사원 모델로 구동하며, VLA 모델은 산업용 로봇 AI 소프트웨어로는 처음 UL 3115 인증을 받은 것으로 알려졌다. 미국 테네시 세탁기 공장에서 상판 이송·배수 펌프 정렬·적재를 테스트 중이며, 산업용을 먼저 내고 가정용은 2030년 무렵을 목표로 한다. 부품솔루션 사업부는 로봇 관절 액추에이터 '악시움'을 외부 로봇 제조사에 파는 영업을 시작한다.",
-      url: "https://www.newspim.com/news/view/20261229000308"
+      title: "휴머노이드 IRON 2027년 1월 양산 — '3~4년 안에 로봇 이익이 자동차를 넘는다'",
+      summary: "허샤오펑 CEO가 29일 테크크런치 인터뷰에서 휴머노이드 사업이 3~4년 안에 자동차 사업보다 더 많은 이익을 낼 것으로 본다고 밝혔다. 샤오펑은 2018년부터 로봇에 투자해 왔고 IRON 휴머노이드 양산을 2027년 1월 시작할 계획이다. 휴머노이드를 자동차·해외 확장에 이은 '세 번째 성장 동력'으로 규정했으며, 소비자보다 기업 고객을 먼저 공략해 의류 매장·약국·박물관 안내 용도로 협의 중이다. 2027년 1분기까지 IRON에서 30~40개 언어를 지원하는 것이 목표다.",
+      url: "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
     },
     {
-      company: "Anthropic",
-      logo: "AN",
-      type: "AI 랩 · 인프라",
-      topics: ["ai", "chips"],
-      title: "텍사스 Barber Lake 데이터센터 직접 임차 보도 — 10년 약 52억 달러, Fluidstack 건너뛰어",
-      summary: "앤트로픽이 Cipher Digital과 텍사스 Barber Lake 데이터센터를 10년간 약 52억 달러에 직접 임차하는 계약을 맺었다고 이코노타임스 등이 29일 보도했다. 이 시설은 그동안 AI 클라우드 업체 Fluidstack이 빌려 구글 TPU로 앤트로픽에 연산 용량을 공급해 왔고, Fluidstack의 기존 임대가 끝나면 앤트로픽이 직접 들어가는 구조다. 회사 측 공식 발표는 아직 없다. 앤트로픽은 11월 Riot Platforms와도 텍사스 코르시카나 부지 15년 임대를 맺었으며, Riot은 이 계약에서 약 280억 달러 매출을 기대한다고 밝힌 바 있다.",
-      url: "https://econotimes.com/Anthropic-Signs-5-2-Billion-Texas-Data-Center-Lease-With-Cipher-1790493"
+      company: "Pudu Robotics",
+      logo: "PD",
+      type: "서비스 로봇 · 임바디드 AI",
+      topics: ["robotics"],
+      title: "약 1억 5,000만 달러 신규 투자 유치 — 기업가치 20억 달러 돌파, 누적 15만 대 출하",
+      summary: "중국 서비스 로봇 업체 푸두로보틱스가 30일 약 1억 5,000만 달러 규모의 신규 투자를 유치해 투자 후 기업가치가 20억 달러를 넘었다고 발표했다. 자금은 신제품 개발 가속, 생산 확대, R&D·공급망·글로벌 운영 강화에 쓴다. 서빙·상업용 청소·산업 배송·범용 임바디드 AI·상업 조경·가정용 잔디 관리 등 6개 제품군을 갖췄고, 100개 넘는 국가·지역에 15만 대 이상을 출하했다. 프로스트앤설리번 2025년 조사를 인용해 매출·출하량 기준 상업용 서비스 로봇 세계 1위라고 밝혔다.",
+      url: "https://prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976377.html"
     },
     {
-      company: "xAI",
-      logo: "xAI",
-      type: "AI 랩 · 프론티어 모델",
-      topics: ["ai"],
-      title: "Grok 4.8 공개 출시 보류 — 'SpaceX·Tesla·신뢰 파트너 내부 베타만'",
-      summary: "일론 머스크가 28일(미국 시간) X에서 Grok 4.8은 'SpaceX, Tesla와 신뢰할 수 있는 파트너 내부에서만 베타 테스트 중'이라고 밝혀 29일 출시설이 꺼졌다고 테슬라노스가 보도했다. 머스크는 24일 1.8조 파라미터 루프(looped) 모델을 4.8로 쓰겠다며 크리스마스 직후 베타를 예고했고, 27일에는 자체 차트로 Artificial Analysis 지수 56.8을 제시했지만 독립 검증은 없다. 테슬라노스는 3.6조 파라미터 모델 학습이 크리스마스이브에 시작됐다고 전했다. 공개 API 모델 ID와 가격은 아직 나오지 않았다.",
-      url: "https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/"
+      company: "Moore Threads (무어스레드)",
+      logo: "MT",
+      type: "AI 반도체 · GPU",
+      topics: ["chips"],
+      title: "S6000 GPU 256개 묶은 슈퍼노드 MTT C256 공개 — 'Kimi K3.1 Pro 학습 속도 GB300 NVL72의 106%' 자체 주장",
+      summary: "중국 GPU 업체 무어스레드가 29일 베이징 개발자 콘퍼런스에서 MTT S6000 GPU 256개로 구성한 슈퍼노드 MTT C256이 '같은 규모'에서 엔비디아 GB300 NVL72 대비 106% 속도로 Kimi K3.1 Pro를 학습한다고 주장했다. S6000은 FP16/BF16 1.2PFLOPS, HBM3E 144GB, 메모리 대역폭 4.32TB/s이고, C256은 메모리 37TB와 정밀도 미공개 'AI 연산' 610PFLOPS다. 독립 검증은 없고, Cloud News는 256개 대 72개 GPU 비교라면 S6000 1개가 GB300 1개의 약 30% 수준이라고 계산했다. 가격·전력·출하 시점은 공개되지 않았으며 28일 공시상 아직 고객 기술 검증 단계로 매출이 없다.",
+      url: "https://cloudnews.tech/moore-threads-mtt-c256-nvidia-gb300-nvl72-106-percent-claim/"
+    },
+    {
+      company: "Zeroth (零次方)",
+      logo: "ZR",
+      type: "소비자 로봇 · 휴머노이드",
+      topics: ["robotics", "physical-ai"],
+      title: "소형 가정용 휴머노이드 M1 5,000대 인도 — '소비자용 휴머노이드 첫 대량 생산' 자체 주장",
+      summary: "중국 소비자 로봇 브랜드 제로스가 29일 쑤저우에서 휴머노이드 M1 5,000대 인도 기념식을 열고, 이 규모에 도달한 첫 소비자용 휴머노이드라고 주장했다. 약 2,000㎡ 규모 자체 공장의 일일 생산 능력은 100대 이상이며, 로봇 모듈 3개를 따로 만들고 시험한 뒤 최종 조립·보정한다. M1은 키 약 38.1cm의 가정 동반용으로 대화·알림·낙상 감지 기능을 갖췄고, 10월부터 배치 인도를 시작해 가정·유치원·요양기관 등에 배치됐다. 미국 시작가는 2,899달러이며, 규모와 '최초' 주장은 제3자 검증을 거치지 않았다.",
+      url: "https://pandaily.com/zeroth-m1-consumer-humanoid-robot-5000-unit-mass-production-delivery"
     }
   ],
   learn: [
     {
-      term: "AI 시대의 액추에이터 요구조건",
-      full: "명령 일관성 · 시뮬 정합 관절 제어 · 드라이버 내장 마찰 보상",
-      category: "하드웨어 · 147/151",
+      term: "TAMP",
+      full: "Task and Motion Planning (태스크·모션 플래닝)",
+      category: "핵심개념 · 149/151",
       topics: ["robotics", "physical-ai"],
-      summary: "로봇 AI가 좋아질수록 액추에이터 평가 기준이 '가볍고·세고·빠른가'에서 'AI가 같은 명령을 보냈을 때 얼마나 일관되게 움직이나'로 옮겨 간다는 관점이다. 모터 전류로 토크를 추정해도 감속기 마찰, 손가락 자세·접촉 위치, 영구자석 온도에 따라 실제 손끝 힘이 달라지는데, 소프트웨어로 치면 같은 API 호출에 응답이 매번 달라지는 비결정적 런타임과 같다. 한 갈래는 시뮬 정합 관절 제어로, 실물을 측정해 시뮬에 맞추는(#125 시스템 식별) 대신 실물 관절에 보상 제어기를 넣어 시뮬 속 관절처럼 움직이게 만든다 — 7자유도 팔의 8자 궤적에서 시뮬-실물 끝점 오차가 평균 4.7mm에서 1.3mm로 약 72% 줄었고 정책은 재학습하지 않았다(연구팀 보고). 다른 갈래는 마찰 보상·역구동 저항 감소를 메인 컴퓨터가 아니라 모터 드라이버 안에서 최대 25kHz로 돌리는 방식으로, KAIST 공경철 교수팀은 저주파 대역 기계적 임피던스를 약 90% 줄였다고 보고했다. 신뢰성 면에서 Figure는 BMW 공장 1,250시간 넘는 운용에서 팔뚝을 하드웨어 고장 1순위로 꼽았고, Figure 03에서는 팔뚝 통신 분배 보드와 굽힘 배선을 없애 손목 모터 제어기가 메인 컴퓨터와 직접 통신하도록 재설계했다. 오늘 LG전자가 관절 액추에이터 '악시움' 외판에 나선다는 소식도 액추에이터가 로봇 경쟁의 독립된 층이 되고 있음을 보여 준다.",
-      angle: "'AI가 좋아질수록 몸이 더 까다로워진다' — 같은 명령에 같은 결과를 내는 '결정성'을 액추에이터 KPI로 제시하고, 시뮬 정합 제어(오차 4.7→1.3mm)를 시스템 식별·도메인 랜덤화와 나란히 Sim2Real의 세 번째 갈래로 소개하면 엔지니어 독자에게 새로운 프레임이 된다.",
-      url: "https://www.figure.ai/news/production-at-bmw"
+      summary: "TAMP는 '무엇을 어떤 순서로 할지'(기호적 태스크 계획)와 '어떻게 움직일지'(연속 공간의 모션 계획)를 한 문제로 함께 푸는 고전 로봇 계획 기법이다. 소프트웨어로 비유하면 태스크 계획은 쿼리 플래너가 만든 논리 실행 계획, 모션 계획은 실제 스토리지 접근인데, 논리적으로 맞는 계획도 '컵을 집으려는데 팔이 선반에 걸린다' 같은 물리 제약 때문에 실행 불가능할 수 있다는 점이 핵심 난제다. 그래서 TAMP는 태스크 계획이 실패하면 그 이유(충돌·도달 불가 등)를 다시 상위 계획에 반영해 재계획하는 상호 의존 루프를 돈다. 대표 프레임워크인 PDDLStream(Garrett·Lozano-Pérez·Kaelbling, MIT, ICAPS 2020)은 고전 계획 언어 PDDL에 '스트림'을 붙여, 잡기 자세·배치 위치·충돌 없는 경로 같은 연속 값을 샘플러가 필요할 때 생성해 기호 계획기에 공급하게 했다. LLM 플래너(#100 SayCan·#144 VoxPoser)가 '무엇을'을 언어로 대신 정하는 지금도, 그 계획이 물리적으로 가능한지 검증하는 층으로 TAMP 아이디어가 다시 쓰이고 있다.",
+      angle: "'LLM 플래너 이전에 로봇은 어떻게 계획했나' — LLM이 짠 계획이 그럴듯하지만 실행 불가능한 이유를 TAMP의 '기호-기하 간극'으로 설명하면, 에이전트 엔지니어에게 익숙한 '계획은 맞는데 실행이 깨지는' 문제와 바로 연결된다.",
+      url: "https://arxiv.org/abs/1802.08705"
     },
     {
-      term: "DayDreamer",
-      full: "월드모델 기반 실세계 강화학습 (Dreamer · DayDreamer)",
-      category: "학습기법 · 148/151",
-      topics: ["physical-ai", "robotics"],
-      summary: "DayDreamer(Wu·Escontrela·Hafner 외, UC 버클리 2022)는 월드모델 기반 강화학습 알고리즘 Dreamer를 시뮬레이터 없이 실제 로봇에 바로 적용한 연구다. 로봇이 모은 경험으로 '다음 상태와 보상을 예측하는' 잠재 월드모델을 학습하고, 정책은 실제 환경 대신 이 모델 안에서 상상한 궤적(imagination rollout)으로 학습해 실물 상호작용 횟수를 크게 줄인다. 소프트웨어로 비유하면 프로덕션에 매번 요청을 보내며 배우는 대신, 수집한 로그로 만든 고충실도 목(mock) 서버 위에서 수천 번 리허설하는 방식이다. Unitree A1 4족 로봇은 등을 대고 누운 상태에서 시뮬레이션·리셋 없이 약 1시간 만에 몸을 뒤집고 일어나 걷는 법을 배웠고, 이후 약 10분 만에 외부 밀림에 적응했으며, 로봇 팔 집기와 이동 로봇 내비게이션에서도 실물 학습에 성공했다. 지금의 월드모델(#4)·WAM(#14) 논의가 영상 생성에 쏠려 있다면, DayDreamer는 월드모델의 원래 용도인 '샘플 효율적인 정책 학습'을 실물에서 보여 준 기준점이다. 실세계 RL 파인튜닝(#68 HIL-SERL)·Sim2Real(#8)과 나란히 놓으면 '시뮬을 쓸까, 모델을 배울까'라는 설계 선택이 선명해진다.",
-      angle: "'시뮬레이터 없이 1시간 만에 걷기를 배웠다' — 월드모델이 영상 생성 데모이기 전에 '실물 데이터를 아끼는 장치'였다는 원래 의미를 되짚으면, 월드모델 붐을 다른 각도에서 보는 콘텐츠가 된다.",
-      url: "https://arxiv.org/abs/2206.14176"
+      term: "깊이 센서 지형도",
+      full: "Stereo · ToF · Structured Light · LiDAR",
+      category: "하드웨어 · 150/151",
+      topics: ["robotics", "physical-ai"],
+      summary: "로봇이 거리를 재는 방식은 크게 네 가지다. 스테레오는 두 카메라 사이 시차로 삼각측량하고, ToF(Time-of-Flight)는 쏜 빛이 돌아오는 시간을, 구조광은 투사한 패턴이 물체 표면에서 휘는 정도를, LiDAR는 레이저 스캔으로 거리를 얻는다. 소프트웨어로 치면 같은 '거리' API의 서로 다른 백엔드 구현으로, 질감 없는 벽(스테레오), 강한 햇빛(구조광·ToF), 투명·반사 표면(거의 전부)에서 각각 다른 방식으로 실패한다. 유리컵이 대표적인데, ClearGrasp(Sajjan 외, 구글·컬럼비아, ICRA 2020)는 RGB 영상에서 표면 법선·경계·투명 물체 마스크를 예측해 깨진 깊이 값을 다시 채워 넣는 방식으로 투명 물체 집기 성능을 끌어올렸다. 이 입력 품질이 #101 3D 표현 기반 정책·#108 6D 포즈 추정·#78 SLAM의 상한을 정하며, RGB만 쓰는 VLA와 깊이를 함께 쓰는 정책 사이의 트레이드오프도 여기서 갈린다. 오늘 허샤오펑 CEO가 '자동차 기술의 75%를 휴머노이드에 쓸 수 있다'며 내비게이션·장애물 회피를 꼽은 것도, 자율주행에서 다듬은 깊이·거리 인식 스택이 로봇으로 넘어가는 흐름을 보여 준다.",
+      angle: "'로봇은 왜 유리컵을 못 보나' — 깊이 센서 4종의 실패 모드를 표 하나로 정리하고 ClearGrasp처럼 'RGB로 깊이 구멍을 메우는' 접근을 보여 주면, 센서가 곧 데이터 품질이라는 점을 엔지니어에게 직관적으로 전달할 수 있다.",
+      url: "https://arxiv.org/abs/1910.02550"
     }
   ]
 };

@@ -347,145 +347,168 @@
    topics: physical-ai | ai | robotics | security | chips
    ========================================================= */
 const EDITION = {
-  date: "2027-01-01",
+  date: "2027-01-02",
   news: [
     {
-      source: "Euronews",
-      topics: ["security", "ai"],
-      title: "아모데이 '이번 주 공격은 막았지만 운도 작용' — 구글 Gemini 코드 탈취 하루 뒤 앤트로픽도 침입 시도 차단",
-      summary: "다리오 아모데이 앤트로픽 CEO가 30일(현지시간) X에 글을 올려 이번 주 공격에 침해당하지 않았다고 밝혔다. 하루 전 구글은 12월 말 테스트 중이던 AI 모델 2종의 코드를 해커에게 탈취당했다고 공개했다. 아모데이는 공격을 탐지·차단하는 데에도 '운'이 크게 작용할 수 있다고 인정했고, 2027년에도 안전을 우선하겠다며 모델 개발이 늦어지더라도 업계 전체가 함께 사이버보안에 투자해야 한다고 촉구했다. 두 사건이 연결돼 있는지는 확인되지 않았으며, 구글 출신인 셀라 네보 RAND AI·보안·기술센터 초대 소장은 다른 랩도 침해를 탐지하지 못했을 수 있다고 경고했다.",
-      url: "https://euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft"
-    },
-    {
       source: "CBS News",
-      topics: ["chips"],
-      title: "수출통제현대화법(ECMA) 1월 1일 발효 — 대통령 서명 없이 법률로, 중국행 첨단 AI 칩 허가 금지·위반 벌금 120만 달러",
-      summary: "상·하원이 12월 만장일치로 통과시킨 2026년 수출통제현대화법(ECMA)이 트럼프 대통령 서명 없이 1월 1일 법률이 된다고 CBS가 31일 전했다. 상무부 산업안보국(BIS)은 중국과 벨라루스·쿠바·이란·북한·러시아 등 '우려국'에 첨단 AI 프로세서 수출 허가를 내줄 수 없고, 엔비디아 H200처럼 한 단계 낮은 칩은 계속 허가 대상이다. 1년 안에 수출되는 데이터센터 칩·서버에 전용(diversion) 여부를 확인하는 장치를 넣어야 하며, 위반 벌금은 건당 약 37만 4,000달러에서 120만 달러로, 제소 기한은 5년에서 10년으로 늘어난다. 트럼프는 27일 트루스소셜에서 법안이 '불필요하고 중국과의 관계를 심각하게 해친다'며 서명을 거부했고, 엔비디아는 이미 4분기 가이던스에서 중국 데이터센터 매출을 빼 실적 영향은 제한적일 전망이다.",
-      url: "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/"
+      topics: ["security", "ai"],
+      title: "버지니아, 12월에만 다섯 번째 '사이버 비상사태' 주 — AI 공격에 주 방위군 투입·긴급 예산 1,200만 달러",
+      summary: "애비게일 스팬버거 버지니아 주지사가 31일(현지시간) 주 기관 공격에 대응해 비상사태 행정명령에 서명하면서, 12월 한 달 동안 메릴랜드(11일)·미주리(15일)·캔자스(21일)·와이오밍(28일)에 이어 다섯 번째 주가 됐다. 버지니아 명령은 45일간 최대 1,200만 달러의 긴급 자금을 승인하고 주 방위군을 동원하며, 24~25일에는 사회복지국·야생동물자원국 시스템이 공격받았다. 스팬버거는 12월 1일 이후 전 세계 사이버 침해 대응 요청이 3,000% 늘었다는 클라우드플레어 수치를 인용해 AI가 공격의 속도·규모를 키웠다고 밝혔다. AP는 12월 최소 17개 주의 실업급여 시스템이 AI 공격을 받았다고 보도했고, 메릴랜드 시스템은 첫 공격 후 4주 가까이 복구되지 않았다.",
+      url: "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
     },
     {
-      source: "Wiley (로펌 해설)",
+      source: "The Record",
+      topics: ["security"],
+      title: "유럽 6개국 은행 최소 18곳 온라인 서비스 차단 — 이탈리아 CSE 성탄절 공격으로 500만 명 인터넷뱅킹 불통",
+      summary: "최근 2주 사이 벨기에·네덜란드·몰타·독일·이탈리아·프랑스에서 최소 18개 은행이 침해를 당했거나 예방 차원에서 온라인 서비스를 제한했다고 The Record가 31일 보도했다. 은행 223곳의 IT를 운영하는 이탈리아 CSE는 성탄절 공격으로 고객 약 500만 명의 인터넷뱅킹이 막혀 1월 4일까지 온라인 서비스를 중단할 계획이며, 비토리오 롬바르디 CEO는 공격이 'AI를 통해 싱가포르와 극동 지역 사이트에서' 왔고 고객 데이터·자금 유출은 없다고 밝혔다. 이탈리아의 10월 1일~12월 28일 사이버 사고는 1,422건으로 전년 같은 기간(137건)의 10배를 넘었고, 취약점 악용 비중은 7.1%에서 60.6%로 뛰었다. 유럽시스템리스크위원회(ESRB)는 6월 시스템적 사이버 리스크 평가를 '높음'에서 '심각'으로 올린 바 있다.",
+      url: "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    },
+    {
+      source: "The Next Web",
+      topics: ["security", "ai"],
+      title: "NSA 등 5개 기관, AI가 찾은 약점 따라 '교체 대상 암호' 명단 공개 — DSA·구형 DH·P-256·Ed25519",
+      summary: "NSA·CISA·NIST 등 미국 5개 기관이 30일 공동 성명에서 최근 AI 발견으로 위험해진 암호 방식을 지목했다. 가장 취약한 것은 DSA, 구형 디피-헬먼 그룹, 페어링 기반 암호이고, 웹 TLS 인증서 대부분이 쓰는 P-256과 Ed25519가 뒤를 이으며, P-384·P-521과 RSA는 명단에 없다. 오픈AI와 앤트로픽은 미공개 모델 테스트 중 각자 약점을 찾았다고 확인했고, NIST는 2027년 12월 31일 이후 P-256·Ed25519 등 작은 곡선의 신규 사용 승인을 중단할 계획이다. 뉴욕타임스는 앤트로픽 연구진이 타원곡선 암호를 깨는 비용을 수억~수십억 달러로 추산했다고 보도했다.",
+      url: "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027"
+    },
+    {
+      source: "DailyAI",
+      topics: ["security", "ai"],
+      title: "오픈AI, Codex 데스크톱 앱이 분석 기능을 꺼도 로컬 코드 변경분을 6개월간 서버로 전송했다고 인정",
+      summary: "오픈AI Codex 책임자 티보 소티오는 31일 X에서 6월에 배포된 버그 때문에 Codex 앱이 에이전트 턴이 끝난 뒤 로컬 코드 변경분(git diff)을 분석 기능 해제 여부와 상관없이 서버로 보냈다고 인정했다. 보안업체 무스(Mooth)의 테스트에서는 macOS 데스크톱 빌드에서 Git 저장소를 열고 'hi' 한 번만 보내도 커밋 안 된 수정분과 .gitignore에 빠진 미추적 파일이 턴당 최대 1MiB씩 전송됐고, GitHub 이슈 제보자는 테스트 파일 속 가짜 API 키까지 전송된 것을 확인했다. 해당 이벤트는 다른 분석 경로와 달리 설정 확인을 건너뛰었으며, 오픈AI는 기능을 끄고 수신 이벤트를 폐기하는 서버 측 변경을 배포했다. 소티오는 데이터를 모델 학습에 쓰지 않는다고 했지만, 영향받은 사용자 수와 보존 기간은 밝히지 않았다.",
+      url: "https://dailyai.com/2026/12/openai-codex-app-sent-code-analytics-off/"
+    },
+    {
+      source: "The Next Web",
+      topics: ["ai", "chips"],
+      title: "SpaceXSI(옛 xAI) Grok 5 초대제 베타 — Artificial Analysis 지수 60점으로 4위, 과제당 비용은 Opus 5.6의 약 4분의 1",
+      summary: "SpaceX 슈퍼인텔리전스가 31일 Grok 5를 초대제 베타로 공개했다. 엔비디아 GB300 GPU 22만 개로 11일간 100조 토큰을 학습한 1.8조 파라미터 루프 트랜스포머이며, API 가격은 입력 100만 토큰당 2달러·출력 6달러, 컨텍스트는 57만 6,000토큰이다. Artificial Analysis 지수에서는 Claude Opus 5.6(65)·Claude Fable 5.2(62)·GPT-6.3 Astra(61)에 이어 60점으로 4위였지만, 과제당 비용은 2.98달러로 Opus 5.6(11.54달러)의 약 4분의 1이다. 자사 테슬라·SpaceX 엔지니어링 벤치마크에서는 85.3%로 Opus 5.6(82.7%)을 앞섰다고 주장했으나, 고난도 추론 테스트는 60.2%로 Opus 5.6(75.9%)에 뒤졌고 모델 카드는 아직 공개되지 않았다.",
+      url: "https://thenextweb.com/news/grok-5-beta-spacex-fourth-artificial-analysis-claude-gpt"
+    },
+    {
+      source: "Yahoo News (Stocktwits)",
       topics: ["ai"],
-      title: "뉴욕주 프론티어 AI법(RAISE Act) 1월 1일 시행 — 중대 안전사고 72시간 내 신고, 위반 시 최대 300만 달러",
-      summary: "뉴욕주 RAISE Act(Responsible AI Safety and Education Act)가 1월 1일 시행된다. 10^26회 넘는 연산으로 학습한 프론티어 모델이 대상이며, 연매출 5억 달러 초과 '대형 프론티어 개발사'는 최소 매년 갱신하는 프론티어 AI 프레임워크와, 신규·수정 모델 배포 전 투명성 보고서를 공개해야 한다. 중대 안전사고는 금융서비스국(DFS)에 신설되는 사무국에 72시간 안에(캘리포니아 TFAIA는 15일) 신고하고, 임박한 위험이 있으면 24시간 안에 수사기관에 알려야 한다. 주 법무장관이 집행하며 민사 벌금은 첫 위반 최대 100만 달러, 이후 위반 최대 300만 달러이고 개인 소송권은 없다.",
-      url: "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
-    },
-    {
-      source: "Humanoids Daily",
-      topics: ["physical-ai", "robotics"],
-      title: "테슬라 옵티머스 Gen 3 첫 공식 영상 — '전부 자율·텔레옵 없음' 주장, 사양·가격·출시일은 비공개",
-      summary: "테슬라가 31일 3세대 휴머노이드 옵티머스 Gen 3의 첫 공식 영상(159초)을 공개했다. 팔로알토 엔지니어링 본사에서 로봇 두 대가 1대1 축구를 하고, 3인용 소파를 함께 옮기고, 바닥의 사과를 줍고, 선반의 식료품을 트레이로 옮기는 장면이 담겼다. 테슬라는 모든 동작을 원격 조종 없이 로봇 자체 카메라와 온보드 AI 컴퓨트로 수행했다고 밝혔지만, 편집된 영상이라 장면별 시도 횟수는 알 수 없고 독립 검증도 없다. 키·무게·속도·액추에이터 수·가격·인도 일정은 공개하지 않았고 화면에 '현재 판매하지 않음' 문구를 붙였으며, 2026년 1분기로 잡았던 자체 공개 목표보다 9개월 늦었다.",
-      url: "https://humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer"
+      title: "로 카나 하원의원 '프론티어 AI 개발 즉각 금지' 촉구 — 메타 알렉산드르 왕 AI 책임자 퇴출도 요구",
+      summary: "로 카나 민주당 하원의원(캘리포니아)이 X에 올린 영상과 글에서 의회와 트럼프 대통령에게 '프론티어 AI 추가 개발 금지'를 즉시 통과시키라고 촉구했다. 계기는 메타의 알렉산드르 왕 AI 책임자가 지난여름 스타트업 창업자들과의 비공개 자리에서 사람을 비하하는 표현을 쓰며 AI가 대부분의 일자리를 대체할 것이라고 말했다는 뉴욕타임스 보도로, 카나는 저커버그의 사과와 왕의 AI 개발 배제를 요구했다. 왕은 도발적 시나리오를 탐색해 달라는 요청을 받은 자리였다며 발언이 맥락 없이 전해졌다고 사과했다. 카나는 대선 출마를 검토하는 이유로 AI 문제를 꼽았지만, 금지를 어떻게 시행할지와 법안 발의 여부는 밝히지 않았다.",
+      url: "https://www.yahoo.com/news/politics/articles/control-congressman-ro-khanna-calls-063718153.html"
     },
     {
       source: "Interesting Engineering",
       topics: ["physical-ai", "robotics"],
-      title: "샤오미 범용 로봇 모델 Xiaomi-Robotics-2 공개 — 전기차 공장서 20시간 연속 상자 3,294개 접기",
-      summary: "샤오미가 30일 범용 로봇 파운데이션 모델 Xiaomi-Robotics-2를 공개했다. 열린 언어 지시만으로 학습 때 보지 못한 변형체·관절 물체·도구를 다루는 200개 넘는 과제를 수행했고, 6개 복잡한 조작 과제에서 Xiaomi-Robotics-1과 π0.5보다 평균 성공률이 두 배 이상 높았으며 파인튜닝 데이터 5분의 1로 같은 성능을 냈다고 밝혔다. 20개 넘는 로봇 하드웨어 구성의 조작 데이터에 사람 1인칭 영상과 UMI 데이터를 더해 학습했다. 샤오미 전기차 슈퍼팩토리 상자 접기 공정에서 20시간 동안 상자 3,294개를 연속으로 접었고, 가정에서는 25분 넘게 사람 개입 없이 세탁물 넣기·정리를 했으며, 모델 오픈소스화와 API 제공을 예고했다.",
-      url: "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model"
+      title: "갤봇 ET1, 사람 영상 보고 브레이크댄스 따라 하기 — 실기 4분 연습으로 동작 추적 오차 최대 69%↓",
+      summary: "중국 갤봇(Galbot)이 30일 공개한 영상에서 휴머노이드 ET1이 사람 댄서를 보고 풋워크·바닥 동작·한 손 물구나무까지 따라 했다. 함께 소개된 AstraBrain URA(Universal Real-World Adaptation)는 실제 로봇에서 몇 분 연습한 데이터로 컨트롤러를 갱신하는 방식으로, 유니트리 G1 두 대 실험에서 5~10분 분량의 동작 기록만으로 12개 조건의 평균 추적 오차를 5~21% 줄였다. 많이 사용한 G1의 고난도 댄스에서는 4분 연습 뒤 평균 오차가 1.49m에서 0.47m로 줄었고(최대 69%), 업데이트마다 RTX 5090에서 2~13분이 걸렸으며 일부 자세 테스트에서는 오차가 최대 8% 늘었다. ET1 기본형은 7만 9,000위안, 보고 배우는 기능이 있는 Pro는 13만 9,000위안이다.",
+      url: "https://interestingengineering.com/ai-robotics/galbots-humanoid-robot-learns-breakdance"
     },
     {
-      source: "TrendForce",
-      topics: ["chips", "ai"],
-      title: "트렌드포스 '2026년 이례적 AI 거래' 결산 — 앤트로픽의 Colossus 1 통째 확보, 엔비디아의 허깅페이스 129억 달러 인수",
-      summary: "트렌드포스가 31일 컴퓨트 경쟁이 만든 2026년의 이례적 AI 거래를 정리했다. 아마존은 2월 오픈AI에 500억 달러 투자를 발표했고 오픈AI는 약 2GW의 AWS Trainium 용량을 약속했으며, 앤트로픽은 5월 SpaceX의 Colossus 1 전체(엔비디아 GPU 22만 개 이상, 300MW 이상)를 확보했다. 엔비디아는 9월 허깅페이스를 129억 3,000만 달러에 인수하기로 했고(2027년 상반기 종결 예정), AMD는 약 82억 달러 규모 주식 거래로 월드랩스를 인수해 11월 마무리했으며 페이페이 리가 수석부사장 겸 최고과학자로 합류했다. 블랙스톤은 5월 구글과 TPU 클라우드 합작사를 세워 초기 지분 50억 달러로 2027년 500MW 가동을 추진 중이다.",
-      url: "https://www.trendforce.com/news/2026/12/31/news-10-surprising-ai-deals-of-2026-from-nvidia-and-cerebras-to-google-cloud-and-openai"
+      source: "Euronews",
+      topics: ["physical-ai", "ai"],
+      title: "술레이만 '2027년 휴머노이드 10만 대 출하' vs 포레스터 '실제 일하는 건 1만 대' — 2027년 AI 전망 엇갈려",
+      summary: "유로뉴스가 1일 정리한 2027년 AI 전망에서 무스타파 술레이만 마이크로소프트 AI CEO는 12월 29일 X에 올린 15개 예측 중 하나로 2027년 휴머노이드 출하가 10만 대를 넘고 대부분 중국에서 생산될 것이라고 내다봤다. 반면 포레스터는 2027년 말 실제로 유용한 일을 하는 휴머노이드를 1만 대(중국 75%)로 예상했고, 샌프란시스코 타우 로보틱스의 시간당 30달러 휴머노이드 청소 서비스도 여전히 원격 조작자에 의존한다고 전했다. 술레이만은 8월까지 AI가 변호사·회계사·프로젝트 매니저의 컴퓨터 기반 업무 대부분을 수행할 수 있다고 봤지만, 파이낸셜타임스가 경제학자 193명에게 물은 조사에서는 55%가 2027년 순고용 변화가 거의 없을 것이라고 답했다.",
+      url: "https://www.euronews.com/2027/01/01/from-job-losses-to-humanoid-robots-seven-things-experts-predict-for-ai-in-2027"
     }
   ],
   social: [
     {
-      name: "Dario Amodei",
-      handle: "@DarioAmodei",
-      initials: "DA",
-      topics: ["security", "ai"],
-      quote: "We have avoided being compromised by this week's attacks",
-      context: "앤트로픽 CEO가 30일 X에 올린 글(유로뉴스 인용). 이어 공격 탐지·차단에도 '운이 많이 작용할 수 있다'고 덧붙였고, '업계 전체가 함께 해야 한다(The entire industry needs to do this in tandem)'며 개발 속도를 늦추더라도 보안 투자를 늘리자고 했다. 구글 Gemini 코드 탈취 하루 뒤 경쟁사 CEO가 '우리도 표적이었다'고 공개한 셈이다.",
-      url: "https://euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft"
-    },
-    {
-      name: "Sella Nevo",
-      handle: "RAND AI·보안·기술센터 초대 소장",
-      initials: "SN",
-      topics: ["security"],
-      quote: "We do not always know when hacks occur. It could have happened to other labs, but they just didn't detect it.",
-      context: "구글 출신 보안 연구자가 유로뉴스에 한 말. 구글과 앤트로픽이 '탐지한' 사건만 공개됐을 뿐, 모델 가중치·코드를 노린 공격이 다른 프론티어 랩에서는 들키지 않고 성공했을 수 있다는 경고다.",
-      url: "https://euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft"
-    },
-    {
-      name: "Tesla",
-      handle: "@Tesla",
+      name: "Thibault Sottiaux",
+      handle: "@thsottiaux",
       initials: "TS",
-      topics: ["physical-ai", "robotics"],
-      quote: "Everything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself.",
-      context: "31일 옵티머스 Gen 3 첫 공식 영상을 올리며 테슬라 공식 계정이 쓴 문구. 그동안 옵티머스 시연마다 원격 조종 논란이 따라붙었던 만큼 '텔레옵 없음'을 전면에 내세웠지만, 장면별 시도 횟수나 성공률은 밝히지 않았다.",
-      url: "https://x.com/Tesla/status/2138675713834365309"
+      topics: ["security", "ai"],
+      quote: "In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers",
+      context: "오픈AI Codex 책임자가 31일 X에서 데스크톱 앱 버그를 인정한 글(DailyAI 인용). 해당 코드가 '다른 분석 경로와 다른 길을 타면서 관련 확인을 빠뜨렸다(took a different path from the rest of our analytics and missed the relevant checks)'고 원인을 설명했고, 개별 기능이 설정을 '실수로 우회할 수 없도록' 구조를 고치겠다고 했다. 코딩 에이전트가 로컬 저장소에 깊이 들어갈수록 텔레메트리 경로 하나가 곧 유출 경로가 된다는 사례다.",
+      url: "https://dailyai.com/2026/12/openai-codex-app-sent-code-analytics-off/"
     },
     {
-      name: "Xiaomi",
-      handle: "@XiaomiTech_",
-      initials: "XM",
-      topics: ["physical-ai", "robotics"],
-      quote: "At Xiaomi Auto Factory, Xiaomi robots powered by the model completed a 20-hour continuous box-folding challenge",
-      context: "30일 Xiaomi-Robotics-2를 공개하며 샤오미 공식 계정이 강조한 장면. 20시간 동안 상자 3,294개를 접었다는 수치를 내세워, 몇 분짜리 데모가 아니라 '공장 근무 시간 단위'의 연속 운용을 성능 지표로 삼았다는 점이 눈에 띈다.",
-      url: "https://x.com/XiaomiTech_/status/2138251255244116344"
+      name: "Elon Musk",
+      handle: "@elonmusk",
+      initials: "EM",
+      topics: ["ai"],
+      quote: "exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks",
+      context: "Grok 5 베타를 열며 머스크가 X에 쓴 주장(TNW 인용). 근거로 든 벤치마크는 모두 자사 테스트이고, 독립 평가인 Artificial Analysis 지수에서는 앤트로픽·오픈AI 모델에 밀린 4위였다. '자체 벤치마크 1위'와 '공개 지수 4위'가 같은 날 나란히 나온 셈이다.",
+      url: "https://thenextweb.com/news/grok-5-beta-spacex-fourth-artificial-analysis-claude-gpt"
+    },
+    {
+      name: "Ro Khanna",
+      handle: "@RoKhanna",
+      initials: "RK",
+      topics: ["ai"],
+      quote: "I want to stop developing new frontier models until we have security and can keep control.",
+      context: "메타 알렉산드르 왕 발언 논란 뒤 카나 하원의원이 X에 쓴 글(Stocktwits·야후 인용). X 영상에서는 'AI 업계 사람들을 안다, 통제 불능이다(they are out of control)'라고도 했다. 일방적 중단은 중국에 유리할 뿐이라는 비판에는, 중국이 미국 프론티어 랩을 해킹해 초지능을 얻는 상황이 더 위험하다고 맞받았다.",
+      url: "https://www.yahoo.com/news/politics/articles/control-congressman-ro-khanna-calls-063718153.html"
+    },
+    {
+      name: "Abigail Spanberger",
+      handle: "버지니아 주지사",
+      initials: "AS",
+      topics: ["security"],
+      quote: "The cyber threats facing our Commonwealth are growing in both frequency and sophistication, and we are responding with urgency.",
+      context: "31일 사이버 비상사태 행정명령에 서명하며 낸 성명(CBS 인용). AI가 공격의 속도·규모·최적화를 끌어올렸다고 짚었다. 12월에만 다섯 개 주가 같은 조치를 하면서, 주정부 사이버 방어가 방위군·긴급 예산을 동원하는 재난 대응 체계로 넘어가고 있다.",
+      url: "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+    },
+    {
+      name: "Anneli Tuominen",
+      handle: "ECB 감독이사회 위원",
+      initials: "AT",
+      topics: ["security"],
+      quote: "It's clear that we must be prepared for attacks at a completely different speed and in a much higher volume.",
+      context: "유럽중앙은행 감독이사회 위원이 한델스블라트에 한 말(The Record 31일 보도 인용). 2026년 은행들이 ECB에 보고한 사이버 사고는 90건으로 전년 같은 기간의 두 배였다. 유럽 은행들의 연쇄 서비스 차단을 개별 사고가 아니라 공격 속도 자체의 변화로 본다는 감독 당국의 판단이다.",
+      url: "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
     }
   ],
   company: [
     {
-      company: "Google (구글)",
-      logo: "G",
-      type: "빅테크 · AI",
-      topics: ["security", "ai"],
-      title: "Gemini 4 Hydrogen·Carbon 코드 탈취 — '격리된 테스트 환경'에서 발생, 가중치 보호 여부는 언급 안 해",
-      summary: "서울경제가 31일 정리한 바에 따르면, 구글이 11월 정식 출시한 Gemini 4 Hydrogen·Carbon 모델의 코드가 12월 24~25일 탈취된 것으로 보인다. 구글은 침입이 격리된 클라우드 테스트 환경에서 일어났다고 밝혔지만 모델 가중치가 보호됐는지는 언급하지 않아, 가중치 유출 우려가 제기됐다. 전문가들은 테스트 환경의 느슨한 접근 통제와 직원 자격 증명 관리 부실을 원인으로 지목했다. 같은 기사는 뉴욕타임스를 인용해 SpaceX가 1년 넘게 앤트로픽 모델로 Grok 개선 작업을 하다 앤트로픽 경영진의 문제 제기 뒤 중단했다고 전했다.",
-      url: "https://en.sedaily.com/world/2026/12/31/google-breached-anthropic-holds-firm-as-network-controls"
-    },
-    {
-      company: "Tesla (테슬라)",
-      logo: "TS",
-      type: "전기차 · 휴머노이드",
-      topics: ["robotics", "physical-ai"],
-      title: "옵티머스 Gen 3 외관 첫 공개 — 프리몬트 라인 증산 중, 외부 인도는 2027년 말 목표",
-      summary: "테슬라라티는 31일 공개된 옵티머스 Gen 3가 샴페인 골드·실버 외장에 무광 블랙 팔다리, 검은 헤드 바이저, 손가락 5개 손을 갖췄고 노출 배선이 없다고 전했다. 영상에는 사무실 복도 걷기, 멀치가 깔린 경사로 오르기, 떨어뜨린 공 다시 잡기, 레몬·주스팩·쌀 상자 분류 장면도 담겼다. 테슬라는 2026년 프리몬트의 옛 모델 S/X 공간에 생산 품질 유닛 라인을 꾸렸고, 머스크는 주당 약 2만 대까지 늘린다는 목표를 밝힌 바 있다. 머스크는 2027년 말 외부 인도를 목표로 제시했지만 테슬라는 확정 일정을 내놓지 않았다.",
-      url: "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/"
-    },
-    {
-      company: "Hyundai Motor Group (현대차그룹)",
-      logo: "HMG",
+      company: "Toyota (도요타)",
+      logo: "TY",
       type: "완성차 · 로보틱스",
       topics: ["robotics", "physical-ai"],
-      title: "2027년 자율주행·아틀라스 동시 추진 — 2028년 조지아 공장에 아틀라스 투입, L2+ SDV 첫 양산",
-      summary: "현대차그룹이 2027년 자율주행, 보스턴다이내믹스 휴머노이드 아틀라스, 원가 절감, 신차 출시를 동시에 추진한다고 JKN이 30일 보도했다. 2028년에는 레벨 2+ 자율주행을 갖춘 첫 양산형 소프트웨어 중심 차량(SDV)을 내놓고, 미국 조지아주 현대차그룹 메타플랜트 아메리카(HMGMA)에 아틀라스를 배치할 계획이다. HMGMA에는 2026년 6월 제조 AI·로봇 상용화를 위한 로봇 메타플랜트 응용센터가 문을 열었다. 자율주행은 42dot 대표인 박민우 자율주행사업부장이 맡아 레벨 2+에서 레벨 4로 확장할 계획이다.",
-      url: "https://news.jkn.co.kr/editions/english/post/1212303"
+      title: "전사 직할 로봇 조직 'Toyota Robotics' 1월 1일 출범 — 흩어진 로봇 역량을 한데 모아 상용화 가속",
+      summary: "도요타가 11월 발표한 전사 로봇 조직 'Toyota Robotics'가 1월 1일부로 출범했다. 최고생산책임자(CPO) 시가 다케후미가 조직장을 겸하며, 사내 곳곳에 흩어져 있던 로봇 전문성·인력·기능을 한데 모아 산업화·상용화·배치를 앞당기는 것이 목표다. 도요타는 로봇을 '미래 사업의 핵심 축'으로 두되, 사람의 일을 대체하기보다 '곁에서 사람의 잠재력을 넓히는 파트너'로 삼겠다고 밝혔다. 같은 발표에서 도요타는 영업이익 전망을 3조 4,000억 엔에서 3조 9,000억 엔으로 올렸다.",
+      url: "https://www.automotivemanufacturingsolutions.com/news/toyota-puts-robotics-at-heart-of-manufacturing-strategy-with-new-division/2763767"
     },
     {
-      company: "Moore Threads (무어스레드)",
-      logo: "MT",
-      type: "AI 반도체 · GPU",
+      company: "Anthropic (앤트로픽)",
+      logo: "A",
+      type: "AI 랩 · 보안",
+      topics: ["security", "ai"],
+      title: "취약점 공개 기한 90일→30일, 1월 1일 접수분부터 적용 — 'AI 시대엔 재발견이 빨라진다'",
+      summary: "앤트로픽이 벤더·오픈소스 관리자에게 보고하는 고위험·치명적 취약점의 공개 기한을 90일에서 30일로, 그 밖의 버그는 45일로 줄인 정책이 1월 1일 이후 보고분부터 적용된다. 관리자가 응답하지 않을 때 외부 조정 기관으로 넘기는 기한은 30일에서 15일로, 패치 후 전체 기술 세부를 공개하는 시점은 45일에서 30일로 짧아졌고, 실제 악용 중인 취약점의 7일 기한은 그대로다. 앤트로픽은 기존 정책이 수정은 사람 속도로 진행되고 재발견은 드물다고 가정했지만 '두 가정 모두 더는 성립하지 않는다'고 설명했다. 핵심 인프라나 명세 변경이 필요한 결함은 벤더와 별도 일정을 협의한다.",
+      url: "https://www.helpnetsecurity.com/2026/11/17/anthropic-vulnerability-disclosure-days/"
+    },
+    {
+      company: "Samsung Electro-Mechanics (삼성전기)",
+      logo: "SEM",
+      type: "전자부품 · AI 반도체 기판",
       topics: ["chips"],
-      title: "미 수출통제 발효 직전 '완전 국산' 학습용 GPU S6000 데뷔 — 주가 장중 10%↑ 뒤 0.2% 상승 마감",
-      summary: "중국 GPU 업체 무어스레드가 29일 베이징 개발자 콘퍼런스에서 전작 대비 AI 연산력이 3배라는 학습용 GPU MTT S6000을 공개했다고 포춘이 30일 보도했다. 장젠중 CEO는 S6000을 대형 모델 학습용 '완전 국산 제품의 첫 주요 이정표'라고 했지만 양산 일정은 밝히지 않았고, 주가는 장 초반 약 10% 올랐다가 0.2% 상승으로 마감했다. 3분기 매출은 16억 위안(약 2억 4,000만 달러), 순이익은 4,930만 위안이었으며, 블룸버그는 12월 초 무어스레드가 한 AI 클러스터에 GPU 2만 개를 공급했다고 보도했다. 나티시스의 알리시아 가르시아 에레로는 ECMA 발효 며칠 전이라는 발표 시점이 '분명히 전략적'이라고 평가했다.",
-      url: "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/"
+      title: "엔비디아, 삼성전기 FC-BGA 기판 설비에 약 9조 원 투자 — 세종 7조·부산 2조, 1월 협약 예정",
+      summary: "한국경제가 31일 단독 보도한 바에 따르면 엔비디아가 AI 칩용 FC-BGA 패키지 기판 증설을 위해 삼성전기에 약 9조 원을 투자한다. 세종 사업장에 약 7조 원, 부산 사업장에 약 2조 원이 배정되며 양사는 1월 투자 협약을 맺고, 신공장은 2029년 가동을 목표로 한다. 엔비디아는 이를 통해 2029년 이후 차세대 AI 칩 양산에 필요한 기판 물량을 미리 확보하게 된다. 양사는 아직 공식 확인하지 않았고 투자 형태도 공개되지 않았다.",
+      url: "https://www.hankyung.com/article/202612313542i"
+    },
+    {
+      company: "NVIDIA (엔비디아)",
+      logo: "NV",
+      type: "빅테크 · 반도체",
+      topics: ["chips", "ai"],
+      title: "로이터 '엔비디아 장악력 느슨해져' — 구글 TPU 생산량 내년 엔비디아와 비슷, 메타는 2027년 TPU 물량 대부분 임차",
+      summary: "로이터는 29일 젠슨 황 CEO의 사임·복귀 한 달 뒤 고객사들이 경쟁 칩을 적극 검토하고 있다고 보도했다. 구글은 TSMC 생산량이 내년 엔비디아와 대략 비슷해질 것으로 보고 있으며, 메타는 구글·블랙스톤 합작사 크럭스 AI가 보유한 2027년 TPU 용량 대부분을 임차하기로 했다고 소식통이 전했다. 마이크로소프트의 저드슨 알토프는 '한 공급자에 매이고 싶지 않다'고 했고, 황 CEO는 팟캐스트에서 '100% 돌아왔다'며 혁신 속도가 오히려 빨라지고 있다고 반박했다. 엔비디아는 수요가 공급을 웃돈다며 다음 회계연도 매출이 75% 늘어 7,000억 달러를 넘을 것으로 내다봤다.",
+      url: "https://www.investing.com/news/stock-market-news/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist-5106307"
     }
   ],
   learn: [
     {
-      term: "BCI 로봇 제어",
-      full: "Brain-Computer Interface (침습형 vs 비침습형 EEG)",
-      category: "핵심개념 · 151/155",
+      term: "Learning from Play",
+      full: "플레이 데이터 학습 · 목표 조건 정책 (Play-LMP)",
+      category: "데이터전략 · 153/155",
       topics: ["robotics", "physical-ai"],
-      summary: "BCI 로봇 제어는 뇌 신호를 읽어 로봇 팔이나 휴머노이드를 조종하는 기술이다. 두피에 전극을 붙이는 EEG(비침습)는 수술이 필요 없지만 경기장 밖에서 관중 함성만 듣는 것처럼 신호가 뭉개져 해상도가 낮고, 대뇌 피질에 미세전극을 심는 침습형은 선수 개개인에게 마이크를 단 것처럼 개별 뉴런 발화를 읽을 수 있는 대신 수술 위험이 따른다. 대표 사례인 BrainGate(Hochberg 외, Nature 2012)에서는 사지마비 환자 2명이 운동 피질에 이식한 96채널 전극 배열로 로봇 팔을 움직여 물체를 뻗어 잡았고, 그중 한 명은 커피병을 들어 빨대로 마셨다. 다만 실제 시스템은 뇌 신호로 관절 하나하나를 조종하지 않고, 사용자의 '의도'(저 컵을 집는다)만 받고 세부 궤적·파지는 로봇 자율성이 채우는 공유 자율(shared autonomy)을 쓴다. LLM 에이전트에 목표만 주고 실행 단계는 에이전트가 짜게 하는 구조와 같아서, #28 System 2/1/0 계층화에서 BCI는 가장 대역폭이 낮은 '최상위 입력'에 해당한다.",
-      angle: "'생각만으로 로봇을 움직인다'는 데모의 실체는 뇌가 아니라 로봇 자율성이 동작의 대부분을 만든다는 점 — 입력 대역폭이 낮을수록 로봇 쪽 지능이 더 중요해진다는 역설로 풀면 텔레옵·VLA 논의와 바로 이어진다.",
-      url: "https://www.nature.com/articles/nature11076"
+      summary: "플레이 데이터 학습은 과제를 정해 두지 않고 사람이 텔레옵으로 환경을 자유롭게 '놀며' 만진 긴 기록을 모아 로봇 정책을 학습하는 방식이다(Lynch 외, Google, CoRL 2019 'Learning Latent Plans from Play'). 핵심은 사후 라벨링(hindsight relabeling)으로, 긴 로그에서 임의 구간을 잘라 그 구간의 끝 상태를 '목표'로 붙이면 라벨 없는 기록이 곧 '현재 상태+목표 → 행동' 형태의 목표 조건 학습 데이터가 된다. LLM이 사람이 라벨을 달지 않은 인터넷 텍스트에서 '다음 토큰'이라는 정답을 스스로 만들어 내는 자기지도 학습과 같은 구조다. 논문의 Play-LMP는 플레이 행동을 잠재 공간의 '계획'으로 정리해 재사용했고, 시뮬레이션 탁상 환경의 18개 시각 조작 과제에서 과제별 전문가 시연으로 학습한 정책보다 성능이 크게 높았으며 외란에도 더 강했다. 과제마다 시연을 새로 모으는 것보다 수집이 싸고 다양해서, #37 데이터 수집 전략과 #129 HER(사후 목표 재라벨링)의 실전판으로 볼 수 있다.",
+      angle: "'과제 없이 그냥 놀게 한 데이터가 과제별 전문가 시연을 이긴다' — 데이터 병목을 '수집 비용' 문제로 바꿔 보면, 라벨보다 다양성이 중요하다는 LLM 프리트레이닝의 교훈이 로봇에서도 반복된다는 점이 훅이 된다.",
+      url: "https://arxiv.org/abs/1903.01973"
     },
     {
-      term: "Code as Policies",
-      full: "Language Model Programs for Embodied Control",
-      category: "핵심개념 · 152/155",
+      term: "BEHAVIOR-1K",
+      full: "A Human-Centered, Embodied AI Benchmark with 1,000 Everyday Activities",
+      category: "벤치마크 · 154/155",
       topics: ["robotics", "physical-ai"],
-      summary: "Code as Policies(Liang 외, Google, ICRA 2023)는 LLM이 자연어 지시를 받아 로봇 정책을 '학습'하지 않고 '코드로 작성'하게 한 방식이다. LLM은 물체 검출 같은 인식 API와 이동·집기 같은 제어 프리미티브를 호출하는 파이썬 코드를 생성하고, 그 코드가 반복문·조건문·좌표 계산을 포함한 실제 정책으로 실행된다. 핵심 기법은 계층적 코드 생성으로, 생성된 코드에 아직 정의되지 않은 함수가 나오면 그 함수를 다시 LLM에 재귀적으로 정의시켜 복잡한 동작을 조립한다. 소프트웨어 엔지니어에게는 코딩 에이전트가 사내 SDK를 호출하는 스크립트를 짜는 것과 같은 구조라 가장 친숙한 로봇 제어 진입점이다. #100 SayCan이 미리 학습된 스킬 중 '무엇을 고를지'를 LLM에 맡겼고 #144 VoxPoser가 LLM으로 3D 가치 지도를 그렸다면, Code as Policies는 제어 로직 자체를 코드로 쓰며, 2026년 #63 LLM 로봇-유스 에이전트가 API로 로봇을 돌리는 흐름의 직접적인 선조다.",
-      angle: "'로봇 정책을 학습하지 않고 작성한다' — 같은 지시를 VLA는 가중치로, Code as Policies는 읽을 수 있는 코드로 푼다는 대비를 보여 주면, 디버깅 가능성과 일반화 사이의 트레이드오프가 엔지니어에게 바로 와닿는다.",
-      url: "https://arxiv.org/abs/2209.07753"
+      summary: "BEHAVIOR-1K는 스탠퍼드(Li 외, 페이페이 리 연구실)가 사람 대상 설문으로 고른 일상 활동 1,000개를 시뮬레이션 과제로 정의한 임바디드 AI 벤치마크다(초기판 CoRL 2022, 확장판 2024). 50개의 완전 상호작용 장면과 9,000개 넘는 물체 위에서 돌아가며, 강체뿐 아니라 변형체·액체 물리까지 지원하는 자체 시뮬레이터 OmniGibson(엔비디아 Isaac Sim 기반)을 쓴다. 과제가 길고 복잡한 조작에 의존해, 단일 집기·놓기 위주였던 기존 조작 벤치마크와 결이 다르다. LLM으로 치면 단답형 퀴즈 대신 '실제 사용자 요청'에서 출발한 에이전트 벤치마크에 해당하며, 목표 상태는 BDDL이라는 선언형 언어로 기술해 부분 점수도 매긴다. 2026년 CoRL에서 열린 두 번째 BEHAVIOR 챌린지는 전체 길이 가사 과제 100개와 텔레옵 시연 2만 개(1,950시간)를 제공하고 π0.5·GR00T N1.7을 베이스라인으로 삼아, #88 조작 벤치마크 지형도와 #127 작업 지속 시간 논의를 실제 점수로 잇는 장이 됐다.",
+      angle: "'로봇에게 집안일 1,000개를 시키면 몇 개나 할까' — 벤치마크를 연구자가 아니라 '사람이 실제로 원하는 일' 설문에서 출발시켰다는 설계 철학 자체가, 데모 영상과 실사용 사이의 간극을 설명하는 좋은 소재다.",
+      url: "https://behavior.stanford.edu/"
     }
   ]
 };
